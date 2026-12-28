@@ -200,6 +200,7 @@ int WTP_SearchCards(const char *query, WTPVideoCard *out, int max_out)
         return 0;
     }
 
+    http_cancel = false;
     u32 got = http_request(url, NULL, buf, bufCap - 1, true);
     if (got == 0 && strncmp(url, "https://", 8) == 0) {
         /* Fallback to plain HTTP in case TLS/cert fails in Dolphin or older IOS */
@@ -209,7 +210,11 @@ int WTP_SearchCards(const char *query, WTPVideoCard *out, int max_out)
     }
     if (got == 0) {
         free(buf);
-        snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "Network error: 0 bytes from proxy.");
+        const char *diag = http_last_diag();
+        if (diag && diag[0])
+            snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "%s", diag);
+        else
+            snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "0 bytes from proxy");
         return 0;
     }
     buf[got] = '\0';
