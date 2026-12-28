@@ -254,8 +254,15 @@ void MenuYouTube()
             win.Append(cardBadges[i]);
         }
 
-        GuiText emptyTxt("No videos found. Press Search or pick a tab.", LOOK_TEXT, look.text2);
+        char emptyBuf[192];
+        const char *lastErr = WTP_GetLastError();
+        if (lastErr && lastErr[0])
+            snprintf(emptyBuf, sizeof(emptyBuf), "No videos found (%s)", lastErr);
+        else
+            snprintf(emptyBuf, sizeof(emptyBuf), "No videos found. Press Search or pick a tab.");
+        GuiText emptyTxt(emptyBuf, LOOK_TEXT2, look.text2);
         if (cardCount == 0) {
+            emptyTxt.SetMaxWidth(440);
             emptyTxt.SetAlignment(ALIGN_CENTRE, ALIGN_MIDDLE);
             emptyTxt.SetPosition(inChannel ? 0 : 40, 20);
             win.Append(&emptyTxt);

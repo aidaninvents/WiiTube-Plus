@@ -898,14 +898,14 @@ void MenuBrowse(int menu)
 	else if(showSort)
 		mainWindow->Append(&sortBtn);
 
-	LookBox ytPlusBg(118, 30, look.accent, 8);
-	LookBox ytPlusOver(118, 30, look.sel, 8);
+	LookBox ytPlusBg(220, 34, look.accent, 8);
+	LookBox ytPlusOver(220, 34, look.sel, 8);
 	ytPlusOver.SetRing(look.ring, 2);
-	GuiText ytPlusLbl("Wii Tube+", LOOK_TEXT2, look.bg);
-	GuiButton ytPlusBtn(118, 30);
-	ytPlusBtn.SetSize(118, 30);
-	ytPlusBtn.SetAlignment(ALIGN_RIGHT, ALIGN_TOP);
-	ytPlusBtn.SetPosition(-36, LOOK_NAV_Y + 7);
+	GuiText ytPlusLbl("Wii Tube+ GUI", LOOK_TEXT2, look.bg);
+	GuiButton ytPlusBtn(220, 34);
+	ytPlusBtn.SetSize(220, 34);
+	ytPlusBtn.SetAlignment(ALIGN_CENTRE, ALIGN_BOTTOM);
+	ytPlusBtn.SetPosition(0, -10);
 	ytPlusBtn.SetImage(&ytPlusBg);
 	ytPlusBtn.SetImageOver(&ytPlusOver);
 	ytPlusBtn.SetLabel(&ytPlusLbl);

@@ -9,6 +9,30 @@
 #include "main/wiimc.h"
 
 static char g_wtp_proxy_url[256] = WTP_DEFAULT_PROXY_URL;
+static char g_wtp_last_err[160] = "";
+
+const char *WTP_GetLastError(void)
+{
+    return g_wtp_last_err;
+}
+
+static void wtp_decode_xml_entities(char *s)
+{
+    if (!s) return;
+    char *r = s, *w = s;
+    while (*r) {
+        if (*r == '&') {
+            if (strncmp(r, "&amp;", 5) == 0) { *w++ = '&'; r += 5; continue; }
+            if (strncmp(r, "&quot;", 6) == 0) { *w++ = '"'; r += 6; continue; }
+            if (strncmp(r, "&#x27;", 6) == 0) { *w++ = '\''; r += 6; continue; }
+            if (strncmp(r, "&#39;", 5) == 0) { *w++ = '\''; r += 5; continue; }
+            if (strncmp(r, "&lt;", 4) == 0) { *w++ = '<'; r += 4; continue; }
+            if (strncmp(r, "&gt;", 4) == 0) { *w++ = '>'; r += 4; continue; }
+        }
+        *w++ = *r++;
+    }
+    *w = '\0';
+}
 
 bool WTP_IsYouTubeUri(const char *uri)
 {
@@ -159,7 +183,11 @@ bool WTP_ResolveStream(const char *ytUri, bool isLiveHint, int quality, WTPStrea
 
 int WTP_SearchCards(const char *query, WTPVideoCard *out, int max_out)
 {
-    if (!query || !query[0] || !out || max_out <= 0) return 0;
+    g_wtp_last_err[0] = '\0';
+    if (!query || !query[0] || !out || max_out <= 0) {
+        snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "Empty query.");
+        return 0;
+    }
     char qenc[256];
     wtp_urlencode(query, qenc, sizeof(qenc));
 
@@ -167,11 +195,21 @@ int WTP_SearchCards(const char *query, WTPVideoCard *out, int max_out)
     snprintf(url, sizeof(url), "%s/wiimc/?q=%s", WTP_GetProxyUrl(), qenc);
     const u32 bufCap = 65536;
     char *buf = (char *)malloc(bufCap);
-    if (!buf) return 0;
+    if (!buf) {
+        snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "Out of memory.");
+        return 0;
+    }
 
     u32 got = http_request(url, NULL, buf, bufCap - 1, true);
+    if (got == 0 && strncmp(url, "https://", 8) == 0) {
+        /* Fallback to plain HTTP in case TLS/cert fails in Dolphin or older IOS */
+        char httpUrl[512];
+        snprintf(httpUrl, sizeof(httpUrl), "http://%s", url + 8);
+        got = http_request(httpUrl, NULL, buf, bufCap - 1, true);
+    }
     if (got == 0) {
         free(buf);
+        snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "Network error: 0 bytes from proxy.");
         return 0;
     }
     buf[got] = '\0';
@@ -194,6 +232,7 @@ int WTP_SearchCards(const char *query, WTPVideoCard *out, int max_out)
                 if (nlen >= sizeof(c->title)) nlen = sizeof(c->title) - 1;
                 memcpy(c->title, name, nlen);
                 c->title[nlen] = '\0';
+                wtp_decode_xml_entities(c->title);
             }
         }
 
@@ -224,6 +263,10 @@ int WTP_SearchCards(const char *query, WTPVideoCard *out, int max_out)
             count++;
         }
         p = end + 2;
+    }
+
+    if (count == 0) {
+        snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "No <link> items in %u bytes.", got);
     }
 
     free(buf);

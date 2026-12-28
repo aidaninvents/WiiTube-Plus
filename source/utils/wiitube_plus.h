@@ -56,4 +56,7 @@ int WTP_SearchCards(const char *query, WTPVideoCard *out, int max_out);
 bool WTP_FetchChannelInfo(const char *channelId, const char *fallbackTitle, WTPChannelInfo *out);
 int WTP_GetChannelTabCards(const char *channelId, int tab, WTPVideoCard *out, int max_out);
 
+/* Last diagnostic error from WTP_SearchCards / WTP_ResolveStream. */
+const char *WTP_GetLastError(void);
+
 #endif
