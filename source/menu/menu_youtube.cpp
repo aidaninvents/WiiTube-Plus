@@ -95,7 +95,7 @@ void MenuYouTube()
     ytp_load_feed(0, NULL, cards, &cardCount, heading, sizeof(heading));
 
     GuiTrigger trigB;
-    trigB.SetButtonOnlyTrigger(-1, WPAD_BUTTON_B | WPAD_CLASSIC_BUTTON_B, PAD_BUTTON_B);
+    trigB.SetButtonOnlyTrigger(-1, WPAD_BUTTON_B | WPAD_CLASSIC_BUTTON_B, PAD_BUTTON_B, 0);
 
     bool exitLoop = false;
     bool needReload = false;
@@ -126,7 +126,7 @@ void MenuYouTube()
         GuiText titleTxt(heading, LOOK_TITLE, look.text);
         titleTxt.SetAlignment(ALIGN_LEFT, ALIGN_TOP);
         titleTxt.SetPosition(inChannel ? 24 : 126, 62);
-        titleTxt.SetMaxWidth(360, SCROLL_NONE);
+        titleTxt.SetMaxWidth(360);
         win.Append(&titleTxt);
 
         int totalPages = (cardCount > 0) ? ((cardCount + YT_CARDS_PER_PAGE - 1) / YT_CARDS_PER_PAGE) : 1;
@@ -227,7 +227,7 @@ void MenuYouTube()
             cardBgs[i] = new LookBox(cardW, cardH, look.row, 10);
             cardOvers[i] = new LookBox(cardW, cardH, look.sel, 10);
             cardTitles[i] = new GuiText(cards[ci].title, LOOK_TEXT2, look.text);
-            cardTitles[i]->SetMaxWidth(cardW - 18, WRAP);
+            cardTitles[i]->SetMaxWidth(cardW - 18);
             cardTitles[i]->SetAlignment(ALIGN_LEFT, ALIGN_TOP);
             cardTitles[i]->SetPosition(10, 42);
 
