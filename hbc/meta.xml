@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>Wii Tube+</name>
+  <coder>aidaninvents, Passha64, Tantric, rodries, Diego A.</coder>
+  <version>1.0.0</version>
+  <release_date>20261228</release_date>
+  <short_description>WiiMC+ themes &amp; RiiTube merged with Wii Tube live &amp; channels</short_description>
+  <long_description>Wii Tube+ merges Passha64's WiiMC+ (black/white/paper/classic themes, SD themes, 12-section settings, TV calibration, 576p, 11 languages, DVD/ISO menus, SMB2/3, FTP, DLNA, music player, internet radio, Nintendo/old video formats, and RiiTube playback) with aidaninvents' Wii Tube (YouTube TV-style GUI, channel viewer, live stream player, and Device Connect).</long_description>
+  <no_ios_reload/>
+  <ahb_access/>
+</app>

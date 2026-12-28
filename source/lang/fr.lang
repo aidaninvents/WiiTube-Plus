@@ -1,0 +1,2914 @@
+msgid "********"
+msgstr "••••••••"
+
+msgid "Videos"
+msgstr "Vidéos"
+
+msgid "Music"
+msgstr "Musiques"
+
+msgid "Pictures"
+msgstr "Images"
+
+msgid "Online Media"
+msgstr "Médias en ligne"
+
+msgid "Please Wait"
+msgstr "Veuillez patienter"
+
+msgid "Error"
+msgstr "Erreur"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Retry"
+msgstr "Réessayer"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Information"
+msgstr "Information"
+
+msgid "Credits"
+msgstr "Crédits"
+
+msgid "Play"
+msgstr "Lire"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Single Play"
+msgstr "Lecture unique"
+
+msgid "Continuous Play"
+msgstr "Lecture en continu"
+
+msgid "Shuffle"
+msgstr "Aléatoire"
+
+msgid "Loop"
+msgstr "Répéter"
+
+msgid "Continuous"
+msgstr "Continu"
+
+msgid "Playlist"
+msgstr "Playlist"
+
+msgid "Restart"
+msgstr "Recommencer"
+
+msgid "Loading..."
+msgstr "Chargement..."
+
+msgid "Global"
+msgstr "Général"
+
+msgid "Network"
+msgstr "Réseau"
+
+msgid "Subtitles"
+msgstr "Sous-titres"
+
+msgid "Subtitle Delay"
+msgstr "Décalage des sous-titres"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "On"
+msgstr "Activé"
+
+msgid "Off"
+msgstr "Désactivé"
+
+msgid "Always"
+msgstr "Toujours"
+
+msgid "Disabled"
+msgstr "Désactivé"
+
+msgid "Skip Backward"
+msgstr "Reculer"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Skip Forward"
+msgstr "Avancer"
+
+msgid "Single"
+msgstr "Unique"
+
+msgid "now playing"
+msgstr "En cours de lecture"
+
+msgid "Previous"
+msgstr "Précédent"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "DVD"
+msgstr "DVD"
+
+msgid "Go back"
+msgstr "Retour"
+
+msgid "Update Available"
+msgstr "Mise à jour disponible"
+
+msgid "An update is available!"
+msgstr "Une mise à jour est disponible !"
+
+msgid "Update now"
+msgstr "Mettre à jour maintenant"
+
+msgid "Update later"
+msgstr "Mettre à jour plus tard"
+
+msgid "Online media file not found."
+msgstr "Fichier des médias en ligne introuvable."
+
+msgid "Unrecognized DVD format!"
+msgstr "Format de DVD inconnu !"
+
+msgid "Port cannot be blank!"
+msgstr "Veuillez renseigner le port !"
+
+msgid "Port is not a number!"
+msgstr "Le port doit être un nombre !"
+
+msgid "Port is outside the allowed range (4-49151)!"
+msgstr "Le port n'est pas dans la plage autorisée (4-49151) !"
+
+msgid "Settings - Global"
+msgstr "Paramètres - Général"
+
+msgid "Settings - Videos"
+msgstr "Paramètres - Vidéos"
+
+msgid "Settings - Music"
+msgstr "Paramètres - Musiques"
+
+msgid "Settings - Pictures"
+msgstr "Paramètres - Images"
+
+msgid "Settings - Online Media"
+msgstr "Paramètres - Médias en ligne"
+
+msgid "Settings - Network"
+msgstr "Paramètres - Réseau"
+
+msgid "Settings - DVD"
+msgstr "Paramètres - DVD"
+
+msgid "File Extensions"
+msgstr "Extensions des fichiers"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Volume"
+msgstr "Volume"
+
+msgid "Exit Action"
+msgstr "Action à la sortie"
+
+msgid "Wiimote Rumble"
+msgstr "Vibration de la Wiimote"
+
+msgid "Hide"
+msgstr "Masquer"
+
+msgid "Show"
+msgstr "Afficher"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Return to Wii Menu"
+msgstr "Retourner au menu Wii"
+
+msgid "Power Off Wii"
+msgstr "Éteindre la Wii"
+
+msgid "Return to Loader"
+msgstr "Retourner au loader"
+
+msgid "Screen Zoom"
+msgstr "Zoom écran"
+
+msgid "Screen Position"
+msgstr "Position de l'écran"
+
+msgid "Frame Dropping"
+msgstr "Saut d'images"
+
+msgid "Aspect Ratio"
+msgstr "Format de l'image"
+
+msgid "Cache Fill"
+msgstr "Remplissage du cache"
+
+msgid "Audio Delay"
+msgstr "Décalage audio"
+
+msgid "Auto-Resume"
+msgstr "Reprise automatique"
+
+msgid "Videos Files Folder"
+msgstr "Dossier des vidéos"
+
+msgid "Play Order"
+msgstr "Mode de lecture"
+
+msgid "Music Files Folder"
+msgstr "Dossier de la musique"
+
+msgid "Pictures Files Folder"
+msgstr "Dossier des images"
+
+msgid "Display Name"
+msgstr "Nom à afficher"
+
+msgid "Share IP"
+msgstr "IP du partage"
+
+msgid "Share Name"
+msgstr "Nom du partage"
+
+msgid "Username"
+msgstr "Utilisateur"
+
+msgid "Password"
+msgstr "Mot de passe"
+
+msgid "New Share"
+msgstr "Nouveau partage"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Delete Share"
+msgstr "Supprimer le partage"
+
+msgid "Are you sure that you want to delete this share?"
+msgstr "Voulez-vous vraiment supprimer ce partage ?"
+
+msgid "IP"
+msgstr "IP"
+
+msgid "Folder"
+msgstr "Dossier"
+
+msgid "Mode"
+msgstr "Mode"
+
+msgid "New Site"
+msgstr "Nouveau site"
+
+msgid "Passive"
+msgstr "Passif"
+
+msgid "Active"
+msgstr "Actif"
+
+msgid "Delete Site"
+msgstr "Supprimer le site"
+
+msgid "Are you sure that you want to delete this site?"
+msgstr "Êtes-vous sûr de vouloir supprimer ce site ?"
+
+msgid "Port"
+msgstr "Port"
+
+msgid "Error loading file!"
+msgstr "Erreur lors du chargement du fichier !"
+
+msgid "Resume"
+msgstr "Reprendre"
+
+msgid "Stop Slideshow"
+msgstr "Arrêter le diaporama"
+
+msgid "Start Slideshow"
+msgstr "Démarrer le diaporama"
+
+msgid "Slideshow Delay"
+msgstr "Délai du diaporama"
+
+msgid "Online Media Folder"
+msgstr "Dossier des médias en ligne"
+
+msgid "Add SMB Share"
+msgstr "Ajouter SMB"
+
+msgid "Add FTP Site"
+msgstr "Ajouter FTP"
+
+msgid "DVD Menu"
+msgstr "Menu du DVD"
+
+msgid "Skip to Main Title"
+msgstr "Passer au titre principal"
+
+msgid "Unable to Initialize MPlayer"
+msgstr "Impossible d'initialiser MPlayer"
+
+msgid "Unable to find a valid working path"
+msgstr "Impossible de trouver un chemin valide"
+
+msgid "Unable to change path to"
+msgstr "Impossible de changer le chemin vers"
+
+msgid "Out of memory: too many files!"
+msgstr "Mémoire pleine : trop de fichiers !"
+
+msgid "Directory name is too long!"
+msgstr "Le nom du répertoire est trop long !"
+
+msgid "SD Card"
+msgstr "Carte SD"
+
+msgid "USB Mass Storage"
+msgstr "Stockage de masse USB"
+
+msgid "Data DVD"
+msgstr "DVD de données"
+
+msgid "USB drive not found!"
+msgstr "Périphérique USB non trouvé !"
+
+msgid "SD card not found!"
+msgstr "Carte SD non trouvée !"
+
+msgid "Loading DVD..."
+msgstr "Chargement du DVD..."
+
+msgid "No disc inserted!"
+msgstr "Aucun disque inséré !"
+
+msgid "Unsupported DVD."
+msgstr "DVD non pris en charge."
+
+msgid "Up One Level"
+msgstr "Dossier parent"
+
+msgid "Error opening"
+msgstr "Erreur d'ouverture"
+
+msgid "Warning"
+msgstr "Attention"
+
+msgid "One or more pictures within this folder exceeds the maximum size (6 MB) and will not be viewable."
+msgstr "Une ou plusieurs images de ce dossier dépassent la taille maximale (6 Mo) et ne pourront pas être affichées."
+
+msgid "Error loading playlist!"
+msgstr "Erreur lors du chargement de la playlist !"
+
+msgid "Playlist does not contain any supported entries!"
+msgstr "La playlist ne contient aucune entrée supportée !"
+
+msgid "No Results Found"
+msgstr "Aucun résultat trouvé !"
+
+msgid "Your search did not match any media files."
+msgstr "Aucun fichier ne correspond à votre recherche."
+
+msgid "Error opening file!"
+msgstr "Erreur à l'ouverture du fichier !"
+
+msgid "Saving..."
+msgstr "Sauvegarde..."
+
+msgid "Error creating file!"
+msgstr "Erreur lors de la création du fichier !"
+
+msgid "Error saving file!"
+msgstr "Erreur lors de la sauvegarde du fichier !"
+
+msgid "Playlist is Empty"
+msgstr "La playlist est vide"
+
+msgid "Hover over items and push the + button to add them to your playlist."
+msgstr "Placez le curseur sur le fichier et appuyez sur le bouton + pour l'ajouter à la playlist."
+
+msgid "Exit Playlist"
+msgstr "Quitter la Playlist"
+
+msgid "Update successful!"
+msgstr "Mise à jour réussie !"
+
+msgid "Update failed!"
+msgstr "La mise à jour a échoué !"
+
+msgid "Initializing network..."
+msgstr "Initialisation du réseau..."
+
+msgid "Check settings file."
+msgstr "Vérifiez le fichier des paramètres."
+
+msgid "Share name is blank."
+msgstr "Aucun dossier partagé renseigné."
+
+msgid "Share IP is blank."
+msgstr "Aucune adresse IP renseignée."
+
+msgid "Invalid network share settings"
+msgstr "Paramètres du partage réseau non valides"
+
+msgid "Connecting to network share..."
+msgstr "Connexion au partage réseau..."
+
+msgid "Failed to connect to network share."
+msgstr "Impossible de se connecter au partage réseau."
+
+msgid "IP is blank."
+msgstr "Pas d'IP."
+
+msgid "Username is blank."
+msgstr "Pas de nom d'utilisateur."
+
+msgid "Password is blank."
+msgstr "Pas de mot de passe."
+
+msgid "Invalid FTP site settings"
+msgstr "Paramètres du site FTP invalides"
+
+msgid "Connecting to FTP site..."
+msgstr "Connexion au site FTP..."
+
+msgid "Failed to connect to FTP site."
+msgstr "Impossible de se connecter au site FTP."
+
+msgid "Could not find a valid SD or USB device - one is required for normal operation."
+msgstr "Aucune carte SD ni mémoire USB valide trouvée : il en faut une pour le fonctionnement normal."
+
+msgid "Could not create folder"
+msgstr "Impossible de créer un dossier"
+
+msgid "Saving settings..."
+msgstr "Enregistrement des paramètres..."
+
+msgid "Could not save settings to"
+msgstr "Impossible d'enregistrer les paramètres sur"
+
+msgid "Thanks to"
+msgstr "Merci à"
+
+msgid "This software is open source and may be copied, distributed, or modified under the terms of the GNU General Public License (GPL) Version 2."
+msgstr "Ce logiciel est libre et peut être copié, distribué, ou modifié sous les conditions de La licence publique général (GPL), Version 2."
+
+msgid "Menu artwork"
+msgstr "Habillage des menus"
+
+msgid "Coding"
+msgstr "Programmation"
+
+msgid "Coding & menu design"
+msgstr "Code et création des menus"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Buffering..."
+msgstr "Mise en mémoire tampon..."
+
+msgid "Buffering"
+msgstr "Mise en mémoire tampon"
+
+msgid "Unable to initialize network (Error #:"
+msgstr "Impossible d'initialiser le réseau (Erreur #:"
+
+msgid "Settings - Subtitles"
+msgstr "Paramètres - Sous-titres"
+
+msgid "Visibility"
+msgstr "Visibilité"
+
+msgid "Delay"
+msgstr "Décalage"
+
+msgid "Codepage"
+msgstr "Encodage"
+
+msgid "Subtitle Language"
+msgstr "Langue du sous-titrage"
+
+msgid "Default"
+msgstr "Par défaut"
+
+msgid "Could not change language. Not enough memory!"
+msgstr "Impossible de changer la langue. Pas assez de mémoire !"
+
+msgid "Font Required"
+msgstr "Police requise"
+
+msgid "A new font is required to display this language."
+msgstr "Une nouvelle police est nécessaire pour utiliser cette langue."
+
+msgid "Download font"
+msgstr "Télécharger la police"
+
+msgid "Unable to save font file!"
+msgstr "Impossible d'enregistrer la police !"
+
+msgid "Out of Memory"
+msgstr "Mémoire pleine"
+
+msgid "WiiMC does not have enough free memory to load the picture viewer."
+msgstr "WiiMC n'a pas assez de mémoire libre pour la visionneuse d'images."
+
+msgid "Close MPlayer"
+msgstr "Fermer MPlayer"
+
+msgid "Subtitle Codepage"
+msgstr "Encodage des sous-titres"
+
+msgid "This directory contains more entries than the maximum allowed. Not all entries will be visible."
+msgstr "Ce dossier contient plus d'éléments que le maximum autorisé. Ils ne seront pas tous visibles."
+
+msgid "This playlist contains more entries than the maximum allowed. Not all entries will be visible."
+msgstr "Cette playlist contient plus d'éléments que le maximum autorisé. Ils ne seront pas tous visibles."
+
+msgid "Downloading..."
+msgstr "Téléchargement..."
+
+msgid "Unzipping..."
+msgstr "Décompression..."
+
+msgid "Color"
+msgstr "Couleur"
+
+msgid "Size"
+msgstr "Taille"
+
+msgid "White"
+msgstr "Blanc"
+
+msgid "Black"
+msgstr "Noir"
+
+msgid "Yellow"
+msgstr "Jaune"
+
+msgid "Red"
+msgstr "Rouge"
+
+msgid "Sleep Timer"
+msgstr "Mise en veille"
+
+msgid "sec"
+msgstr "sec"
+
+msgid "min"
+msgstr "min"
+
+msgid "Blue"
+msgstr "Bleu"
+
+msgid "Green"
+msgstr "Vert"
+
+msgid "Grey"
+msgstr "Gris"
+
+msgid "Orange"
+msgstr "Orange"
+
+msgid "Theme"
+msgstr "Thème"
+
+msgid "Purple (Default)"
+msgstr "Violet (par défaut)"
+
+msgid "Auto-Play Next Video"
+msgstr "Lire automatiquement la vidéo suivante"
+
+msgid "Adding files to playlist..."
+msgstr "Ajout des fichiers à la playlist..."
+
+msgid "Browser Folders"
+msgstr "Dossiers de départ"
+
+msgid "Static"
+msgstr "Fixes"
+
+msgid "Use Last Browsed"
+msgstr "Dernier dossier visité"
+
+msgid "Audio Language"
+msgstr "Langue Audio"
+
+msgid "DVD support"
+msgstr "Support des DVD"
+
+msgid "Enabled"
+msgstr "Activé"
+
+msgid "Error loading YouTube file!"
+msgstr "Erreur pendant le chargement de la vidéo YouTube !"
+
+msgid "Rotate"
+msgstr "Rotation"
+
+msgid "Resolution exceeds maximum allowed (1280x720)!"
+msgstr "La résolution dépasse la limite autorisée (1280*720) !"
+
+msgid "The current IOS has been altered (fake-signed). Functionality and/or stability may be adversely affected."
+msgstr "L'IOS actuel a été modifié (fausse signature). Les fonctionnalités et la stabilité pourraient être affectés."
+
+msgid "Online media file is invalid."
+msgstr "Le fichier des médias en ligne n'est pas valide."
+
+msgid "Subtitle font file not found. Subtitles will not be visible."
+msgstr "Police des sous-titres introuvable. Les sous-titres ne seront pas affichés."
+
+msgid "DVD Support"
+msgstr "Prise en charge des DVD"
+
+msgid "WiiMC does not have DVD access - AHBPROT is not enabled."
+msgstr "WiiMC n'a pas accès au DVD - AHBPROT n'est pas activé."
+
+msgid "Starting Area"
+msgstr "Écran de démarrage"
+
+msgid "Error downloading font file!"
+msgstr "Erreur lors du téléchargement de la police !"
+
+msgid "Error opening font file!"
+msgstr "Erreur lors de l'ouverture de la police !"
+
+msgid "Could not change language. The font file is corrupted!"
+msgstr "Impossible de changer la langue. Le fichier de police est endommagé !"
+
+msgid "YouTube Quality"
+msgstr "Qualité YouTube"
+
+msgid "Low (400x240)"
+msgstr "Basse (400x240)"
+
+msgid "Medium (480x360)"
+msgstr "Moyenne (480x360)"
+
+msgid "High (854x480)"
+msgstr "Haute (854x480)"
+
+msgid "The current IOS is unsupported. Functionality and/or stability may be adversely affected."
+msgstr "L'IOS actuel n'est pas pris en charge. Le fonctionnement et la stabilité peuvent en souffrir."
+
+msgid "Screensaver Delay"
+msgstr "Délai de l'économiseur"
+
+msgid "Inactivity Shutdown"
+msgstr "Arrêt après inactivité"
+
+msgid "Invalid subtitle delay."
+msgstr "Décalage des sous-titres non valide."
+
+msgid "hours"
+msgstr "heures"
+
+msgid "Video too heavy"
+msgstr "Vidéo trop lourde"
+
+msgid "This video is %dx%d: too large for the Wii (maximum 1280x1024). Convert it to 640x480 to watch it."
+msgstr "Cette vidéo fait %dx%d : trop grande pour la Wii (maximum 1280x1024). Convertissez-la en 640x480 pour la regarder."
+
+msgid "Playback stopped: this video (%dx%d) is too heavy for the Wii to play smoothly. Convert it to 640x480 (H.264 Baseline or XviD)."
+msgstr "Lecture arrêtée : cette vidéo (%dx%d) est trop lourde pour la Wii. Convertissez-la en 640x480 (H.264 Baseline ou XviD)."
+
+msgid "Playback stopped: the Wii does not have enough memory for this channel (%dx%d). Choose a channel at 480p or lower."
+msgstr "Lecture arrêtée : la Wii n'a pas assez de mémoire pour cette chaîne (%dx%d). Choisissez une chaîne en 480p ou moins."
+
+msgid "Playback stopped: the Wii does not have enough memory for this video (%dx%d). Convert it to 640x480 (H.264 Baseline or XviD)."
+msgstr "Lecture arrêtée : la Wii n'a pas assez de mémoire pour cette vidéo (%dx%d). Convertissez-la en 640x480 (H.264 Baseline ou XviD)."
+
+msgid "Playback stopped: the Wii does not have enough memory for this file."
+msgstr "Lecture arrêtée : la Wii n'a pas assez de mémoire pour ce fichier."
+
+msgid "Video not supported"
+msgstr "Vidéo non prise en charge"
+
+msgid "File not found. It may have been moved, renamed or deleted."
+msgstr "Fichier introuvable. Il a peut-être été déplacé, renommé ou supprimé."
+
+msgid "The device or network share is not connected."
+msgstr "Le périphérique ou le partage réseau n'est pas connecté."
+
+msgid "Could not open the file: the connection to the server failed or timed out. Try again."
+msgstr "Impossible d'ouvrir le fichier : la connexion au serveur a échoué ou n'a pas répondu à temps. Réessayez."
+
+msgid "File format not recognized. The file may be incomplete, damaged, or in a format WiiMC does not support."
+msgstr "Format de fichier non reconnu. Le fichier est peut-être incomplet, endommagé ou dans un format que WiiMC ne prend pas en charge."
+
+msgid "The connection dropped while opening the file. Try again."
+msgstr "La connexion a été coupée pendant l'ouverture du fichier. Réessayez."
+
+msgid "Neither the video nor the audio of this file is in a supported format."
+msgstr "Ni la vidéo ni l'audio de ce fichier ne sont dans un format pris en charge."
+
+msgid "The video format of this file (%s) is not supported by the Wii. Convert it to H.264 Baseline or XviD, 640x480."
+msgstr "Le format vidéo de ce fichier (%s) n'est pas pris en charge par la Wii. Convertissez-le en H.264 Baseline ou XviD, 640x480."
+
+msgid "The video format of this file is not supported by the Wii (for example HEVC/H.265, VP9 or AV1). Convert it to H.264 Baseline or XviD, 640x480."
+msgstr "Le format vidéo de ce fichier n'est pas pris en charge par la Wii (par exemple HEVC/H.265, VP9 ou AV1). Convertissez-le en H.264 Baseline ou XviD, 640x480."
+
+msgid "Reconnecting to server..."
+msgstr "Reconnexion au serveur..."
+
+msgid "Close video"
+msgstr "Fermer la vidéo"
+
+msgid "This link no longer works (HTTP %d): the file was removed or moved on the server."
+msgstr "Ce lien ne fonctionne plus (HTTP %d) : le fichier a été supprimé ou déplacé sur le serveur."
+
+msgid "The server refused access to this file (HTTP %d)."
+msgstr "Le serveur a refusé l'accès à ce fichier (HTTP %d)."
+
+msgid "The server has a problem (HTTP %d). Try again later."
+msgstr "Le serveur a un problème (HTTP %d). Réessayez plus tard."
+
+msgid "The server rejected the request (HTTP %d)."
+msgstr "Le serveur a rejeté la demande (HTTP %d)."
+
+msgid "Server address not found. Check the link and your internet connection."
+msgstr "Adresse du serveur introuvable. Vérifiez le lien et votre connexion internet."
+
+msgid "The server did not answer. It may be offline or overloaded. Try again later."
+msgstr "Le serveur ne répond pas. Il est peut-être éteint ou surchargé. Réessayez plus tard."
+
+msgid "Now Playing"
+msgstr "En cours de lecture"
+
+msgid "Invalid DVD."
+msgstr "DVD non valide."
+
+msgid "DVD playback is not supported on this Wii."
+msgstr "La lecture des DVD n'est pas prise en charge sur cette Wii."
+
+msgid "Videos Folder"
+msgstr "Dossier des vidéos"
+
+msgid "Music Folder"
+msgstr "Dossier de la musique"
+
+msgid "Art Folder"
+msgstr "Dossier des pochettes"
+
+msgid "Banner Folder"
+msgstr "Dossier des bannières"
+
+msgid "Artwork Viewer"
+msgstr "Visionneuse de pochettes"
+
+msgid "Banner Screensaver"
+msgstr "Économiseur avec bannières"
+
+msgid "Screensaver Art"
+msgstr "Images de l'économiseur"
+
+msgid "Screensaver Banners"
+msgstr "Bannières de l'économiseur"
+
+msgid "Force Fullscreen in 4:3"
+msgstr "Plein écran forcé en 4:3"
+
+msgid "Volume Normalizer"
+msgstr "Normalisation du volume"
+
+msgid "Deflicker"
+msgstr "Anti-scintillement"
+
+msgid "Set VI Width to 720"
+msgstr "Largeur VI à 720"
+
+msgid "Skip Deblocking Filter"
+msgstr "Ignorer le filtre de déblocage"
+
+msgid "Force 576p"
+msgstr "Forcer 576p"
+
+msgid "Enhanced Resolution"
+msgstr "Résolution améliorée"
+
+msgid "Interlacing"
+msgstr "Entrelacement"
+
+msgid "Internal Loops"
+msgstr "Boucles internes"
+
+msgid "JPEG Resample"
+msgstr "Rééchantillonnage JPEG"
+
+msgid "Night Filter"
+msgstr "Filtre de nuit"
+
+msgid "Screen Burn-in Reduction"
+msgstr "Protection de l'écran (marquage)"
+
+msgid "Wii Remote Rumble"
+msgstr "Vibration de la Wiimote"
+
+msgid "Monospaced"
+msgstr "Chasse fixe"
+
+msgid "Through"
+msgstr "Dans l'ordre"
+
+msgid "Mixed"
+msgstr "Mélangé"
+
+msgid "Original"
+msgstr "Original"
+
+msgid "Blur"
+msgstr "Flou"
+
+msgid "Full"
+msgstr "Plein"
+
+msgid "Full Alt"
+msgstr "Plein alt."
+
+msgid "Side"
+msgstr "Côté"
+
+msgid "Top"
+msgstr "Haut"
+
+msgid "Sort"
+msgstr "Trier"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "The connection dropped while opening the file. The server may be busy or limiting you after many requests: wait a minute and try again."
+msgstr "La connexion a été coupée pendant l'ouverture du fichier. Le serveur est peut-être occupé ou vous limite après de nombreuses demandes : attendez une minute et réessayez."
+
+msgid "Too many requests: the server is limiting you (HTTP 429). Wait a few minutes before trying again."
+msgstr "Trop de demandes : le serveur vous limite (HTTP 429). Attendez quelques minutes avant de réessayer."
+
+msgid "The server is busy or limiting you (HTTP 503). Wait a few minutes before trying again."
+msgstr "Le serveur est occupé ou vous limite (HTTP 503). Attendez quelques minutes avant de réessayer."
+
+msgid "The server refused access to this file (HTTP %d). If other files from this site worked shortly before, it is probably limiting you after many requests: wait a few minutes."
+msgstr "Le serveur a refusé l'accès à ce fichier (HTTP %d). Si d'autres fichiers de ce site fonctionnaient peu avant, il vous limite sans doute après de nombreuses demandes : attendez quelques minutes."
+
+msgid "This file is not available (HTTP %d): the same server sends other files normally, so it was probably removed or made private."
+msgstr "Ce fichier n'est pas disponible (HTTP %d) : le même serveur envoie normalement les autres fichiers, il a donc sans doute été supprimé ou rendu privé."
+
+msgid "The server refused access to this file (HTTP %d). It may have been removed or made private; if every file from this site fails, the server is probably limiting you: wait a few minutes."
+msgstr "Le serveur a refusé l'accès à ce fichier (HTTP %d). Il a peut-être été supprimé ou rendu privé ; si aucun fichier de ce site ne fonctionne, le serveur vous limite sans doute : attendez quelques minutes."
+
+msgid "Searching for media servers..."
+msgstr "Recherche des serveurs multimédias..."
+
+msgid "No DLNA media server found on the network. Check that the server is turned on (for example the DLNA service of the router) and that it shares a folder."
+msgstr "Aucun serveur multimédia DLNA trouvé sur le réseau. Vérifiez que le serveur est allumé (par exemple le service DLNA du routeur) et qu'il partage un dossier."
+
+msgid "Video Aspect Correction"
+msgstr "Correction du format vidéo"
+
+msgid "16:9 Video on 4:3 TV"
+msgstr "Vidéo 16:9 sur TV 4:3"
+
+msgid "None (Auto)"
+msgstr "Aucune (auto)"
+
+msgid "Force 4:3"
+msgstr "Forcer 4:3"
+
+msgid "Force 16:9"
+msgstr "Forcer 16:9"
+
+msgid "Force 1.85:1"
+msgstr "Forcer 1,85:1"
+
+msgid "Force 2.35:1"
+msgstr "Forcer 2,35:1"
+
+msgid "Black Bars"
+msgstr "Bandes noires"
+
+msgid "Crop Sides"
+msgstr "Rogner les côtés"
+
+msgid "Diagnostics"
+msgstr "Diagnostic"
+
+msgid "Logs"
+msgstr "Journaux"
+
+msgid "Full (slower)"
+msgstr "Complet (plus lent)"
+
+msgid "Logs + Video Stats"
+msgstr "Journaux + stats vidéo"
+
+msgid "Logs + Full Panel"
+msgstr "Journaux + panneau"
+
+msgid "Version 3.1 by Passha64, made with the help of artificial intelligence."
+msgstr "Version 3.1 par Passha64, réalisée avec l'aide de l'intelligence artificielle."
+
+msgid "Free software under the GNU GPL v3 (libsmb2: LGPL 2.1)."
+msgstr "Logiciel libre sous licence GNU GPL v3 (libsmb2 : LGPL 2.1)."
+
+msgid "Programming"
+msgstr "Programmation"
+
+msgid "Back"
+msgstr "Effacer"
+
+msgid "Caps"
+msgstr "Verr. Maj"
+
+msgid "Shift"
+msgstr "Maj"
+
+msgid "Internet Stream"
+msgstr "Flux internet"
+
+msgid "WiiMC does not have DVD access."
+msgstr "WiiMC n'a pas accès au lecteur DVD."
+
+msgid "Subtitle font file not found. Using internal."
+msgstr "Police des sous-titres introuvable : utilisation de la police interne."
+
+msgid "Western European"
+msgstr "Europe de l'Ouest"
+
+msgid "Eastern European"
+msgstr "Europe de l'Est"
+
+msgid "South European"
+msgstr "Europe du Sud"
+
+msgid "North European"
+msgstr "Europe du Nord"
+
+msgid "Cyrillic alphabets"
+msgstr "Alphabets cyrilliques"
+
+msgid "Arabic"
+msgstr "Arabe"
+
+msgid "Greek"
+msgstr "Grec"
+
+msgid "Hebrew"
+msgstr "Hébreu"
+
+msgid "Turkish"
+msgstr "Turc"
+
+msgid "Nordic"
+msgstr "Nordique"
+
+msgid "Thai"
+msgstr "Thaï"
+
+msgid "Baltic and Polish"
+msgstr "Balte et polonais"
+
+msgid "Celtic"
+msgstr "Celtique"
+
+msgid "Central/Eastern European"
+msgstr "Europe centrale et de l'Est"
+
+msgid "Baltic"
+msgstr "Balte"
+
+msgid "Vietnamese"
+msgstr "Vietnamien"
+
+msgid "Japanese (Shift JIS)"
+msgstr "Japonais (Shift JIS)"
+
+msgid "Chinese Simplified (GB2312)"
+msgstr "Chinois simplifié (GB2312)"
+
+msgid "Chinese Traditional (Big5)"
+msgstr "Chinois traditionnel (Big5)"
+
+msgid "Korean (CP949)"
+msgstr "Coréen (CP949)"
+
+msgid "Chinese"
+msgstr "Chinois"
+
+msgid "Japanese"
+msgstr "Japonais"
+
+msgid "Korean"
+msgstr "Coréen"
+
+msgid "Back to list"
+msgstr "Retour à la liste"
+
+msgid "Song Names"
+msgstr "Noms des chansons"
+
+msgid "File Name"
+msgstr "Nom du fichier"
+
+msgid "Song Title"
+msgstr "Titre de la chanson"
+
+msgid "Clear Playlist"
+msgstr "Vider la playlist"
+
+msgid "Remove all the songs from the playlist?"
+msgstr "Retirer toutes les chansons de la playlist ?"
+
+msgid "No songs in this folder"
+msgstr "Aucune chanson dans ce dossier"
+
+msgid "The songs are already in the playlist"
+msgstr "Les chansons sont déjà dans la playlist"
+
+msgid "1 song added to the playlist"
+msgstr "1 chanson ajoutée à la playlist"
+
+msgid "%d songs added to the playlist"
+msgstr "%d chansons ajoutées à la playlist"
+
+msgid "Esperanto"
+msgstr "Espéranto"
+
+msgid "Javanese"
+msgstr "Javanais"
+
+msgid "Kannada"
+msgstr "Kannada"
+
+msgid "Kashmiri"
+msgstr "Cachemiri"
+
+msgid "Kazakh"
+msgstr "Kazakh"
+
+msgid "Could not change language. The font file jp.ttf is missing from the WiiMC folder!"
+msgstr "Impossible de changer de langue. Le fichier de police jp.ttf manque dans le dossier de WiiMC !"
+
+msgid "Remote Power Button"
+msgstr "Bouton d'alimentation de la télécommande"
+
+msgid "Closes WiiMC"
+msgstr "Ferme WiiMC"
+
+msgid "Turns Off the Remote"
+msgstr "Éteint la télécommande"
+
+msgid "Track"
+msgstr "Piste"
+
+msgid "Move"
+msgstr "Déplacer"
+
+msgid "Remove from playlist"
+msgstr "Retirer de la playlist"
+
+msgid "Up/Down: move  -  A: done  -  B: cancel"
+msgstr "Haut/Bas : déplacer  -  A : terminé  -  B : annuler"
+
+msgid "General"
+msgstr "Général"
+
+msgid "Screen"
+msgstr "Écran"
+
+msgid "Artwork and Screensaver"
+msgstr "Pochettes et économiseur"
+
+msgid "Online Media and Radio"
+msgstr "Médias en ligne et radio"
+
+msgid "Advanced Settings"
+msgstr "Réglages avancés"
+
+msgid "Buffer Before Playing"
+msgstr "Attente avant lecture"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Sort by"
+msgstr "Trier par"
+
+msgid "Ascending"
+msgstr "Croissant"
+
+msgid "Descending"
+msgstr "Décroissant"
+
+msgid "My Lists"
+msgstr "Mes listes"
+
+msgid "Lists Folder"
+msgstr "Dossier des listes"
+
+msgid "Connecting to %s"
+msgstr "Connexion à %s"
+
+msgid "Waiting for the server"
+msgstr "En attente du serveur"
+
+msgid "Received %u KB"
+msgstr "%u Ko reçus"
+
+msgid "Cancelling..."
+msgstr "Annulation..."
+
+msgid "Press B to cancel"
+msgstr "Appuyez sur B pour annuler"
+
+msgid "This channel is %dx%d: too large for the Wii. Choose a channel at 480p or lower."
+msgstr "Cette chaîne est en %dx%d : trop grande pour la Wii. Choisissez une chaîne en 480p ou moins."
+
+msgid "Playback stopped: this channel (%dx%d) is too heavy for the Wii to play smoothly. Choose a channel at 480p or lower."
+msgstr "Lecture arrêtée : cette chaîne (%dx%d) est trop lourde pour la Wii. Choisissez une chaîne en 480p ou moins."
+
+msgid "This channel's format was not recognized: it may be encrypted or in a format WiiMC does not support. Choose another channel."
+msgstr "Format de la chaîne non reconnu : elle est peut-être chiffrée ou dans un format que WiiMC ne prend pas en charge. Choisissez une autre chaîne."
+
+msgid "The video format of this channel (%s) is not supported by the Wii. Choose another channel."
+msgstr "Le format vidéo de cette chaîne (%s) n'est pas pris en charge par la Wii. Choisissez une autre chaîne."
+
+msgid "The video format of this channel is not supported by the Wii. Choose another channel."
+msgstr "Le format vidéo de cette chaîne n'est pas pris en charge par la Wii. Choisissez une autre chaîne."
+
+msgid "Channel Quality"
+msgstr "Qualité des chaînes"
+
+msgid "Channel Frame Dropping"
+msgstr "Saut d'images (chaînes)"
+
+msgid "Stop Channels Too Heavy"
+msgstr "Arrêter les chaînes trop lourdes"
+
+msgid "Channel Skip Deblocking Filter"
+msgstr "Ignorer le filtre de déblocage (chaînes)"
+
+msgid "Lowest"
+msgstr "La plus basse"
+
+msgid "Highest"
+msgstr "La plus haute"
+
+msgid "Up to"
+msgstr "Jusqu'à"
+
+msgid "The channel stopped: the server no longer sends it, or the connection is too slow. Try again, or choose another channel."
+msgstr "La chaîne s'est arrêtée : le serveur ne la diffuse plus ou la connexion est trop lente. Réessayez ou choisissez une autre chaîne."
+
+msgid "Check Certificates"
+msgstr "Vérifier les certificats"
+
+msgid "The secure connection (https) to the server failed. Try again later, or choose another channel."
+msgstr "La connexion sécurisée (https) au serveur a échoué. Réessayez plus tard ou choisissez une autre chaîne."
+
+msgid "The server's certificate is not valid (expired, or the Wii's date is wrong). To open it anyway, turn off Check Certificates in Settings - Online Media and Radio (advanced)."
+msgstr "Le certificat du serveur n'est pas valide (expiré, ou la date de la Wii est fausse). Pour l'ouvrir quand même, désactivez Vérifier les certificats dans Paramètres - Médias en ligne et radio (réglages avancés)."
+
+msgid "Random"
+msgstr "Aléatoire"
+
+msgid "Reconnecting..."
+msgstr "Reconnexion..."
+
+msgid "No data"
+msgstr "Aucune donnée"
+
+msgid "Server not responding"
+msgstr "Le serveur ne répond pas"
+
+msgid "The Wii could not connect to the network. Check the connection in the Wii Settings (and, if you use a USB network adapter, that it is plugged in)."
+msgstr "La Wii n'a pas pu se connecter au réseau. Vérifiez la connexion dans les Paramètres Wii (et, si vous utilisez un adaptateur réseau USB, qu'il est bien branché)."
+
+msgid "The USB drive does not answer. It may not get enough power from the Wii: try a powered USB hub, or unplug other USB devices."
+msgstr "Le disque USB ne répond pas. Il ne reçoit peut-être pas assez de courant de la Wii : essayez un hub USB alimenté, ou débranchez les autres appareils USB."
+
+
+msgid "Stable Click"
+msgstr "Clic stable"
+
+msgid "Sticky Rows"
+msgstr "Lignes magnétiques"
+
+msgid "Steady Pointer"
+msgstr "Anti-tremblement"
+
+msgid "Light"
+msgstr "Léger"
+
+msgid "Strong"
+msgstr "Fort"
+
+msgid "Pointer"
+msgstr "Pointeur"
+
+msgid "Anonymous"
+msgstr "Anonyme"
+
+msgid "Sources"
+msgstr "Sources"
+
+msgid "DLNA Folder Memory"
+msgstr "Mémoire des dossiers DLNA"
+
+msgid "Row Size"
+msgstr "Taille des lignes"
+
+msgid "Normal"
+msgstr "Normale"
+
+msgid "Small"
+msgstr "Petite"
+
+msgid "Large"
+msgstr "Grande"
+
+msgid "Extra Large"
+msgstr "Très grande"
+
+msgid "Open the player"
+msgstr "Ouvrir le lecteur"
+
+msgid "Based on WiiMC 3.1.0"
+msgstr "Basé sur WiiMC 3.1.0"
+
+msgid "WiiMC+ %s by Passha64, made with the help of AI."
+msgstr "WiiMC+ %s de Passha64, réalisé avec l'aide de l'IA."
+
+msgid "Radio Buffer"
+msgstr "Réserve radio"
+
+msgid "The device with the WiiMC+ folder was removed. Settings and resume points will not be saved until it is put back."
+msgstr "L'appareil contenant le dossier WiiMC+ a été retiré. Les réglages et les points de reprise ne seront pas enregistrés tant qu'il n'est pas remis."
+
+msgid "Playback stopped"
+msgstr "Lecture arrêtée"
+
+msgid "The video player stopped responding and cannot open other files. Restart WiiMC+."
+msgstr "Le lecteur vidéo ne répond plus et ne peut pas ouvrir d'autres fichiers. Redémarre WiiMC+."
+
+msgid "The video stopped responding for 20 seconds and was closed. The server or the device may have stopped sending data: try again."
+msgstr "La vidéo ne répondait plus depuis 20 secondes et a été fermée. Le serveur ou l'appareil a peut-être cessé d'envoyer des données : réessayez."
+
+msgid "Visible Area"
+msgstr "Zone visible"
+
+msgid "Whole picture"
+msgstr "Image entière"
+
+msgid "Position"
+msgstr "Position"
+
+msgid "Reset"
+msgstr "Réinitialiser"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "Make the frame touch the edges of the screen: the corners must be just visible."
+msgstr "Amenez le cadre au bord de l'écran : les coins doivent être tout juste visibles."
+
+msgid "Arrows: move the frame. A: change its size instead. B: leave without changes."
+msgstr "Flèches : déplacer le cadre. A : changer sa taille. B : quitter sans changer."
+
+msgid "Arrows: wider, narrower, taller, shorter. A: move it instead. B: leave without changes."
+msgstr "Flèches : plus large, plus étroit, plus haut, plus bas. A : le déplacer. B : quitter sans changer."
+
+msgid "Interface Zoom"
+msgstr "Zoom de l'interface"
+
+msgid "Scroll Bar"
+msgstr "Barre de défilement"
+
+msgid "Scroll Bar Click"
+msgstr "Clic sur la barre"
+
+msgid "Show Scroll Bar"
+msgstr "Afficher la barre"
+
+msgid "Held Up/Down"
+msgstr "Haut/Bas maintenus"
+
+msgid "Dots"
+msgstr "Points"
+
+msgid "Dots, light"
+msgstr "Points, clair"
+
+msgid "Dots, soft"
+msgstr "Points, doux"
+
+msgid "Equaliser"
+msgstr "Égaliseur"
+
+msgid "Glass"
+msgstr "Verre"
+
+msgid "Equaliser, with track"
+msgstr "Égaliseur, avec piste"
+
+msgid "Glass, with track"
+msgstr "Verre, avec piste"
+
+msgid "Go to the spot"
+msgstr "Aller à l'endroit"
+
+msgid "Next page"
+msgstr "Page suivante"
+
+msgid "When scrolling"
+msgstr "Au défilement"
+
+msgid "When pointed"
+msgstr "Au pointage"
+
+msgid "Progressive"
+msgstr "Progressif"
+
+msgid "Constant"
+msgstr "Constant"
+
+msgid "Starting the network..."
+msgstr "Démarrage du réseau..."
+
+msgid "Start Network"
+msgstr "Démarrage du réseau"
+
+msgid "At Start"
+msgstr "Au démarrage"
+
+msgid "When Needed"
+msgstr "Si nécessaire"
+
+msgid "Connection lost"
+msgstr "Connexion perdue"
+
+msgid "Waiting for it to come back..."
+msgstr "En attente de son retour..."
+
+msgid "Connection lost: waiting for it to come back..."
+msgstr "Connexion perdue : en attente de son retour..."
+
+msgid "The connection was lost for 10 minutes: playback stopped. Check the cable or the WiFi and the internet connection, then try again."
+msgstr "La connexion a été perdue pendant 10 minutes : lecture arrêtée. Vérifiez le câble ou le WiFi et la connexion internet, puis réessayez."
+
+msgid "Queue"
+msgstr "File d'attente"
+
+msgid "Live"
+msgstr "En direct"
+
+msgid "watched"
+msgstr "vu"
+
+msgid "Go to..."
+msgstr "Aller à..."
+
+msgid "Start"
+msgstr "Début"
+
+msgid "End"
+msgstr "Fin"
+
+msgid "Page"
+msgstr "Page"
+
+msgid "items"
+msgstr "éléments"
+
+msgid "page"
+msgstr "page"
+
+msgid "of"
+msgstr "sur"
+
+msgid "Now playing"
+msgstr "En lecture"
+
+msgid "ends at"
+msgstr "fin à"
+
+msgid "LIVE"
+msgstr "EN DIRECT"
+
+msgid "ON AIR"
+msgstr "À L'ANTENNE"
+
+msgid "Listening since"
+msgstr "Écoute depuis"
+
+msgid "previous / next station"
+msgstr "station précédente / suivante"
+
+msgid "UP NEXT"
+msgstr "À SUIVRE"
+
+msgid "Repeat: all"
+msgstr "Répéter : tout"
+
+msgid "Repeat: one"
+msgstr "Répéter : un"
+
+msgid "change channel"
+msgstr "changer de chaîne"
+
+msgid "now"
+msgstr "maintenant"
+
+msgid "QUEUE"
+msgstr "FILE D'ATTENTE"
+
+msgid "Reserve"
+msgstr "Réserve"
+
+msgid "Language, theme, start"
+msgstr "Langue, thème, démarrage"
+
+msgid "Speed, scrolling"
+msgstr "Vitesse, défilement"
+
+msgid "Visible area, zoom"
+msgstr "Zone visible, zoom"
+
+msgid "Resume, next video"
+msgstr "Reprise, vidéo suivante"
+
+msgid "Order, volume"
+msgstr "Ordre, volume"
+
+msgid "Language, look"
+msgstr "Langue, apparence"
+
+msgid "Covers, screensaver"
+msgstr "Pochettes, écran de veille"
+
+msgid "Quality, cache"
+msgstr "Qualité, cache"
+
+msgid "Shares, connection"
+msgstr "Partages, connexion"
+
+msgid "Languages, menus"
+msgstr "Langues, menus"
+
+msgid "The language of the sound, when the video has more than one."
+msgstr "La langue du son, quand la vidéo en a plusieurs."
+
+msgid "A video starts again from where you stopped watching it."
+msgstr "Une vidéo reprend là où vous l'aviez arrêtée."
+
+msgid "At the end of a video, the next one of the folder starts."
+msgstr "À la fin d'une vidéo, la suivante du dossier démarre."
+
+msgid "How much of a video from the network is loaded before it starts."
+msgstr "Quantité de vidéo chargée depuis le réseau avant de démarrer."
+
+msgid "Pg."
+msgstr "p."
+
+msgid "+ / - to change"
+msgstr "+ / - pour changer"
+
+msgid "B = Cancel"
+msgstr "B = Annuler"
+
+msgid "Space"
+msgstr "Espace"
+
+msgid "Original artwork"
+msgstr "Illustrations originales"
+
+msgid "Original logo"
+msgstr "Logo original"
+
+msgid "Remember the DLNA folders"
+msgstr "Mémoriser les dossiers DLNA"
+
+msgid "Yes: back to the last folder"
+msgstr "Oui : retour au dernier dossier"
+
+msgid "No: it starts from the beginning"
+msgstr "Non : on repart du début"
+
+msgid "YOUR SHARES"
+msgstr "VOS PARTAGES"
+
+msgid "Add SMB"
+msgstr "Ajouter SMB"
+
+msgid "Add FTP"
+msgstr "Ajouter FTP"
+
+msgid "port"
+msgstr "port"
+
+msgid "Muted"
+msgstr "Son coupé"
+
+msgid "Mute"
+msgstr "Couper le son"
+
+msgid "Only one track"
+msgstr "Une seule piste"
+
+msgid "%d of %d"
+msgstr "%d sur %d"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "Italian"
+msgstr "Italien"
+
+msgid "English"
+msgstr "Anglais"
+
+msgid "Spanish"
+msgstr "Espagnol"
+
+msgid "French"
+msgstr "Français"
+
+msgid "German"
+msgstr "Allemand"
+
+msgid "Portuguese"
+msgstr "Portugais"
+
+msgid "Russian"
+msgstr "Russe"
+
+msgid "Dutch"
+msgstr "Néerlandais"
+
+msgid "Polish"
+msgstr "Polonais"
+
+msgid "None"
+msgstr "Aucun"
+
+msgid "Audio and subtitles"
+msgstr "Audio et sous-titres"
+
+msgid "Picture format"
+msgstr "Format"
+
+msgid "LANGUAGE"
+msgstr "LANGUE"
+
+msgid "SUBTITLES"
+msgstr "SOUS-TITRES"
+
+msgid "A: choose · B: close"
+msgstr "A : choisir · B : fermer"
+
+msgid "Track %d"
+msgstr "Piste %d"
+
+msgid "No side bands"
+msgstr "Sans bandes sur les côtés"
+
+msgid "No top and bottom bands"
+msgstr "Sans bandes en haut et en bas"
+
+msgid "Stretch"
+msgstr "Étirer"
+
+msgid "Favourites"
+msgstr "Favoris"
+
+msgid "Save to a list"
+msgstr "Ajouter à une liste"
+
+msgid "A: add / remove · B: close"
+msgstr "A : ajouter / retirer · B : fermer"
+
+msgid "New list…"
+msgstr "Nouvelle liste…"
+
+msgid "List name"
+msgstr "Nom de la liste"
+
+msgid "The list could not be saved."
+msgstr "Impossible d'enregistrer la liste."
+
+msgid "OPTIONS"
+msgstr "OPTIONS"
+
+msgid "Rename"
+msgstr "Renommer"
+
+msgid "Remove from the list"
+msgstr "Retirer de la liste"
+
+msgid "Move up"
+msgstr "Monter"
+
+msgid "Move down"
+msgstr "Descendre"
+
+msgid "Save to a list…"
+msgstr "Ajouter à une liste…"
+
+msgid "Rename list"
+msgstr "Renommer la liste"
+
+msgid "Delete list"
+msgstr "Supprimer la liste"
+
+msgid "New name of the list · was: %s"
+msgstr "Nouveau nom de la liste · était : %s"
+
+msgid "There is already a list with this name, or it could not be renamed."
+msgstr "Une liste porte déjà ce nom, ou elle n'a pas pu être renommée."
+
+msgid "Delete the list?"
+msgstr "Supprimer la liste ?"
+
+msgid "The list could not be deleted."
+msgstr "Impossible de supprimer la liste."
+
+msgid "Favourite radios"
+msgstr "Radios favorites"
+
+msgid "Favourite channels"
+msgstr "Chaînes favorites"
+
+msgid "New radio list…"
+msgstr "Nouvelle liste de radios…"
+
+msgid "New channel list…"
+msgstr "Nouvelle liste de chaînes…"
+
+msgid "RADIO OR TV?"
+msgstr "RADIO OU TV ?"
+
+msgid "Radio stations"
+msgstr "Radios"
+
+msgid "TV channels"
+msgstr "Chaînes TV"
+
+msgid "Repeat"
+msgstr "Répéter"
+
+msgid "The Whole Queue"
+msgstr "Toute la file"
+
+msgid "One Song"
+msgstr "Un titre"
+
+msgid "Stop after this song"
+msgstr "Arrêter après ce titre"
+
+msgid "Don't stop after this song"
+msgstr "Ne pas arrêter après ce titre"
+
+msgid "Repeat: off"
+msgstr "Répéter : non"
+
+msgid "Repeat: the whole queue"
+msgstr "Répéter : toute la file"
+
+msgid "Repeat: this song"
+msgstr "Répéter : ce titre"
+
+msgid "Shuffle: on"
+msgstr "Aléatoire : oui"
+
+msgid "Shuffle: off"
+msgstr "Aléatoire : non"
+
+msgid "The songs of the queue in a random order."
+msgstr "Les titres de la file dans un ordre aléatoire."
+
+msgid "At the end of the queue it starts again, or the same song plays again."
+msgstr "À la fin de la file, elle recommence, ou le même titre est rejoué."
+
+msgid "Non-stop music"
+msgstr "Musique en continu"
+
+msgid "Non-stop Music"
+msgstr "Musique en continu"
+
+msgid "Non-stop Radio"
+msgstr "Radio en continu"
+
+msgid "Radio of non-stop music"
+msgstr "Radio de musique en continu"
+
+msgid "It starts when the queue is over"
+msgstr "Démarre à la fin de la file"
+
+msgid "Your favourite radios are empty: save a radio with its star first."
+msgstr "Vos radios favorites sont vides : enregistrez d'abord une radio avec son étoile."
+
+msgid "When the queue is over (Repeat off), a favourite radio starts."
+msgstr "À la fin de la file (Répéter désactivé), une radio favorite démarre."
+
+msgid "The favourite radio that starts when the queue is over."
+msgstr "La radio favorite qui démarre à la fin de la file."
+
+msgid "No radio"
+msgstr "Aucune radio"
+
+msgid "Shuffle, repeat, non-stop"
+msgstr "Aléatoire, répéter, en continu"
+
+msgid "Screen unreadable? Hold B"
+msgstr "Écran illisible ? Maintenez B"
+
+msgid "to start with the basic look."
+msgstr "pour démarrer avec l'apparence de base."
+
+msgid "Purple"
+msgstr "Violet"
+
+msgid "Graphite coral"
+msgstr "Graphite corail"
+
+msgid "Graphite blue"
+msgstr "Graphite bleu"
+
+msgid "Graphite gold"
+msgstr "Graphite or"
+
+msgid "Night"
+msgstr "Nuit"
+
+msgid "A: try the theme · B: close"
+msgstr "A : essayer le thème · B : fermer"
+
+msgid "Black Wii"
+msgstr "Wii noire"
+
+msgid "Black Wii red"
+msgstr "Wii noire rouge"
+
+msgid "Black Wii purple"
+msgstr "Wii noire violet"
+
+msgid "Black Wii gold"
+msgstr "Wii noire or"
+
+msgid "Wii red"
+msgstr "Wii rouge"
+
+msgid "Wii purple"
+msgstr "Wii violette"
+
+msgid "Wii gold"
+msgstr "Wii or"
+
+msgid "Paper"
+msgstr "Papier"
+
+msgid "Language and start"
+msgstr "Langue et démarrage"
+
+msgid "Turning off"
+msgstr "Extinction"
+
+msgid "Problems"
+msgstr "Problèmes"
+
+msgid "Lists"
+msgstr "Listes"
+
+msgid "Wii Remote"
+msgstr "Wiimote"
+
+msgid "The TV"
+msgstr "La TV"
+
+msgid "In the evening"
+msgstr "Le soir"
+
+msgid "Language and resume"
+msgstr "Langue et reprise"
+
+msgid "Picture and sound"
+msgstr "Image et son"
+
+msgid "Buttons"
+msgstr "Boutons"
+
+msgid "Videos from the network"
+msgstr "Vidéos du réseau"
+
+msgid "Order"
+msgstr "Ordre"
+
+msgid "When the queue ends"
+msgstr "À la fin de la file"
+
+msgid "Listening"
+msgstr "Écoute"
+
+msgid "Which ones"
+msgstr "Lesquels"
+
+msgid "How they look"
+msgstr "Leur apparence"
+
+msgid "Corrections"
+msgstr "Corrections"
+
+msgid "When"
+msgstr "Quand"
+
+msgid "What it shows"
+msgstr "Ce qui s'affiche"
+
+msgid "Channels and videos"
+msgstr "Chaînes et vidéos"
+
+msgid "Security"
+msgstr "Sécurité"
+
+msgid "How they open"
+msgstr "Ouverture"
+
+msgid "The folders"
+msgstr "Les dossiers"
+
+msgid "Radio"
+msgstr "Radio"
+
+msgid "Look"
+msgstr "Apparence"
+
+msgid "Pointer and Remote"
+msgstr "Pointeur et Wiimote"
+
+msgid "Screensaver"
+msgstr "Écran de veille"
+
+msgid "Folders"
+msgstr "Dossiers"
+
+msgid "Online"
+msgstr "En ligne"
+
+msgid "Starting Section"
+msgstr "Section de démarrage"
+
+msgid "Darker Screen"
+msgstr "Écran plus sombre"
+
+msgid "Show Subtitles"
+msgstr "Afficher les sous-titres"
+
+msgid "Repeats in Game Music"
+msgstr "Répétitions, musique de jeu"
+
+msgid "No repeats"
+msgstr "Aucune"
+
+msgid "1 time"
+msgstr "1 fois"
+
+msgid "%d times"
+msgstr "%d fois"
+
+msgid "Less shaking of the pointer when the hand trembles."
+msgstr "Moins de tremblement du pointeur quand la main tremble."
+
+msgid "The pointer stays on a row even if it just goes past its edge."
+msgstr "Le pointeur reste sur une ligne même s'il en effleure juste le bord."
+
+msgid "Pressing A, the pointer stops a moment: the click does not slip."
+msgstr "En appuyant sur A, le pointeur s'arrête un instant : le clic ne glisse pas."
+
+msgid "Where a click on the scroll bar takes the list."
+msgstr "Où un clic sur la barre de défilement emmène la liste."
+
+msgid "How the list moves while Up or Down is held."
+msgstr "Comment la liste défile quand Haut ou Bas est maintenu."
+
+msgid "The remote shakes a little when the pointer goes over a button."
+msgstr "La Wiimote vibre un peu quand le pointeur passe sur un bouton."
+
+msgid "What the Power button of the remote does."
+msgstr "Ce que fait le bouton Power de la Wiimote."
+
+msgid "The language of the menus and of the messages."
+msgstr "La langue des menus et des messages."
+
+msgid "The section WiiMC+ opens on."
+msgstr "La section sur laquelle WiiMC+ s'ouvre."
+
+msgid "Turns the Wii off after a time."
+msgstr "Éteint la Wii au bout d'un certain temps."
+
+msgid "Turns the Wii off if nothing is touched and nothing plays."
+msgstr "Éteint la Wii si rien n'est touché et que rien n'est lu."
+
+msgid "Where you go when you leave WiiMC+."
+msgstr "Où vous allez en quittant WiiMC+."
+
+msgid "Keeps a record of what happens, to send if something goes wrong."
+msgstr "Garde une trace de ce qui se passe, à envoyer en cas de problème."
+
+msgid "The colours and pictures of WiiMC+."
+msgstr "Les couleurs et les images de WiiMC+."
+
+msgid "The menus a little bigger. Videos are not changed."
+msgstr "Menus un peu plus grands. Les vidéos ne changent pas."
+
+msgid "How the bar on the right of the lists looks."
+msgstr "L'apparence de la barre à droite des listes."
+
+msgid "Film.mkv, or Film only."
+msgstr "Film.mkv, ou seulement Film."
+
+msgid "Where the menu is drawn: all of it inside the TV."
+msgstr "Où le menu est dessiné : tout à l'intérieur de la TV."
+
+msgid "The picture of the videos bigger or smaller."
+msgstr "L'image des vidéos plus grande ou plus petite."
+
+msgid "The picture of the videos moved."
+msgstr "L'image des vidéos déplacée."
+
+msgid "A wide video on a 4:3 TV: with bands, or the whole screen."
+msgstr "Une vidéo large sur une TV 4:3 : avec bandes, ou en plein écran."
+
+msgid "Big videos drawn in more pieces: sharper, a little slower."
+msgstr "Grandes vidéos dessinées en plusieurs morceaux : plus nettes, un peu plus lentes."
+
+msgid "European videos without jerks, if the TV accepts it. Component only."
+msgstr "Vidéos européennes sans saccades, si la TV l'accepte. Component uniquement."
+
+msgid "240p: the picture of old consoles, for CRT TVs."
+msgstr "240p : l'image des anciennes consoles, pour TV à tube."
+
+msgid "Less flicker of thin lines on CRT TVs."
+msgstr "Moins de scintillement des lignes fines sur les TV à tube."
+
+msgid "The picture as wide as the TV signal."
+msgstr "L'image aussi large que le signal de la TV."
+
+msgid "How the lines of the picture are sent to the TV."
+msgstr "Comment les lignes de l'image sont envoyées à la TV."
+
+msgid "Menus and videos darker, to watch in the evening. Turns Deflicker off."
+msgstr "Menus et vidéos plus sombres, pour regarder le soir. Désactive l'anti-scintillement."
+
+msgid "If a video is too heavy, some frames are skipped."
+msgstr "Si une vidéo est trop lourde, certaines images sont sautées."
+
+msgid "Lighter videos, a little more blocky."
+msgstr "Vidéos plus légères, un peu plus pixélisées."
+
+msgid "Low voices louder, loud bangs softer."
+msgstr "Voix faibles plus fortes, bruits forts atténués."
+
+msgid "With a sound system: the sound later or earlier than the picture."
+msgstr "Avec un système audio : le son plus tard ou plus tôt que l'image."
+
+msgid "How far back the button goes."
+msgstr "Jusqu'où le bouton recule."
+
+msgid "How far forward the button goes."
+msgstr "Jusqu'où le bouton avance."
+
+msgid "Longer: it starts later, but stops less if the network slows down."
+msgstr "Plus long : démarre plus tard, mais s'arrête moins si le réseau ralentit."
+
+msgid "The volume music starts with."
+msgstr "Le volume avec lequel la musique démarre."
+
+msgid "The name of the file, or the title written in the song."
+msgstr "Le nom du fichier, ou le titre inscrit dans le morceau."
+
+msgid "The cover big while the music plays."
+msgstr "La pochette en grand pendant la lecture de la musique."
+
+msgid "ADX and BRSTM only: how many times the song starts again from its loop."
+msgstr "ADX et BRSTM uniquement : combien de fois le morceau repart de sa boucle."
+
+msgid "With No, only the forced ones start (other languages, signs)."
+msgstr "Avec Non, seuls les sous-titres forcés s'affichent (autres langues, panneaux)."
+
+msgid "Which subtitles to choose, when a video has more than one."
+msgstr "Quels sous-titres choisir quand une vidéo en a plusieurs."
+
+msgid "The size of the letters."
+msgstr "La taille des lettres."
+
+msgid "The colour of the letters."
+msgstr "La couleur des lettres."
+
+msgid "Letters all as wide, as on American TV captions."
+msgstr "Lettres toutes de même largeur, comme dans les sous-titres TV américains."
+
+msgid "If the subtitles come before or after the voice."
+msgstr "Si les sous-titres arrivent avant ou après la voix."
+
+msgid "If the letters come out wrong, the language of the text."
+msgstr "Si les lettres s'affichent mal : la langue du texte."
+
+msgid "After how long without touching anything it starts."
+msgstr "Au bout de combien de temps sans rien toucher il démarre."
+
+msgid "A still picture gets darker (CRT and plasma TVs)."
+msgstr "Une image fixe s'assombrit (TV CRT et plasma)."
+
+msgid "The cover of the song playing."
+msgstr "La pochette du morceau en cours."
+
+msgid "The pictures of the Banner Folder, in the Videos section."
+msgstr "Les images du dossier Bannières, dans la section Vidéos."
+
+msgid "Higher: a sharper picture, but heavier for the Wii."
+msgstr "Plus élevée : image plus nette, mais plus lourde pour la Wii."
+
+msgid "If a channel is too heavy, some frames are skipped."
+msgstr "Si une chaîne est trop lourde, certaines images sont sautées."
+
+msgid "Lighter channels, a little more blocky."
+msgstr "Chaînes plus légères, un peu plus pixélisées."
+
+msgid "A channel the Wii cannot play smoothly stops and says so."
+msgstr "Une chaîne que la Wii ne peut pas lire correctement s'arrête et le signale."
+
+msgid "Longer: fewer breaks when the network slows down."
+msgstr "Plus longue : moins d'interruptions quand le réseau ralentit."
+
+msgid "Checks that the https sites are the real ones."
+msgstr "Vérifie que les sites https sont les vrais."
+
+msgid "Each section starts from its folder, or from the last one opened."
+msgstr "Chaque section repart de son dossier, ou du dernier ouvert."
+
+msgid "Where the Videos section opens."
+msgstr "Où la section Vidéos s'ouvre."
+
+msgid "Where the Music section opens."
+msgstr "Où la section Musiques s'ouvre."
+
+msgid "Where the covers are taken from."
+msgstr "D'où viennent les pochettes."
+
+msgid "The pictures of the screensaver."
+msgstr "Les images de l'écran de veille."
+
+msgid "Where your lists are saved."
+msgstr "Où vos listes sont enregistrées."
+
+msgid "The file of the channels and radios."
+msgstr "Le fichier des chaînes et des radios."
+
+msgid "The menu of the disc, or straight to the film."
+msgstr "Le menu du disque, ou directement le film."
+
+msgid "Video DVDs: only some Wii consoles can read them."
+msgstr "DVD vidéo : seules certaines Wii peuvent les lire."
+
+msgid "Nothing"
+msgstr "Rien"
+
+msgid "Not set"
+msgstr "—"
+
+msgid "Connection"
+msgstr "Connexion"
+
+msgid "Your shares"
+msgstr "Vos partages"
+
+msgid "Pointer Stability"
+msgstr "Stabilité du pointeur"
+
+msgid "Free"
+msgstr "Libre"
+
+msgid "Stable"
+msgstr "Stable"
+
+msgid "Very Stable"
+msgstr "Très stable"
+
+msgid "Free: no help"
+msgstr "Libre : aucune aide"
+
+msgid "Normal: less shaking, the click does not slip"
+msgstr "Normal : moins de tremblement, le clic ne glisse pas"
+
+msgid "Very Stable: shaking filtered out more"
+msgstr "Très stable : tremblement filtré davantage"
+
+msgid "Less shaking and a click that does not slip."
+msgstr "Moins de tremblement et un clic qui ne glisse pas."
+
+msgid "Heavy Video Smoothness"
+msgstr "Fluidité des vidéos lourdes"
+
+msgid "Best Quality"
+msgstr "Qualité maximale"
+
+msgid "Smoothest"
+msgstr "Fluidité maximale"
+
+msgid "If a video jerks, less detail to keep it smooth."
+msgstr "Si une vidéo saccade, moins de détails pour rester fluide."
+
+msgid "Channel Smoothness"
+msgstr "Fluidité des chaînes"
+
+msgid "Quality"
+msgstr "Qualité"
+
+msgid "Smoothness"
+msgstr "Fluidité"
+
+msgid "Quality: frames skipped only when needed"
+msgstr "Qualité : images sautées seulement si nécessaire"
+
+msgid "If a channel jerks, less detail to keep it smooth."
+msgstr "Si une chaîne saccade, moins de détails pour rester fluide."
+
+msgid "Short"
+msgstr "Courte"
+
+msgid "Long"
+msgstr "Longue"
+
+msgid "Very Long"
+msgstr "Très longue"
+
+msgid "Longest"
+msgstr "Maximale"
+
+msgid "Stable: also keeps the pointer on the row"
+msgstr "Stable : garde aussi le pointeur sur la ligne"
+
+msgid "Best Quality: every frame"
+msgstr "Qualité maximale : toutes les images"
+
+msgid "Normal: frames skipped only when needed"
+msgstr "Normal : images sautées seulement si nécessaire"
+
+msgid "Smoothest: less detail, smoother"
+msgstr "Fluidité maximale : moins de détails, plus fluide"
+
+msgid "Smoothness: less detail, smoother"
+msgstr "Fluidité : moins de détails, plus fluide"
+
+msgid "Automatic"
+msgstr "Automatique"
+
+msgid "Western Europe"
+msgstr "Europe occidentale"
+
+msgid "Central Europe"
+msgstr "Europe centrale"
+
+msgid "Cyrillic"
+msgstr "Cyrillique"
+
+msgid "Simplified Chinese"
+msgstr "Chinois simplifié"
+
+msgid "Traditional Chinese"
+msgstr "Chinois traditionnel"
+
+msgid "Language of the Subtitle Text"
+msgstr "Langue du texte des sous-titres"
+
+msgid "European Videos at 576p"
+msgstr "Vidéos européennes en 576p"
+
+msgid "During Videos Only"
+msgstr "Pendant les vidéos seulement"
+
+msgid "Off: the Wii's usual picture"
+msgstr "Désactivé : l'image habituelle de la Wii"
+
+msgid "During Videos Only: the Videos area and DVDs"
+msgstr "Pendant les vidéos seulement : zone Vidéos et DVD"
+
+msgid "Always: the menu too"
+msgstr "Toujours : le menu aussi"
+
+msgid "Black screen with a new TV? With Always: hold B at the start-up screen."
+msgstr "Écran noir avec une nouvelle TV ? Avec Toujours : maintenez B sur l'écran de démarrage."
+
+msgid "Can you see this screen well?"
+msgstr "Voyez-vous bien cet écran ?"
+
+msgid "Yes, keep it"
+msgstr "Oui, le garder"
+
+msgid "No, go back"
+msgstr "Non, revenir"
+
+msgid "It goes back by itself in %d s."
+msgstr "Retour automatique dans %d s."
+
+msgid "Your TV does not accept 576p."
+msgstr "Votre TV n'accepte pas le 576p."
+
+msgid "Black screen or trouble with the theme?"
+msgstr "Écran noir ou problème de thème ?"
+
+msgid "Hold B to put back the default theme and picture."
+msgstr "Maintenez B pour remettre le thème et l'image par défaut."
+
+msgid "Calibrate the TV"
+msgstr "Calibrer la TV"
+
+msgid "The TV, the sound and the edges of the screen."
+msgstr "La TV, le son et les bords de l'écran."
+
+msgid "Not done"
+msgstr "À faire"
+
+msgid "Redo: the Wii changed"
+msgstr "À refaire : la Wii a changé"
+
+msgid "Let's make WiiMC+ look right on your TV"
+msgstr "Faisons en sorte que WiiMC+ s'affiche bien sur votre TV"
+
+msgid "It takes a minute. What the Wii's settings already say:"
+msgstr "Cela prend une minute. Voici ce que j'ai déjà lu dans les réglages de la Wii :"
+
+msgid "Frequency"
+msgstr "Fréquence"
+
+msgid "480p output"
+msgstr "Sortie 480p"
+
+msgid "Sound"
+msgstr "Son"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Stéréo"
+
+msgid "Surround"
+msgstr "Surround"
+
+msgid "Later"
+msgstr "Plus tard"
+
+msgid "Begin"
+msgstr "Commencer"
+
+msgid "Next step"
+msgstr "Étape suivante"
+
+msgid "STEP %d OF %d"
+msgstr "ÉTAPE %d SUR %d"
+
+msgid "Which TV do you use?"
+msgstr "Quelle TV utilisez-vous ?"
+
+msgid "CRT TV"
+msgstr "TV à tube (CRT)"
+
+msgid "Thicker text and less flicker of thin lines"
+msgstr "Textes plus épais et moins de scintillement des lignes fines"
+
+msgid "Flat TV or projector"
+msgstr "TV plate ou projecteur"
+
+msgid "LCD, plasma, OLED, projector: a sharper picture"
+msgstr "LCD, plasma, OLED, projecteur : image plus nette"
+
+msgid "Which videos do you watch most?"
+msgstr "Quelles vidéos regardez-vous le plus ?"
+
+msgid "Asked because of the component cable with 480p."
+msgstr "Question posée à cause du câble component en 480p."
+
+msgid "From the internet or American"
+msgstr "D'internet ou américaines"
+
+msgid "30 or 60 frames: it stays at 60 Hz"
+msgstr "30 ou 60 images : reste à 60 Hz"
+
+msgid "European (TV, PAL DVDs)"
+msgstr "Européennes (TV, DVD PAL)"
+
+msgid "25 or 50 frames: 576p 50 Hz, without jerks. A test first."
+msgstr "25 ou 50 images : 576p 50 Hz, sans saccades. Un test d'abord."
+
+msgid "Where does the sound come from?"
+msgstr "D'où vient le son ?"
+
+msgid "From the TV"
+msgstr "De la TV"
+
+msgid "No delay to set"
+msgstr "Aucun délai à régler"
+
+msgid "A sound system"
+msgstr "Un système audio"
+
+msgid "Soundbar, amplifier... the sound may come late"
+msgstr "Barre de son, ampli... le son peut arriver en retard"
+
+msgid "Sound later by"
+msgstr "Son en retard de"
+
+msgid "Can you see all four corners?"
+msgstr "Voyez-vous les quatre coins ?"
+
+msgid "Menu edges: the corners must touch the edges of the TV. The other buttons: the picture of the videos, and pictures to set brightness and colours on the TV."
+msgstr "Bords du menu : les coins doivent toucher les bords de la TV. Les autres boutons : l'image des vidéos, et des images pour régler la luminosité et les couleurs de la TV."
+
+msgid "Menu edges"
+msgstr "Bords du menu"
+
+msgid "Video picture"
+msgstr "Image des vidéos"
+
+msgid "Colour bars"
+msgstr "Barres de couleur"
+
+msgid "Test card"
+msgstr "Mire"
+
+msgid "A or B: back"
+msgstr "A ou B : retour"
+
+msgid "Done! What I set"
+msgstr "Terminé ! Voici ce que j'ai réglé"
+
+msgid "CRT TV: thin lines without flicker"
+msgstr "TV à tube : lignes fines sans scintillement"
+
+msgid "Flat TV: the picture as wide as the signal"
+msgstr "TV plate : image aussi large que le signal"
+
+msgid "The picture as the Wii sends it"
+msgstr "L'image telle que la Wii l'envoie"
+
+msgid "European videos at 576p 50 Hz"
+msgstr "Vidéos européennes en 576p 50 Hz"
+
+msgid "Your TV does not accept 576p: 60 Hz as before"
+msgstr "Votre TV n'accepte pas le 576p : 60 Hz comme avant"
+
+msgid "60 Hz, the videos from the internet"
+msgstr "60 Hz, pour les vidéos d'internet"
+
+msgid "Sound from the TV: no delay"
+msgstr "Son de la TV : aucun délai"
+
+msgid "Sound system: the picture waits %d ms"
+msgstr "Système audio : l'image attend %d ms"
+
+msgid "Menu edges as you set them"
+msgstr "Bords du menu comme vous les avez réglés"
+
+msgid "Redo"
+msgstr "Refaire"
+
+msgid "Narrow Videos on 4:3 TV"
+msgstr "Vidéos étroites sur TV 4:3"
+
+msgid "Whole"
+msgstr "Entier"
+
+msgid "Fill"
+msgstr "Remplir"
+
+msgid "Bands at the sides: Fill makes every video as wide as the screen."
+msgstr "Bandes sur les côtés : avec Remplir, chaque vidéo occupe toute la largeur de l'écran."
+
+msgid "Where WiiMC+ opens."
+msgstr "Où WiiMC+ s'ouvre."
+
+msgid "Turn-off Timer"
+msgstr "Minuterie d'extinction"
+
+msgid "Turns the Wii off after a while."
+msgstr "Éteint la Wii au bout d'un moment."
+
+msgid "If you touch nothing."
+msgstr "Si vous ne touchez à rien."
+
+msgid "Action on Exit"
+msgstr "Action à la sortie"
+
+msgid "What Home > Exit does."
+msgstr "Ce que fait Home > Quitter"
+
+msgid "The language of the menus and messages."
+msgstr "La langue des menus et des messages."
+
+msgid "Saves what happens, to send if something goes wrong."
+msgstr "Enregistre ce qui se passe, à envoyer en cas de problème."
+
+msgid "Colours and pictures."
+msgstr "Couleurs et images."
+
+msgid "Zoom of the Interface"
+msgstr "Zoom de l'interface"
+
+msgid "Texts and buttons bigger or smaller."
+msgstr "Textes et boutons plus grands ou plus petits."
+
+msgid "Always with its track: you see how far it goes."
+msgstr "Toujours avec sa piste : on voit jusqu'où elle va."
+
+msgid "Film.mkv or just Film."
+msgstr "Film.mkv ou seulement Film."
+
+msgid "Less shaking and a click that does not slip"
+msgstr "Moins de tremblement et un clic qui ne glisse pas"
+
+msgid "Click on the Scroll Bar"
+msgstr "Clic sur la barre de défilement"
+
+msgid "Where a click on the bar takes you."
+msgstr "Où un clic sur la barre vous emmène."
+
+msgid "Up/Down Held"
+msgstr "Haut/Bas maintenus"
+
+msgid "How the list scrolls."
+msgstr "Comment la liste défile."
+
+msgid "Remote Rumble"
+msgstr "Vibration de la Wiimote"
+
+msgid "When the pointer goes over the buttons."
+msgstr "Quand le pointeur passe sur les boutons."
+
+msgid "Power Button"
+msgstr "Bouton Power"
+
+msgid "What the Power button of the remote does"
+msgstr "Ce que fait le bouton Power de la Wiimote"
+
+msgid "TV, sound and edges of the screen."
+msgstr "TV, son et bords de l'écran."
+
+msgid "Without jerks, if the TV accepts it. Component cable only."
+msgstr "Sans saccades, si la TV l'accepte. Câble component uniquement."
+
+msgid "Menus and videos darker, to watch in the evening."
+msgstr "Menus et vidéos plus sombres, pour regarder le soir."
+
+msgid "Language of the Audio"
+msgstr "Langue de l'audio"
+
+msgid "If the video has more than one."
+msgstr "Si la vidéo en a plusieurs."
+
+msgid "Resume Where You Were"
+msgstr "Reprendre où vous en étiez"
+
+msgid "Remembers the spot of every video."
+msgstr "Mémorise l'endroit de chaque vidéo."
+
+msgid "Next Video"
+msgstr "Vidéo suivante"
+
+msgid "When a video ends."
+msgstr "Quand une vidéo se termine."
+
+msgid "If a video jerks, it takes away detail."
+msgstr "Si une vidéo saccade, réduit le détail."
+
+msgid "Even Volume"
+msgstr "Volume uniforme"
+
+msgid "Raises low voices, lowers the bangs."
+msgstr "Relève les voix faibles, atténue les bruits forts."
+
+msgid "Jump Back"
+msgstr "Saut en arrière"
+
+msgid "How far back the button goes"
+msgstr "Jusqu'où le bouton recule"
+
+msgid "Jump Forward"
+msgstr "Saut en avant"
+
+msgid "How far forward the button goes"
+msgstr "Jusqu'où le bouton avance"
+
+msgid "The queue in a random order."
+msgstr "La file dans un ordre aléatoire."
+
+msgid "The whole queue or one song."
+msgstr "Toute la file ou un seul titre."
+
+msgid "Music Without a Break"
+msgstr "Musique en continu"
+
+msgid "It goes on with more music."
+msgstr "Continue avec d'autres musiques."
+
+msgid "Radio Without a Break"
+msgstr "Radio en continu"
+
+msgid "A radio starts."
+msgstr "Une radio démarre."
+
+msgid "The one it starts with."
+msgstr "Celle avec laquelle elle démarre."
+
+msgid "File name or title of the song."
+msgstr "Nom du fichier ou titre du morceau."
+
+msgid "A big cover while it plays."
+msgstr "Grande pochette pendant la lecture."
+
+msgid "ADX and BRSTM only: how many times it starts again."
+msgstr "ADX et BRSTM uniquement : combien de fois il repart."
+
+msgid "With No only the forced ones start (parts in another language, signs)."
+msgstr "Avec Non, seuls les sous-titres forcés s'affichent (autres langues, panneaux)"
+
+msgid "Which track to choose."
+msgstr "Quelle piste choisir."
+
+msgid "Text Size"
+msgstr "Taille"
+
+msgid "Of the text."
+msgstr "Du texte."
+
+msgid "Of the text"
+msgstr "Du texte"
+
+msgid "If they come before or after the voice."
+msgstr "S'ils arrivent avant ou après la voix."
+
+msgid "If the letters come out wrong."
+msgstr "Si les lettres s'affichent mal."
+
+msgid "If you touch nothing"
+msgstr "Si vous ne touchez à rien"
+
+msgid "Darkens the still picture (CRT and plasma TVs)."
+msgstr "Assombrit l'image fixe (TV CRT et plasma)."
+
+msgid "Pictures of the Banner Folder, in the Videos section."
+msgstr "Images du dossier Bannières, dans la section Vidéos"
+
+msgid "Higher = heavier."
+msgstr "Plus haut = plus lourd"
+
+msgid "If a channel jerks, it takes away detail."
+msgstr "Si une chaîne saccade, réduit le détail."
+
+msgid "Stop the Channels Too Heavy"
+msgstr "Arrêter les chaînes trop lourdes"
+
+msgid "Instead of letting them jerk."
+msgstr "Au lieu de les laisser saccader."
+
+msgid "Reserve of the Radio"
+msgstr "Réserve de la radio"
+
+msgid "Longer: fewer breaks."
+msgstr "Plus longue : moins d'interruptions."
+
+msgid "Check the Certificates"
+msgstr "Vérifier les certificats"
+
+msgid "Safety of the https sites."
+msgstr "Sécurité des sites https"
+
+msgid "Each section starts from its own or from the last."
+msgstr "Chaque section repart de la sienne ou de la dernière"
+
+msgid "Videos (folder)"
+msgstr "Vidéos"
+
+msgid "Music (folder)"
+msgstr "Musiques"
+
+msgid "Covers (folder)"
+msgstr "Pochettes"
+
+msgid "Where it takes the covers from."
+msgstr "D'où il prend les pochettes."
+
+msgid "Banners (folder)"
+msgstr "Bannières"
+
+msgid "Lists (folder)"
+msgstr "Listes"
+
+msgid "Where it saves your lists."
+msgstr "Où il enregistre vos listes."
+
+msgid "Online Media (folder)"
+msgstr "Médias en ligne"
+
+msgid "Wait Before Playing"
+msgstr "Attente avant lecture"
+
+msgid "Longer: it starts later, stops less."
+msgstr "Plus longue : démarre plus tard, s'arrête moins."
+
+msgid "Switched Off"
+msgstr "Désactivé"
+
+msgid "576p 50 Hz during the videos"
+msgstr "576p 50 Hz pendant les vidéos"
+
+msgid "576p TEST · 50 Hz"
+msgstr "TEST 576p · 50 Hz"
+
+msgid "A full picture at 50 Hz"
+msgstr "Image complète à 50 Hz"
+
+msgid "A full picture at 60 Hz"
+msgstr "Image complète à 60 Hz"
+
+msgid "A sharp picture"
+msgstr "Une image nette"
+
+msgid "All inside the screen"
+msgstr "Tout à l'intérieur de l'écran"
+
+msgid "Black screen with a new TV? Press B. With Always, hold B at the start-up screen."
+msgstr "Écran noir avec une nouvelle TV ? Appuyez sur B. Avec « Toujours », maintenez B sur l'écran de démarrage."
+
+msgid "CRT TV: Deflicker on"
+msgstr "TV à tube : anti-scintillement activé"
+
+msgid "Calibrated"
+msgstr "Calibrée"
+
+msgid "Choose"
+msgstr "Choisir"
+
+msgid "Edges: %d px at the sides, %d over, %d under"
+msgstr "Bords : %d px sur les côtés, %d au-dessus, %d en dessous"
+
+msgid "European videos without jerks"
+msgstr "Vidéos européennes sans saccades"
+
+msgid "Everything as in the Wii's settings"
+msgstr "Tout comme dans les réglages de la Wii"
+
+msgid "Finish"
+msgstr "Terminer"
+
+msgid "Flat TV"
+msgstr "TV plate"
+
+msgid "For the videos of the TV and of PAL DVDs"
+msgstr "Pour les vidéos de la TV et des DVD PAL"
+
+msgid "From the Wii, no forced 576p"
+msgstr "Depuis la Wii, pas de 576p forcé"
+
+msgid "I ask because you have the component cable with 480p."
+msgstr "Question posée parce que vous avez le câble component en 480p."
+
+msgid "I only ask you the rest: what TV it is, where the sound comes from and the edges of the screen."
+msgstr "Je ne vous demande que le reste : quelle TV, d'où vient le son et les bords de l'écran."
+
+msgid "If you press nothing, it goes back as before."
+msgstr "Si vous n'appuyez sur rien, je reviens comme avant."
+
+msgid "It stays at 60 Hz as before. European videos still play: only in slow movements, like pans, there may be a small jerk."
+msgstr "Reste à 60 Hz comme avant. Les vidéos européennes passent quand même : seuls les mouvements lents, comme les panoramiques, peuvent avoir une petite saccade."
+
+msgid "It takes a minute. These I already read from the Wii's settings:"
+msgstr "Cela prend une minute. Voici ce que j'ai déjà lu dans les réglages de la Wii :"
+
+msgid "Sound in sync"
+msgstr "Son synchronisé"
+
+msgid "Sound system: delay +%d ms"
+msgstr "Système audio : délai +%d ms"
+
+msgid "Soundbar, amplifier..."
+msgstr "Barre de son, ampli..."
+
+msgid "Sync test"
+msgstr "Test de synchro"
+
+msgid "TV"
+msgstr "TV"
+
+msgid "The TV goes dark a moment at the start and the end"
+msgstr "La TV s'assombrit un instant au début et à la fin"
+
+msgid "The Wii is now at %s and %s: did you change TV?"
+msgstr "La Wii est maintenant en %s et %s : avez-vous changé de TV ?"
+
+msgid "The menus too, without going dark"
+msgstr "Les menus aussi, sans assombrissement"
+
+msgid "The square flashes once a second: with - and + the picture waits until it is with the sound of a video you know."
+msgstr "Le carré clignote une fois par seconde : avec - et +, l'image attend d'être synchrone avec le son d'une vidéo que vous connaissez."
+
+msgid "Thin lines without flicker"
+msgstr "Lignes fines sans scintillement"
+
+msgid "To do: TV, sound and edges of the screen"
+msgstr "À faire : TV, son et bords de l'écran"
+
+msgid "Tools to set brightness and colours of the TV"
+msgstr "Outils pour régler la luminosité et les couleurs de la TV"
+
+msgid "With the cross widen or narrow, with A move them all together."
+msgstr "Avec la croix, élargissez ou réduisez ; avec A, déplacez-les tous ensemble."
+
+msgid "Stop when the corners touch the edge of the TV."
+msgstr "Arrêtez-vous quand les coins touchent le bord de la TV."
+
+msgid "Online and Radio"
+msgstr "En ligne et radio"
+
+msgid "With the cross you move them all together, with A you widen or narrow them again."
+msgstr "Avec la croix, vous les déplacez tous ensemble ; avec A, vous les élargissez ou réduisez de nouveau."
+
+msgid "Your TV does not accept 576p"
+msgstr "Votre TV n'accepte pas le 576p"
+
+msgid "off"
+msgstr "désactivé"
+
+msgid "on"
+msgstr "activé"
+
+msgid "sound from the TV"
+msgstr "son de la TV"
+
+msgid "sound from the sound system"
+msgstr "son du système audio"
+
+msgid "Tube TV"
+msgstr "TV à tube"
+
+msgid "With - and + until the voices of a video go with the lips."
+msgstr "Avec - et + jusqu'à ce que les voix d'une vidéo suivent les lèvres."
+
+msgid "Stop the music to hear the beep."
+msgstr "Arrêtez la musique pour entendre le bip."
+
+msgid "A beep every second: with - and + until the square flashes with it."
+msgstr "Un bip chaque seconde : avec - et + jusqu'à ce que le carré clignote en même temps."
+
+msgid "With - and + make the square flash with the beep."
+msgstr "Avec - et +, faites clignoter le carré en même temps que le bip."
+
+msgid "A list name cannot have / \\ : * ? \" < > |"
+msgstr "Un nom de liste ne peut pas contenir / \\ : * ? \" < > |"
+
+msgid "New name in \"%s\" · was: %s"
+msgstr "Nouveau nom dans « %s » · était : %s"
+
+msgid "\"%s\" goes from My Lists, with its stations. It cannot be undone."
+msgstr "« %s » est supprimée de Mes listes, avec ses stations. Action irréversible."
+
+msgid "CRT TV in 480p: Deflicker off"
+msgstr "TV à tube en 480p : anti-scintillement désactivé"
+
+msgid "Double Strike (240p)"
+msgstr "Double Strike (240p)"
+
+msgid "The picture of the old consoles: sharper on tube TVs."
+msgstr "L'image des anciennes consoles : plus nette sur les TV à tube."
+
+msgid "Picture"
+msgstr "Image"
+
+msgid "Less flicker of thin lines on tube TVs; a little softer."
+msgstr "Moins de scintillement des lignes fines sur les TV à tube ; un peu plus douce."
+
+msgid "Picture Width"
+msgstr "Largeur de l'image"
+
+msgid "720: as wide as the signal, no black edges on flat TVs."
+msgstr "720 : aussi large que le signal, sans bords noirs sur les TV plates."
+
+msgid "Move the edges so that the whole menu is on the screen."
+msgstr "Déplacez les bords pour que tout le menu tienne à l'écran."
+
+msgid "Sharper HD Videos"
+msgstr "Vidéos HD plus nettes"
+
+msgid "Wide videos with more pixels. Automatic: only those."
+msgstr "Les vidéos larges avec plus de pixels. Automatique : seulement celles-là."
+
+msgid "Sound Delay"
+msgstr "Décalage du son"
+
+msgid "If the voices come before or after the lips."
+msgstr "Si les voix arrivent avant ou après les lèvres."
+
+msgid "Interlaced Videos"
+msgstr "Vidéos entrelacées"
+
+msgid "DVDs in 480p: as they are, done by the TV, or softened."
+msgstr "DVD en 480p : tels quels, faits par la TV, ou adoucis."
+
+msgid "As They Are"
+msgstr "Tels quels"
+
+msgid "Softened"
+msgstr "Adoucis"
+
+msgid "Rows"
+msgstr "Lignes"
+
+msgid "Compact"
+msgstr "Compactes"
+
+msgid "Compact: more files and more of each name, as in WiiMC (lists of files)."
+msgstr "Compactes : plus de fichiers et de lettres de chaque nom, comme dans WiiMC (listes de fichiers)."
+
+msgid "Medium"
+msgstr "Moyennes"
+
+msgid "Normal: skips when needed; large videos less sharp"
+msgstr "Normal : saute si nécessaire ; grandes vidéos moins nettes"
+
+msgid "Flipnotes"
+msgstr "Flipnote"
+
+msgid "Once"
+msgstr "Une fois"
+
+msgid "Animations from Flipnote Studio (DSi, 3DS)."
+msgstr "Animations de Flipnote Studio (DSi, 3DS)."
+
+msgid "Online Video Smoothness"
+msgstr "Fluidité des vidéos en ligne"
+
+msgid "YouTube and the other videos of Online Media."
+msgstr "YouTube et les autres vidéos des Médias en ligne."
+
+
+msgid "The server answered but sent nothing. It may be a live broadcast it cannot send, or a video that is not available: try again later or choose another one."
+msgstr "Le serveur a répondu mais n'a rien envoyé. C'est peut-être un direct qu'il ne peut pas envoyer, ou une vidéo non disponible : réessayez plus tard ou choisissez-en une autre."
+
+msgid "Video Zoom"
+msgstr "Zoom de la vidéo"
+
+msgid "B + A: back to 100%"
+msgstr "B + A : retour à 100%"
+
+msgid "Reading the disc's keys (%d of %d)"
+msgstr "Lecture des clés du disque (%d sur %d)"
+
+msgid "large"
+msgstr "gros caractères"
+
+msgid "for children"
+msgstr "pour enfants"
+
+msgid "for the deaf"
+msgstr "malentendants"
+
+msgid "for the deaf, large"
+msgstr "malentendants, gros caractères"
+
+msgid "for the deaf, for children"
+msgstr "malentendants, pour enfants"
+
+msgid "forced"
+msgstr "forcés"
+
+msgid "commentary"
+msgstr "commentaires"
+
+msgid "commentary, large"
+msgstr "commentaires, gros caractères"
+
+msgid "commentary, for children"
+msgstr "commentaires, pour enfants"

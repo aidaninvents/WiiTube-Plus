@@ -1,0 +1,2883 @@
+msgid "********"
+msgstr "••••••••"
+
+msgid "Videos"
+msgstr "Видео"
+
+msgid "Music"
+msgstr "Музыка"
+
+msgid "Pictures"
+msgstr "Фото"
+
+msgid "Online Media"
+msgstr "Онлайн-медиа"
+
+msgid "Please Wait"
+msgstr "Подождите"
+
+msgid "Error"
+msgstr "Ошибка"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Retry"
+msgstr "Повторить"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Information"
+msgstr "Информация"
+
+msgid "Credits"
+msgstr "Авторы"
+
+msgid "Play"
+msgstr "Воспроизвести"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Single Play"
+msgstr "Одиночное воспроизведение"
+
+msgid "Continuous Play"
+msgstr "Непрерывное воспроизведение"
+
+msgid "Shuffle"
+msgstr "Перемешать"
+
+msgid "Loop"
+msgstr "Повтор"
+
+msgid "Continuous"
+msgstr "Непрерывно"
+
+msgid "Playlist"
+msgstr "Плейлист"
+
+msgid "Restart"
+msgstr "Сначала"
+
+msgid "Loading..."
+msgstr "Загрузка..."
+
+msgid "Global"
+msgstr "Глобальные"
+
+msgid "Network"
+msgstr "Сеть"
+
+msgid "Subtitles"
+msgstr "Субтитры"
+
+msgid "Subtitle Delay"
+msgstr "Задержка субтитров"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "On"
+msgstr "Вкл."
+
+msgid "Off"
+msgstr "Выкл."
+
+msgid "Always"
+msgstr "Всегда"
+
+msgid "Disabled"
+msgstr "Отключено"
+
+msgid "Skip Backward"
+msgstr "Назад"
+
+msgid "Skip Forward"
+msgstr "Вперед"
+
+msgid "Single"
+msgstr "Одиночное"
+
+msgid "now playing"
+msgstr "сейчас играет"
+
+msgid "Previous"
+msgstr "Предыдущий"
+
+msgid "Next"
+msgstr "Следующий"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "DVD"
+msgstr "DVD"
+
+msgid "Go back"
+msgstr "Назад"
+
+msgid "Update Available"
+msgstr "Доступно обновление"
+
+msgid "An update is available!"
+msgstr "Доступно обновление!"
+
+msgid "Update now"
+msgstr "Обновить сейчас"
+
+msgid "Update later"
+msgstr "Обновить позже"
+
+msgid "Online media file not found."
+msgstr "Файл онлайн-медиа не найден."
+
+msgid "Unrecognized DVD format!"
+msgstr "Нераспознанный формат DVD!"
+
+msgid "Port cannot be blank!"
+msgstr "Порт не может быть пустым!"
+
+msgid "Port is not a number!"
+msgstr "Порт не является числом!"
+
+msgid "Port is outside the allowed range (4-49151)!"
+msgstr "Порт вне разрешенного диапазона (4-49151)!"
+
+msgid "Settings - Global"
+msgstr "Настройки - Глобальные"
+
+msgid "Settings - Videos"
+msgstr "Настройки - Видео"
+
+msgid "Settings - Music"
+msgstr "Настройки - Музыка"
+
+msgid "Settings - Pictures"
+msgstr "Настройки - Фото"
+
+msgid "Settings - Online Media"
+msgstr "Настройки - Онлайн-медиа"
+
+msgid "Settings - Network"
+msgstr "Настройки - Сеть"
+
+msgid "Settings - DVD"
+msgstr "Настройки - DVD"
+
+msgid "File Extensions"
+msgstr "Расширения файлов"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Volume"
+msgstr "Громкость"
+
+msgid "Exit Action"
+msgstr "При выходе"
+
+msgid "Wiimote Rumble"
+msgstr "Вибрация Wiimote"
+
+msgid "Hide"
+msgstr "Спрятать"
+
+msgid "Show"
+msgstr "Показать"
+
+msgid "Auto"
+msgstr "Автоматически"
+
+msgid "Return to Wii Menu"
+msgstr "Вернуться в меню Wii"
+
+msgid "Power Off Wii"
+msgstr "Выключить Wii"
+
+msgid "Return to Loader"
+msgstr "Вернуться в загрузчик"
+
+
+msgid "Screen Zoom"
+msgstr "Масштаб экрана"
+
+msgid "Screen Position"
+msgstr "Позиция на экране"
+
+msgid "Frame Dropping"
+msgstr "Пропуск кадров"
+
+msgid "Aspect Ratio"
+msgstr "Соотношение сторон"
+
+msgid "Cache Fill"
+msgstr "Заполнение кэша"
+
+msgid "Audio Delay"
+msgstr "Задержка звука"
+
+msgid "Auto-Resume"
+msgstr "Автопродолжение"
+
+msgid "Videos Files Folder"
+msgstr "Папка с видео"
+
+msgid "Play Order"
+msgstr "Порядок проигрывания"
+
+msgid "Music Files Folder"
+msgstr "Папка с музыкой"
+
+msgid "Pictures Files Folder"
+msgstr "Папка с фото"
+
+msgid "Display Name"
+msgstr "Отображаемое имя"
+
+msgid "Share IP"
+msgstr "IP ресурса"
+
+msgid "Share Name"
+msgstr "Имя ресурса"
+
+msgid "Username"
+msgstr "Имя пользователя"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "New Share"
+msgstr "Новый ресурс"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Delete Share"
+msgstr "Удалить ресурс"
+
+msgid "Are you sure that you want to delete this share?"
+msgstr "Вы уверены, что хотите удалить этот ресурс?"
+
+msgid "IP"
+msgstr "IP"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "Mode"
+msgstr "Режим"
+
+msgid "New Site"
+msgstr "Новый сайт"
+
+msgid "Passive"
+msgstr "Пассивный"
+
+msgid "Active"
+msgstr "Активный"
+
+msgid "Delete Site"
+msgstr "Удалить сайт"
+
+msgid "Are you sure that you want to delete this site?"
+msgstr "Вы уверены, что хотите удалить этот сайт?"
+
+msgid "Port"
+msgstr "Порт"
+
+msgid "Error loading file!"
+msgstr "Ошибка загрузки файла!"
+
+msgid "Resume"
+msgstr "Продолжить"
+
+msgid "Stop Slideshow"
+msgstr "Остановить слайдшоу"
+
+msgid "Start Slideshow"
+msgstr "Запустить слайдшоу"
+
+msgid "Slideshow Delay"
+msgstr "Задержка слайдшоу"
+
+msgid "Online Media Folder"
+msgstr "Папка онлайн-медиа"
+
+msgid "Add SMB Share"
+msgstr "Добавить SMB-ресурс"
+
+msgid "Add FTP Site"
+msgstr "Добавить FTP-сайт"
+
+msgid "DVD Menu"
+msgstr "Меню DVD"
+
+msgid "Skip to Main Title"
+msgstr "К основному фильму"
+
+msgid "Unable to Initialize MPlayer"
+msgstr "Не удалось запустить MPlayer"
+
+msgid "Unable to find a valid working path"
+msgstr "Не удалось найти рабочий путь"
+
+msgid "Unable to change path to"
+msgstr "Не удалось сменить путь на"
+
+msgid "Out of memory: too many files!"
+msgstr "Недостаточно памяти: слишком много файлов!"
+
+msgid "Directory name is too long!"
+msgstr "Имя папки слишком длинное!"
+
+msgid "SD Card"
+msgstr "SD-карта"
+
+msgid "USB Mass Storage"
+msgstr "USB-хранилище"
+
+msgid "Data DVD"
+msgstr "DVD с данными"
+
+msgid "USB drive not found!"
+msgstr "USB-диск не найден!"
+
+msgid "SD card not found!"
+msgstr "SD-карта не найдена!"
+
+msgid "Loading DVD..."
+msgstr "Загрузка DVD..."
+
+msgid "No disc inserted!"
+msgstr "Не вставлен диск!"
+
+msgid "Unsupported DVD."
+msgstr "DVD не поддерживается."
+
+msgid "Up One Level"
+msgstr "На уровень вверх"
+
+msgid "Error opening"
+msgstr "Ошибка открытия"
+
+msgid "Warning"
+msgstr "Предупреждение"
+
+msgid "One or more pictures within this folder exceeds the maximum size (6 MB) and will not be viewable."
+msgstr "Одно или несколько фото в этой папке превышают максимальный размер (6 МБ) и не будут показаны."
+
+msgid "Error loading playlist!"
+msgstr "Ошибка загрузки плейлиста!"
+
+msgid "Playlist does not contain any supported entries!"
+msgstr "Плейлист не содержит поддерживаемых записей!"
+
+msgid "No Results Found"
+msgstr "Ничего не найдено"
+
+msgid "Your search did not match any media files."
+msgstr "По вашему запросу не найдено медиафайлов."
+
+msgid "Error opening file!"
+msgstr "Ошибка открытия файла!"
+
+msgid "Saving..."
+msgstr "Сохранение..."
+
+msgid "Error creating file!"
+msgstr "Ошибка создания файла!"
+
+msgid "Error saving file!"
+msgstr "Ошибка сохранения файла!"
+
+msgid "Playlist is Empty"
+msgstr "Плейлист пуст"
+
+
+msgid "Hover over items and push the + button to add them to your playlist."
+msgstr "Наведите на запись и нажмите +, чтобы добавить ее в плейлист."
+
+msgid "Exit Playlist"
+msgstr "Выйти из плейлиста"
+
+msgid "Update successful!"
+msgstr "Обновление успешно!"
+
+msgid "Update failed!"
+msgstr "Не удалось обновить!"
+
+msgid "Initializing network..."
+msgstr "Инициализация сети..."
+
+msgid "Check settings file."
+msgstr "Проверьте файл настроек."
+
+msgid "Share name is blank."
+msgstr "Имя ресурса не указано."
+
+msgid "Share IP is blank."
+msgstr "IP ресурса не указан."
+
+msgid "Invalid network share settings"
+msgstr "Неверные настройки сетевого ресурса"
+
+msgid "Connecting to network share..."
+msgstr "Подключение к сетевому ресурсу..."
+
+msgid "Failed to connect to network share."
+msgstr "Сбой подключения к сетевому ресурсу."
+
+msgid "IP is blank."
+msgstr "IP не указан."
+
+msgid "Username is blank."
+msgstr "Имя пользователя не указано."
+
+msgid "Password is blank."
+msgstr "Пароль не указан."
+
+msgid "Invalid FTP site settings"
+msgstr "Неверные настройки FTP-сайта"
+
+msgid "Connecting to FTP site..."
+msgstr "Подключение к FTP-сайту..."
+
+msgid "Failed to connect to FTP site."
+msgstr "Сбой подключения к FTP-сайту."
+
+msgid "Could not find a valid SD or USB device - one is required for normal operation."
+msgstr "Не найдено подходящее SD- или USB-устройство, необходимое для нормальной работы."
+
+msgid "Could not create folder"
+msgstr "Не удалось создать папку"
+
+msgid "Saving settings..."
+msgstr "Сохранение настроек..."
+
+msgid "Could not save settings to"
+msgstr "Не удалось сохранить настройки в"
+
+msgid "Thanks to"
+msgstr "Благодарности"
+
+msgid "This software is open source and may be copied, distributed, or modified under the terms of the GNU General Public License (GPL) Version 2."
+msgstr "Это программное обеспечение имеет открытый исходный код и может копироваться, распространяться или изменяться на условиях Стандартной общественной лицензии GNU (GPL) версии 2."
+
+msgid "Menu artwork"
+msgstr "Оформление меню"
+
+msgid "Coding & menu design"
+msgstr "Программирование и дизайн меню"
+
+msgid "Logo"
+msgstr "Логотип"
+
+msgid "Version"
+msgstr "Версия"
+
+msgid "Buffering..."
+msgstr "Буферизация..."
+
+msgid "Buffering"
+msgstr "Буферизация"
+
+msgid "Unable to initialize network (Error #:"
+msgstr "Не удалось инициализировать сеть (ошибка №:"
+
+msgid "Settings - Subtitles"
+msgstr "Настройки - Субтитры"
+
+msgid "Visibility"
+msgstr "Видимость"
+
+msgid "Delay"
+msgstr "Задержка"
+
+msgid "Codepage"
+msgstr "Кодировка"
+
+msgid "Subtitle Language"
+msgstr "Язык субтитров"
+
+msgid "Default"
+msgstr "По умолчанию"
+
+msgid "Could not change language. Not enough memory!"
+msgstr "Не удалось сменить язык. Недостаточно памяти!"
+
+msgid "Font Required"
+msgstr "Требуется шрифт"
+
+msgid "A new font is required to display this language."
+msgstr "Требуется новый шрифт, чтобы отобразить этот язык."
+
+msgid "Download font"
+msgstr "Скачать шрифт"
+
+msgid "Unable to save font file!"
+msgstr "Не удалось сохранить файл шрифта!"
+
+msgid "Out of Memory"
+msgstr "Недостаточно памяти"
+
+msgid "WiiMC does not have enough free memory to load the picture viewer."
+msgstr "У WiiMC недостаточно свободной памяти для запуска просмотра фото."
+
+msgid "Close MPlayer"
+msgstr "Закрыть MPlayer"
+
+msgid "Subtitle Codepage"
+msgstr "Кодировка субтитров"
+
+msgid "This directory contains more entries than the maximum allowed. Not all entries will be visible."
+msgstr "В этой папке больше записей, чем максимально возможно. Не все записи будут показаны."
+
+msgid "This playlist contains more entries than the maximum allowed. Not all entries will be visible."
+msgstr "В этом плейлисте больше записей, чем максимально возможно. Не все записи будут показаны."
+
+msgid "Downloading..."
+msgstr "Скачивание..."
+
+msgid "Unzipping..."
+msgstr "Распаковка..."
+
+msgid "Color"
+msgstr "Цвет"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "White"
+msgstr "Белый"
+
+msgid "Black"
+msgstr "Черный"
+
+msgid "Yellow"
+msgstr "Желтый"
+
+msgid "Red"
+msgstr "Красный"
+
+msgid "Coding"
+msgstr "Программирование"
+
+msgid "Sleep Timer"
+msgstr "Таймер сна"
+
+msgid "sec"
+msgstr "сек"
+
+msgid "min"
+msgstr "мин"
+
+msgid "Blue"
+msgstr "Синий"
+
+msgid "Green"
+msgstr "Зеленый"
+
+msgid "Grey"
+msgstr "Серый"
+
+msgid "Orange"
+msgstr "Оранжевый"
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Purple (Default)"
+msgstr "Фиолетовый (по умолчанию)"
+
+msgid "Auto-Play Next Video"
+msgstr "Автозапуск следующего видео"
+
+msgid "Adding files to playlist..."
+msgstr "Добавление файлов в плейлист..."
+
+msgid "Browser Folders"
+msgstr "Начальные папки"
+
+msgid "Static"
+msgstr "Фиксированные"
+
+msgid "Use Last Browsed"
+msgstr "Последняя открытая"
+
+msgid "Audio Language"
+msgstr "Язык звука"
+
+msgid "DVD Support"
+msgstr "Поддержка DVD"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Error loading YouTube file!"
+msgstr "Ошибка загрузки файла YouTube!"
+
+msgid "Rotate"
+msgstr "Повернуть"
+
+msgid "Resolution exceeds maximum allowed (1280x720)!"
+msgstr "Разрешение превышает максимум (1280x720)!"
+
+msgid "The current IOS has been altered (fake-signed). Functionality and/or stability may be adversely affected."
+msgstr "Текущий IOS изменен (fake-signed). Это может нарушить работу и стабильность."
+
+msgid "Online media file is invalid."
+msgstr "Файл онлайн-медиа недействителен."
+
+msgid "Subtitle font file not found. Subtitles will not be visible."
+msgstr "Файл шрифта субтитров не найден. Субтитры не будут отображаться."
+
+msgid "WiiMC does not have DVD access - AHBPROT is not enabled."
+msgstr "У WiiMC нет доступа к DVD - AHBPROT не включен."
+
+msgid "Starting Area"
+msgstr "Начальный раздел"
+
+msgid "Error downloading font file!"
+msgstr "Ошибка скачивания файла шрифта!"
+
+msgid "Error opening font file!"
+msgstr "Ошибка открытия файла шрифта!"
+
+msgid "Could not change language. The font file is corrupted!"
+msgstr "Не удалось сменить язык. Файл шрифта поврежден!"
+
+msgid "YouTube Quality"
+msgstr "Качество YouTube"
+
+msgid "Low (400x240)"
+msgstr "Низкое (400x240)"
+
+msgid "Medium (480x360)"
+msgstr "Среднее (480x360)"
+
+msgid "High (854x480)"
+msgstr "Высокое (854x480)"
+
+msgid "The current IOS is unsupported. Functionality and/or stability may be adversely affected."
+msgstr "Текущий IOS не поддерживается. Это может нарушить работу и стабильность."
+
+msgid "Screensaver Delay"
+msgstr "Задержка заставки"
+
+msgid "Inactivity Shutdown"
+msgstr "Выключение при бездействии"
+
+msgid "Invalid subtitle delay."
+msgstr "Недопустимая задержка субтитров."
+
+msgid "hours"
+msgstr "ч"
+
+msgid "Video too heavy"
+msgstr "Видео слишком тяжелое"
+
+msgid "This video is %dx%d: too large for the Wii (maximum 1280x1024). Convert it to 640x480 to watch it."
+msgstr "Это видео %dx%d: слишком большое для Wii (максимум 1280x1024). Преобразуйте его в 640x480, чтобы смотреть."
+
+msgid "Playback stopped: this video (%dx%d) is too heavy for the Wii to play smoothly. Convert it to 640x480 (H.264 Baseline or XviD)."
+msgstr "Воспроизведение остановлено: это видео (%dx%d) слишком тяжелое для плавного воспроизведения на Wii. Преобразуйте его в 640x480 (H.264 Baseline или XviD)."
+
+msgid "Playback stopped: the Wii does not have enough memory for this channel (%dx%d). Choose a channel at 480p or lower."
+msgstr "Воспроизведение остановлено: Wii не хватает памяти для этого канала (%dx%d). Выберите канал 480p или ниже."
+
+msgid "Playback stopped: the Wii does not have enough memory for this video (%dx%d). Convert it to 640x480 (H.264 Baseline or XviD)."
+msgstr "Воспроизведение остановлено: Wii не хватает памяти для этого видео (%dx%d). Преобразуйте его в 640x480 (H.264 Baseline или XviD)."
+
+msgid "Playback stopped: the Wii does not have enough memory for this file."
+msgstr "Воспроизведение остановлено: Wii не хватает памяти для этого файла."
+
+msgid "Video not supported"
+msgstr "Видео не поддерживается"
+
+msgid "File not found. It may have been moved, renamed or deleted."
+msgstr "Файл не найден. Возможно, его переместили, переименовали или удалили."
+
+msgid "The device or network share is not connected."
+msgstr "Устройство или сетевой ресурс не подключены."
+
+msgid "Could not open the file: the connection to the server failed or timed out. Try again."
+msgstr "Не удалось открыть файл: не удалось соединиться с сервером или истекло время ожидания. Повторите попытку."
+
+msgid "File format not recognized. The file may be incomplete, damaged, or in a format WiiMC does not support."
+msgstr "Формат файла не распознан. Файл может быть неполным, поврежденным или в формате, который WiiMC не поддерживает."
+
+msgid "The connection dropped while opening the file. Try again."
+msgstr "Соединение прервалось при открытии файла. Повторите попытку."
+
+msgid "Neither the video nor the audio of this file is in a supported format."
+msgstr "Ни видео, ни звук этого файла не в поддерживаемом формате."
+
+msgid "The video format of this file (%s) is not supported by the Wii. Convert it to H.264 Baseline or XviD, 640x480."
+msgstr "Формат видео этого файла (%s) не поддерживается Wii. Преобразуйте его в H.264 Baseline или XviD, 640x480."
+
+msgid "The video format of this file is not supported by the Wii (for example HEVC/H.265, VP9 or AV1). Convert it to H.264 Baseline or XviD, 640x480."
+msgstr "Формат видео этого файла не поддерживается Wii (например, HEVC/H.265, VP9 или AV1). Преобразуйте его в H.264 Baseline или XviD, 640x480."
+
+msgid "Reconnecting to server..."
+msgstr "Повторное подключение к серверу..."
+
+msgid "Close video"
+msgstr "Закрыть видео"
+
+msgid "This link no longer works (HTTP %d): the file was removed or moved on the server."
+msgstr "Эта ссылка больше не работает (HTTP %d): файл удален или перемещен на сервере."
+
+msgid "The server refused access to this file (HTTP %d)."
+msgstr "Сервер отказал в доступе к этому файлу (HTTP %d)."
+
+msgid "The server has a problem (HTTP %d). Try again later."
+msgstr "На сервере возникла проблема (HTTP %d). Повторите позже."
+
+msgid "The server rejected the request (HTTP %d)."
+msgstr "Сервер отклонил запрос (HTTP %d)."
+
+msgid "Server address not found. Check the link and your internet connection."
+msgstr "Адрес сервера не найден. Проверьте ссылку и подключение к интернету."
+
+msgid "The server did not answer. It may be offline or overloaded. Try again later."
+msgstr "Сервер не отвечает. Возможно, он выключен или перегружен. Повторите позже."
+
+msgid "Now Playing"
+msgstr "Сейчас играет"
+
+msgid "Invalid DVD."
+msgstr "Недопустимый DVD."
+
+msgid "DVD playback is not supported on this Wii."
+msgstr "Воспроизведение DVD на этой Wii не поддерживается."
+
+msgid "Videos Folder"
+msgstr "Папка видео"
+
+msgid "Music Folder"
+msgstr "Папка музыки"
+
+msgid "Art Folder"
+msgstr "Папка обложек"
+
+msgid "Banner Folder"
+msgstr "Папка баннеров"
+
+msgid "Artwork Viewer"
+msgstr "Просмотр обложек"
+
+msgid "Banner Screensaver"
+msgstr "Заставка с баннерами"
+
+msgid "Screensaver Art"
+msgstr "Обложки в заставке"
+
+msgid "Screensaver Banners"
+msgstr "Баннеры в заставке"
+
+msgid "Force Fullscreen in 4:3"
+msgstr "Полный экран в 4:3"
+
+msgid "Volume Normalizer"
+msgstr "Нормализация громкости"
+
+msgid "Deflicker"
+msgstr "Устранение мерцания"
+
+msgid "Set VI Width to 720"
+msgstr "Ширина VI 720"
+
+msgid "Skip Deblocking Filter"
+msgstr "Пропуск деблокинга"
+
+msgid "Force 576p"
+msgstr "Принудительно 576p"
+
+msgid "Enhanced Resolution"
+msgstr "Улучшенное разрешение"
+
+msgid "Interlacing"
+msgstr "Чересстрочность"
+
+msgid "Internal Loops"
+msgstr "Внутренние циклы"
+
+msgid "JPEG Resample"
+msgstr "Передискретизация JPEG"
+
+msgid "Night Filter"
+msgstr "Ночной фильтр"
+
+msgid "Screen Burn-in Reduction"
+msgstr "Защита от выгорания"
+
+msgid "Wii Remote Rumble"
+msgstr "Вибрация Wii Remote"
+
+msgid "Monospaced"
+msgstr "Моноширинный"
+
+msgid "Through"
+msgstr "Подряд"
+
+msgid "Mixed"
+msgstr "Смешанный"
+
+msgid "Original"
+msgstr "Оригинал"
+
+msgid "Blur"
+msgstr "Размытие"
+
+msgid "Full"
+msgstr "Полный"
+
+msgid "Full Alt"
+msgstr "Полный (альт.)"
+
+msgid "Side"
+msgstr "Сбоку"
+
+msgid "Top"
+msgstr "Сверху"
+
+msgid "Sort"
+msgstr "Сортировка"
+
+msgid "Name"
+msgstr "Название"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "The connection dropped while opening the file. The server may be busy or limiting you after many requests: wait a minute and try again."
+msgstr "Соединение прервалось при открытии файла. Сервер может быть занят или ограничивать вас из-за множества запросов: подождите минуту и повторите попытку."
+
+msgid "Too many requests: the server is limiting you (HTTP 429). Wait a few minutes before trying again."
+msgstr "Слишком много запросов: сервер вас ограничивает (HTTP 429). Подождите несколько минут и повторите попытку."
+
+msgid "The server is busy or limiting you (HTTP 503). Wait a few minutes before trying again."
+msgstr "Сервер занят или ограничивает вас (HTTP 503). Подождите несколько минут и повторите попытку."
+
+msgid "The server refused access to this file (HTTP %d). If other files from this site worked shortly before, it is probably limiting you after many requests: wait a few minutes."
+msgstr "Сервер отказал в доступе к этому файлу (HTTP %d). Если другие файлы с этого сайта недавно открывались, вероятно, сервер ограничивает вас из-за множества запросов: подождите несколько минут."
+
+msgid "This file is not available (HTTP %d): the same server sends other files normally, so it was probably removed or made private."
+msgstr "Этот файл недоступен (HTTP %d): тот же сервер нормально отдает другие файлы, поэтому его, вероятно, удалили или сделали приватным."
+
+msgid "The server refused access to this file (HTTP %d). It may have been removed or made private; if every file from this site fails, the server is probably limiting you: wait a few minutes."
+msgstr "Сервер отказал в доступе к этому файлу (HTTP %d). Его могли удалить или сделать приватным; если не открывается ни один файл с этого сайта, вероятно, сервер ограничивает вас: подождите несколько минут."
+
+msgid "Searching for media servers..."
+msgstr "Поиск медиасерверов..."
+
+msgid "No DLNA media server found on the network. Check that the server is turned on (for example the DLNA service of the router) and that it shares a folder."
+msgstr "В сети не найден медиасервер DLNA. Проверьте, что сервер включен (например, служба DLNA на роутере) и что он предоставляет доступ к папке."
+
+msgid "Video Aspect Correction"
+msgstr "Коррекция пропорций видео"
+
+msgid "16:9 Video on 4:3 TV"
+msgstr "Видео 16:9 на ТВ 4:3"
+
+msgid "None (Auto)"
+msgstr "Нет (авто)"
+
+msgid "Force 4:3"
+msgstr "Принудительно 4:3"
+
+msgid "Force 16:9"
+msgstr "Принудительно 16:9"
+
+msgid "Force 1.85:1"
+msgstr "Принудительно 1.85:1"
+
+msgid "Force 2.35:1"
+msgstr "Принудительно 2.35:1"
+
+msgid "Black Bars"
+msgstr "Черные полосы"
+
+msgid "Crop Sides"
+msgstr "Обрезать края"
+
+msgid "Diagnostics"
+msgstr "Диагностика"
+
+msgid "Logs"
+msgstr "Журналы"
+
+msgid "Full (slower)"
+msgstr "Полная (медленнее)"
+
+msgid "Logs + Video Stats"
+msgstr "Журналы + статистика видео"
+
+msgid "Logs + Full Panel"
+msgstr "Журналы + полная панель"
+
+msgid "Based on WiiMC 3.1.0"
+msgstr "Основано на WiiMC 3.1.0"
+
+msgid "Version 3.1 by Passha64, made with the help of artificial intelligence."
+msgstr "Версия 3.1 от Passha64, создана с помощью искусственного интеллекта."
+
+msgid "Free software under the GNU GPL v3 (libsmb2: LGPL 2.1)."
+msgstr "Свободное ПО под лицензией GNU GPL v3 (libsmb2: LGPL 2.1)."
+
+msgid "Programming"
+msgstr "Программирование"
+
+msgid "Back"
+msgstr "Стереть"
+
+msgid "Caps"
+msgstr "Caps"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Internet Stream"
+msgstr "Интернет-поток"
+
+msgid "WiiMC does not have DVD access."
+msgstr "У WiiMC нет доступа к DVD."
+
+msgid "Subtitle font file not found. Using internal."
+msgstr "Файл шрифта субтитров не найден. Используется встроенный."
+
+msgid "Western European"
+msgstr "Западноевропейская"
+
+msgid "Eastern European"
+msgstr "Восточноевропейская"
+
+msgid "South European"
+msgstr "Южноевропейская"
+
+msgid "North European"
+msgstr "Североевропейская"
+
+msgid "Cyrillic alphabets"
+msgstr "Кириллица"
+
+msgid "Arabic"
+msgstr "Арабская"
+
+msgid "Greek"
+msgstr "Греческая"
+
+msgid "Hebrew"
+msgstr "Иврит"
+
+msgid "Turkish"
+msgstr "Турецкая"
+
+msgid "Nordic"
+msgstr "Скандинавская"
+
+msgid "Thai"
+msgstr "Тайская"
+
+msgid "Baltic and Polish"
+msgstr "Балтийская и польская"
+
+msgid "Celtic"
+msgstr "Кельтская"
+
+msgid "Central/Eastern European"
+msgstr "Центрально-/восточноевропейская"
+
+msgid "Baltic"
+msgstr "Балтийская"
+
+msgid "Vietnamese"
+msgstr "Вьетнамская"
+
+msgid "Japanese (Shift JIS)"
+msgstr "Японская (Shift JIS)"
+
+msgid "Chinese Simplified (GB2312)"
+msgstr "Китайская упрощенная (GB2312)"
+
+msgid "Chinese Traditional (Big5)"
+msgstr "Китайская традиционная (Big5)"
+
+msgid "Korean (CP949)"
+msgstr "Корейская (CP949)"
+
+msgid "Chinese"
+msgstr "Китайский"
+
+msgid "Japanese"
+msgstr "Японский"
+
+msgid "Korean"
+msgstr "Корейский"
+
+msgid "Back to list"
+msgstr "К списку"
+
+msgid "Song Names"
+msgstr "Названия песен"
+
+msgid "File Name"
+msgstr "Имя файла"
+
+msgid "Song Title"
+msgstr "Название песни"
+
+msgid "Clear Playlist"
+msgstr "Очистить плейлист"
+
+msgid "Remove all the songs from the playlist?"
+msgstr "Удалить все песни из плейлиста?"
+
+msgid "No songs in this folder"
+msgstr "В этой папке нет песен"
+
+msgid "The songs are already in the playlist"
+msgstr "Песни уже есть в плейлисте"
+
+msgid "1 song added to the playlist"
+msgstr "1 песня добавлена в плейлист"
+
+msgid "%d songs added to the playlist"
+msgstr "Песен добавлено в плейлист: %d"
+
+msgid "Esperanto"
+msgstr "Эсперанто"
+
+msgid "Javanese"
+msgstr "Яванский"
+
+msgid "Kannada"
+msgstr "Каннада"
+
+msgid "Kashmiri"
+msgstr "Кашмири"
+
+msgid "Kazakh"
+msgstr "Казахский"
+
+msgid "Could not change language. The font file jp.ttf is missing from the WiiMC folder!"
+msgstr "Не удалось сменить язык. Файла шрифта jp.ttf нет в папке WiiMC!"
+
+msgid "Remote Power Button"
+msgstr "Кнопка питания пульта"
+
+msgid "Closes WiiMC"
+msgstr "Закрывает WiiMC"
+
+msgid "Turns Off the Remote"
+msgstr "Выключает пульт"
+
+msgid "Track"
+msgstr "Дорожка"
+
+msgid "Move"
+msgstr "Переместить"
+
+msgid "Remove from playlist"
+msgstr "Удалить из плейлиста"
+
+msgid "Up/Down: move  -  A: done  -  B: cancel"
+msgstr "Вверх/вниз: переместить  -  A: готово  -  B: отмена"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Screen"
+msgstr "Экран"
+
+msgid "Artwork and Screensaver"
+msgstr "Обложки и заставка"
+
+msgid "Online Media and Radio"
+msgstr "Онлайн-медиа и радио"
+
+msgid "Advanced Settings"
+msgstr "Дополнительные настройки"
+
+msgid "Buffer Before Playing"
+msgstr "Буфер перед воспроизведением"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "Sort by"
+msgstr "Сортировать по"
+
+msgid "Ascending"
+msgstr "По возрастанию"
+
+msgid "Descending"
+msgstr "По убыванию"
+
+msgid "My Lists"
+msgstr "Мои списки"
+
+msgid "Lists Folder"
+msgstr "Папка списков"
+
+msgid "Connecting to %s"
+msgstr "Подключение к %s"
+
+msgid "Waiting for the server"
+msgstr "Ожидание сервера"
+
+msgid "Received %u KB"
+msgstr "Получено %u КБ"
+
+msgid "Cancelling..."
+msgstr "Отмена..."
+
+msgid "Press B to cancel"
+msgstr "Нажмите B для отмены"
+
+msgid "This channel is %dx%d: too large for the Wii. Choose a channel at 480p or lower."
+msgstr "Этот канал %dx%d: слишком большой для Wii. Выберите канал с 480p или ниже."
+
+msgid "Playback stopped: this channel (%dx%d) is too heavy for the Wii to play smoothly. Choose a channel at 480p or lower."
+msgstr "Воспроизведение остановлено: этот канал (%dx%d) слишком тяжелый для плавного воспроизведения на Wii. Выберите канал с 480p или ниже."
+
+msgid "This channel's format was not recognized: it may be encrypted or in a format WiiMC does not support. Choose another channel."
+msgstr "Формат этого канала не распознан: он может быть зашифрован или в формате, который WiiMC не поддерживает. Выберите другой канал."
+
+msgid "The video format of this channel (%s) is not supported by the Wii. Choose another channel."
+msgstr "Формат видео этого канала (%s) не поддерживается Wii. Выберите другой канал."
+
+msgid "The video format of this channel is not supported by the Wii. Choose another channel."
+msgstr "Формат видео этого канала не поддерживается Wii. Выберите другой канал."
+
+msgid "Channel Quality"
+msgstr "Качество канала"
+
+msgid "Channel Frame Dropping"
+msgstr "Пропуск кадров канала"
+
+msgid "Stop Channels Too Heavy"
+msgstr "Останавливать слишком тяжелые каналы"
+
+msgid "Channel Skip Deblocking Filter"
+msgstr "Пропуск деблокинга канала"
+
+msgid "Lowest"
+msgstr "Минимальное"
+
+msgid "Highest"
+msgstr "Максимальное"
+
+msgid "Up to"
+msgstr "До"
+
+msgid "The channel stopped: the server no longer sends it, or the connection is too slow. Try again, or choose another channel."
+msgstr "Канал остановился: сервер больше его не отправляет или соединение слишком медленное. Повторите попытку или выберите другой канал."
+
+msgid "Check Certificates"
+msgstr "Проверять сертификаты"
+
+msgid "The secure connection (https) to the server failed. Try again later, or choose another channel."
+msgstr "Не удалось установить защищенное соединение (https) с сервером. Повторите позже или выберите другой канал."
+
+msgid "The server's certificate is not valid (expired, or the Wii's date is wrong). To open it anyway, turn off Check Certificates in Settings - Online Media and Radio (advanced)."
+msgstr "Сертификат сервера недействителен (истек срок действия или на Wii неверная дата). Чтобы все равно открыть, отключите пункт Проверять сертификаты в Настройки - Онлайн-медиа и радио (дополнительно)."
+
+msgid "Random"
+msgstr "Случайно"
+
+msgid "WiiMC+ %s by Passha64, made with the help of AI."
+msgstr "WiiMC+ %s от Passha64, создано с помощью ИИ."
+
+msgid "Reconnecting..."
+msgstr "Переподключение..."
+
+msgid "No data"
+msgstr "Нет данных"
+
+msgid "Server not responding"
+msgstr "Сервер не отвечает"
+
+msgid "The Wii could not connect to the network. Check the connection in the Wii Settings (and, if you use a USB network adapter, that it is plugged in)."
+msgstr "Wii не удалось подключиться к сети. Проверьте подключение в Настройках Wii (и, если вы используете USB-сетевой адаптер, подключен ли он)."
+
+msgid "The USB drive does not answer. It may not get enough power from the Wii: try a powered USB hub, or unplug other USB devices."
+msgstr "USB-накопитель не отвечает. Возможно, ему не хватает питания от Wii: попробуйте USB-хаб с внешним питанием или отключите другие USB-устройства."
+
+
+msgid "Open the player"
+msgstr "Открыть плеер"
+
+msgid "Stable Click"
+msgstr "Стабильный клик"
+
+msgid "Sticky Rows"
+msgstr "Липкие строки"
+
+msgid "Steady Pointer"
+msgstr "Без дрожания"
+
+msgid "Light"
+msgstr "Слабо"
+
+msgid "Strong"
+msgstr "Сильно"
+
+msgid "Pointer"
+msgstr "Указатель"
+
+msgid "Anonymous"
+msgstr "Анонимно"
+
+msgid "Sources"
+msgstr "Источники"
+
+msgid "DLNA Folder Memory"
+msgstr "Память папок DLNA"
+
+msgid "Row Size"
+msgstr "Размер строк"
+
+msgid "Normal"
+msgstr "Обычный"
+
+msgid "Small"
+msgstr "Маленький"
+
+msgid "Large"
+msgstr "Большой"
+
+msgid "Extra Large"
+msgstr "Очень большой"
+
+msgid "Radio Buffer"
+msgstr "Буфер радио"
+
+msgid "The device with the WiiMC+ folder was removed. Settings and resume points will not be saved until it is put back."
+msgstr "Устройство с папкой WiiMC+ было извлечено. Настройки и места остановки не сохранятся, пока вы не вставите его обратно."
+
+msgid "Playback stopped"
+msgstr "Воспроизведение остановлено"
+
+msgid "The video player stopped responding and cannot open other files. Restart WiiMC+."
+msgstr "Видеоплеер перестал отвечать и не может открыть другие файлы. Перезапустите WiiMC+."
+
+msgid "The video stopped responding for 20 seconds and was closed. The server or the device may have stopped sending data: try again."
+msgstr "Видео не отвечало 20 секунд и было закрыто. Возможно, сервер или устройство перестали передавать данные. Повторите попытку."
+
+msgid "Visible Area"
+msgstr "Видимая область"
+
+msgid "Whole picture"
+msgstr "Изображение целиком"
+
+msgid "Position"
+msgstr "Положение"
+
+msgid "Reset"
+msgstr "Сбросить"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Make the frame touch the edges of the screen: the corners must be just visible."
+msgstr "Совместите рамку с краями экрана: углы должны быть едва видны."
+
+msgid "Arrows: move the frame. A: change its size instead. B: leave without changes."
+msgstr "Стрелки: двигать рамку. A: менять размер. B: выйти без изменений."
+
+msgid "Arrows: wider, narrower, taller, shorter. A: move it instead. B: leave without changes."
+msgstr "Стрелки: шире, уже, выше, ниже. A: двигать рамку. B: выйти без изменений."
+
+msgid "Interface Zoom"
+msgstr "Масштаб интерфейса"
+
+msgid "Scroll Bar"
+msgstr "Полоса прокрутки"
+
+msgid "Scroll Bar Click"
+msgstr "Щелчок по полосе"
+
+msgid "Show Scroll Bar"
+msgstr "Показывать полосу"
+
+msgid "Held Up/Down"
+msgstr "Удержание вверх/вниз"
+
+msgid "Dots"
+msgstr "Точки"
+
+msgid "Dots, light"
+msgstr "Точки, светлые"
+
+msgid "Dots, soft"
+msgstr "Точки, мягкие"
+
+msgid "Equaliser"
+msgstr "Эквалайзер"
+
+msgid "Glass"
+msgstr "Стекло"
+
+msgid "Equaliser, with track"
+msgstr "Эквалайзер, с дорожкой"
+
+msgid "Glass, with track"
+msgstr "Стекло, с дорожкой"
+
+msgid "Go to the spot"
+msgstr "Перейти к месту"
+
+msgid "Next page"
+msgstr "Следующая страница"
+
+msgid "When scrolling"
+msgstr "При прокрутке"
+
+msgid "When pointed"
+msgstr "При наведении"
+
+msgid "Progressive"
+msgstr "Ускорение"
+
+msgid "Constant"
+msgstr "Постоянно"
+
+msgid "Starting the network..."
+msgstr "Запуск сети..."
+
+msgid "Start Network"
+msgstr "Запуск сети"
+
+msgid "At Start"
+msgstr "При запуске"
+
+msgid "When Needed"
+msgstr "Только при необходимости"
+
+msgid "Connection lost"
+msgstr "Соединение потеряно"
+
+msgid "Waiting for it to come back..."
+msgstr "Ожидание восстановления..."
+
+msgid "Connection lost: waiting for it to come back..."
+msgstr "Соединение потеряно: ожидание восстановления..."
+
+msgid "The connection was lost for 10 minutes: playback stopped. Check the cable or the WiFi and the internet connection, then try again."
+msgstr "Соединения не было 10 минут: воспроизведение остановлено. Проверьте кабель или Wi-Fi и подключение к интернету, затем повторите попытку."
+
+msgid "Queue"
+msgstr "Очередь"
+
+msgid "Live"
+msgstr "Прямой эфир"
+
+msgid "watched"
+msgstr "просмотрено"
+
+msgid "Go to..."
+msgstr "Перейти к..."
+
+msgid "Start"
+msgstr "Начало"
+
+msgid "End"
+msgstr "Конец"
+
+msgid "Page"
+msgstr "Стр."
+
+msgid "items"
+msgstr "элементов"
+
+msgid "page"
+msgstr "страница"
+
+msgid "of"
+msgstr "из"
+
+msgid "Now playing"
+msgstr "Воспроизводится"
+
+msgid "ends at"
+msgstr "заканчивается в"
+
+msgid "LIVE"
+msgstr "ПРЯМОЙ ЭФИР"
+
+msgid "ON AIR"
+msgstr "В ЭФИРЕ"
+
+msgid "Listening since"
+msgstr "Слушаете с"
+
+msgid "previous / next station"
+msgstr "предыдущая / следующая станция"
+
+msgid "UP NEXT"
+msgstr "ДАЛЕЕ"
+
+msgid "Repeat: all"
+msgstr "Повтор: все"
+
+msgid "Repeat: one"
+msgstr "Повтор: один"
+
+msgid "change channel"
+msgstr "сменить канал"
+
+msgid "now"
+msgstr "сейчас"
+
+msgid "QUEUE"
+msgstr "В ОЧЕРЕДИ"
+
+msgid "Reserve"
+msgstr "Запас"
+
+msgid "Language, theme, start"
+msgstr "Язык, тема, запуск"
+
+msgid "Speed, scrolling"
+msgstr "Скорость, прокрутка"
+
+msgid "Visible area, zoom"
+msgstr "Видимая область, масштаб"
+
+msgid "Resume, next video"
+msgstr "Продолжение, следующее видео"
+
+msgid "Order, volume"
+msgstr "Порядок, громкость"
+
+msgid "Language, look"
+msgstr "Язык, оформление"
+
+msgid "Covers, screensaver"
+msgstr "Обложки, заставка"
+
+msgid "Quality, cache"
+msgstr "Качество, кэш"
+
+msgid "Shares, connection"
+msgstr "Ресурсы, подключение"
+
+msgid "Languages, menus"
+msgstr "Языки, меню"
+
+msgid "The language of the sound, when the video has more than one."
+msgstr "Язык звука, если в видео их несколько."
+
+msgid "A video starts again from where you stopped watching it."
+msgstr "Видео продолжается с того места, где вы остановились."
+
+msgid "At the end of a video, the next one of the folder starts."
+msgstr "После окончания видео запускается следующее из папки."
+
+msgid "How much of a video from the network is loaded before it starts."
+msgstr "Сколько видео из сети загружается перед началом воспроизведения."
+
+msgid "Pg."
+msgstr "Стр."
+
+msgid "+ / - to change"
+msgstr "+ / - для изменения"
+
+msgid "B = Cancel"
+msgstr "B = Отмена"
+
+msgid "Space"
+msgstr "Пробел"
+
+msgid "Original artwork"
+msgstr "Оригинальные изображения"
+
+msgid "Original logo"
+msgstr "Оригинальный логотип"
+
+msgid "Remember the DLNA folders"
+msgstr "Запоминать папки DLNA"
+
+msgid "Yes: back to the last folder"
+msgstr "Да: открывается последняя папка"
+
+msgid "No: it starts from the beginning"
+msgstr "Нет: начинать с самого начала"
+
+msgid "YOUR SHARES"
+msgstr "ВАШИ РЕСУРСЫ"
+
+msgid "Add SMB"
+msgstr "Добавить SMB"
+
+msgid "Add FTP"
+msgstr "Добавить FTP"
+
+msgid "port"
+msgstr "порт"
+
+msgid "Muted"
+msgstr "Без звука"
+
+msgid "Mute"
+msgstr "Без звука"
+
+msgid "Only one track"
+msgstr "Только одна дорожка"
+
+msgid "%d of %d"
+msgstr "%d из %d"
+
+msgid "Audio"
+msgstr "Аудио"
+
+msgid "Italian"
+msgstr "Итальянский"
+
+msgid "English"
+msgstr "Английский"
+
+msgid "Spanish"
+msgstr "Испанский"
+
+msgid "French"
+msgstr "Французский"
+
+msgid "German"
+msgstr "Немецкий"
+
+msgid "Portuguese"
+msgstr "Португальский"
+
+msgid "Russian"
+msgstr "Русский"
+
+msgid "Dutch"
+msgstr "Нидерландский"
+
+msgid "Polish"
+msgstr "Польский"
+
+msgid "None"
+msgstr "Нет"
+
+msgid "Audio and subtitles"
+msgstr "Аудио и субтитры"
+
+msgid "Picture format"
+msgstr "Формат кадра"
+
+msgid "LANGUAGE"
+msgstr "ЯЗЫК"
+
+msgid "SUBTITLES"
+msgstr "СУБТИТРЫ"
+
+msgid "A: choose · B: close"
+msgstr "A: выбрать · B: закрыть"
+
+msgid "Track %d"
+msgstr "Дорожка %d"
+
+msgid "No side bands"
+msgstr "Без полос по бокам"
+
+msgid "No top and bottom bands"
+msgstr "Без полос сверху и снизу"
+
+msgid "Stretch"
+msgstr "Растянуть"
+
+msgid "Favourites"
+msgstr "Избранное"
+
+msgid "Save to a list"
+msgstr "Сохранить в список"
+
+msgid "A: add / remove · B: close"
+msgstr "A: добавить / убрать · B: закрыть"
+
+msgid "New list…"
+msgstr "Новый список…"
+
+msgid "List name"
+msgstr "Название списка"
+
+msgid "The list could not be saved."
+msgstr "Не удалось сохранить список."
+
+msgid "OPTIONS"
+msgstr "ПАРАМЕТРЫ"
+
+msgid "Rename"
+msgstr "Переименовать"
+
+msgid "Remove from the list"
+msgstr "Убрать из списка"
+
+msgid "Move up"
+msgstr "Вверх"
+
+msgid "Move down"
+msgstr "Вниз"
+
+msgid "Save to a list…"
+msgstr "Сохранить в список…"
+
+msgid "Rename list"
+msgstr "Переименовать список"
+
+msgid "Delete list"
+msgstr "Удалить список"
+
+msgid "New name of the list · was: %s"
+msgstr "Новое название списка · было: %s"
+
+msgid "There is already a list with this name, or it could not be renamed."
+msgstr "Список с таким названием уже существует, либо его не удалось переименовать."
+
+msgid "Delete the list?"
+msgstr "Удалить список?"
+
+msgid "The list could not be deleted."
+msgstr "Не удалось удалить список."
+
+msgid "Favourite radios"
+msgstr "Избранные радиостанции"
+
+msgid "Favourite channels"
+msgstr "Избранные каналы"
+
+msgid "New radio list…"
+msgstr "Новый список радио…"
+
+msgid "New channel list…"
+msgstr "Новый список каналов…"
+
+msgid "RADIO OR TV?"
+msgstr "РАДИО ИЛИ ТВ?"
+
+msgid "Radio stations"
+msgstr "Радиостанции"
+
+msgid "TV channels"
+msgstr "ТВ-каналы"
+
+msgid "Repeat"
+msgstr "Повтор"
+
+msgid "The Whole Queue"
+msgstr "Вся очередь"
+
+msgid "One Song"
+msgstr "Одна песня"
+
+msgid "Stop after this song"
+msgstr "Остановить после этой песни"
+
+msgid "Don't stop after this song"
+msgstr "Не останавливать после этой песни"
+
+msgid "Repeat: off"
+msgstr "Повтор: выкл."
+
+msgid "Repeat: the whole queue"
+msgstr "Повтор: вся очередь"
+
+msgid "Repeat: this song"
+msgstr "Повтор: эта песня"
+
+msgid "Shuffle: on"
+msgstr "Перемешать: вкл."
+
+msgid "Shuffle: off"
+msgstr "Перемешать: выкл."
+
+msgid "The songs of the queue in a random order."
+msgstr "Песни из очереди в случайном порядке."
+
+msgid "At the end of the queue it starts again, or the same song plays again."
+msgstr "В конце очереди она начинается заново, либо песня повторяется."
+
+msgid "Non-stop music"
+msgstr "Музыка без остановки"
+
+msgid "Non-stop Music"
+msgstr "Музыка без остановки"
+
+msgid "Non-stop Radio"
+msgstr "Радио без остановки"
+
+msgid "Radio of non-stop music"
+msgstr "Радио с музыкой без остановки"
+
+msgid "It starts when the queue is over"
+msgstr "Запускается, когда очередь закончится"
+
+msgid "Your favourite radios are empty: save a radio with its star first."
+msgstr "В избранном радио пусто: сначала сохраните радио с помощью звездочки."
+
+msgid "When the queue is over (Repeat off), a favourite radio starts."
+msgstr "Когда очередь закончится (при выключенном повторе), запускается избранное радио."
+
+msgid "The favourite radio that starts when the queue is over."
+msgstr "Избранное радио, которое запускается, когда очередь закончится."
+
+msgid "No radio"
+msgstr "Нет радио"
+
+msgid "Shuffle, repeat, non-stop"
+msgstr "Перемешать, повтор, без остановки"
+
+msgid "Screen unreadable? Hold B"
+msgstr "Экран не читается? Удерживайте B"
+
+msgid "to start with the basic look."
+msgstr "чтобы запустить с базовым оформлением."
+
+msgid "Purple"
+msgstr "Фиолетовый"
+
+msgid "Graphite coral"
+msgstr "Графит с кораллом"
+
+msgid "Graphite blue"
+msgstr "Графит с голубым"
+
+msgid "Graphite gold"
+msgstr "Графит с золотом"
+
+msgid "Night"
+msgstr "Ночь"
+
+msgid "A: try the theme · B: close"
+msgstr "A: попробовать тему · B: закрыть"
+
+msgid "Black Wii"
+msgstr "Черная Wii"
+
+msgid "Black Wii red"
+msgstr "Черная Wii, красная"
+
+msgid "Black Wii purple"
+msgstr "Черная Wii, фиолетовая"
+
+msgid "Black Wii gold"
+msgstr "Черная Wii, золотая"
+
+msgid "Wii red"
+msgstr "Красная Wii"
+
+msgid "Wii purple"
+msgstr "Фиолетовая Wii"
+
+msgid "Wii gold"
+msgstr "Золотая Wii"
+
+msgid "Paper"
+msgstr "Бумага"
+
+msgid "Language and start"
+msgstr "Язык и запуск"
+
+msgid "Turning off"
+msgstr "Выключение"
+
+msgid "Problems"
+msgstr "Проблемы"
+
+msgid "Lists"
+msgstr "Списки"
+
+msgid "Wii Remote"
+msgstr "Wii Remote"
+
+msgid "The TV"
+msgstr "Телевизор"
+
+msgid "In the evening"
+msgstr "Вечером"
+
+msgid "Language and resume"
+msgstr "Язык и продолжение"
+
+msgid "Picture and sound"
+msgstr "Изображение и звук"
+
+msgid "Buttons"
+msgstr "Кнопки"
+
+msgid "Videos from the network"
+msgstr "Видео из сети"
+
+msgid "Order"
+msgstr "Порядок"
+
+msgid "When the queue ends"
+msgstr "Когда очередь закончится"
+
+msgid "Listening"
+msgstr "Прослушивание"
+
+msgid "Which ones"
+msgstr "Какие"
+
+msgid "How they look"
+msgstr "Как выглядят"
+
+msgid "Corrections"
+msgstr "Коррекция"
+
+msgid "When"
+msgstr "Когда"
+
+msgid "What it shows"
+msgstr "Что показывает"
+
+msgid "Channels and videos"
+msgstr "Каналы и видео"
+
+msgid "Security"
+msgstr "Безопасность"
+
+msgid "How they open"
+msgstr "Как открываются"
+
+msgid "The folders"
+msgstr "Папки"
+
+msgid "Radio"
+msgstr "Радио"
+
+msgid "Look"
+msgstr "Оформление"
+
+msgid "Pointer and Remote"
+msgstr "Указатель и пульт"
+
+msgid "Screensaver"
+msgstr "Заставка"
+
+msgid "Folders"
+msgstr "Папки"
+
+msgid "Online"
+msgstr "Онлайн"
+
+msgid "Starting Section"
+msgstr "Раздел при запуске"
+
+msgid "Darker Screen"
+msgstr "Затемнение экрана"
+
+msgid "Show Subtitles"
+msgstr "Показывать субтитры"
+
+msgid "Repeats in Game Music"
+msgstr "Повторы в музыке из игр"
+
+msgid "No repeats"
+msgstr "Без повторов"
+
+msgid "1 time"
+msgstr "1 раз"
+
+msgid "%d times"
+msgstr "Повторов: %d"
+
+msgid "Less shaking of the pointer when the hand trembles."
+msgstr "Меньше дрожания указателя, когда рука дрожит."
+
+msgid "The pointer stays on a row even if it just goes past its edge."
+msgstr "Указатель остается на строке, даже если лишь слегка выходит за ее край."
+
+msgid "Pressing A, the pointer stops a moment: the click does not slip."
+msgstr "При нажатии A указатель на мгновение замирает: щелчок не соскальзывает."
+
+msgid "Where a click on the scroll bar takes the list."
+msgstr "Куда переходит список при щелчке по полосе прокрутки."
+
+msgid "How the list moves while Up or Down is held."
+msgstr "Как движется список, пока удерживается Вверх или Вниз."
+
+msgid "The remote shakes a little when the pointer goes over a button."
+msgstr "Пульт слегка вибрирует, когда указатель проходит над кнопкой."
+
+msgid "What the Power button of the remote does."
+msgstr "Что делает кнопка Power на пульте."
+
+msgid "The language of the menus and of the messages."
+msgstr "Язык меню и сообщений."
+
+msgid "The section WiiMC+ opens on."
+msgstr "Раздел, в котором открывается WiiMC+."
+
+msgid "Turns the Wii off after a time."
+msgstr "Выключает Wii через некоторое время."
+
+msgid "Turns the Wii off if nothing is touched and nothing plays."
+msgstr "Выключает Wii, если ничего не нажимать и ничего не воспроизводится."
+
+msgid "Where you go when you leave WiiMC+."
+msgstr "Куда вы попадете при выходе из WiiMC+."
+
+msgid "Keeps a record of what happens, to send if something goes wrong."
+msgstr "Записывает происходящее, чтобы отправить, если что-то пойдет не так."
+
+msgid "The colours and pictures of WiiMC+."
+msgstr "Цвета и изображения WiiMC+."
+
+msgid "The menus a little bigger. Videos are not changed."
+msgstr "Меню немного крупнее. Видео не меняются."
+
+msgid "How the bar on the right of the lists looks."
+msgstr "Как выглядит полоса справа от списков."
+
+msgid "Film.mkv, or Film only."
+msgstr "Фильм.mkv или просто Фильм."
+
+msgid "Where the menu is drawn: all of it inside the TV."
+msgstr "Где рисуется меню: целиком внутри экрана телевизора."
+
+msgid "The picture of the videos bigger or smaller."
+msgstr "Изображение видео крупнее или мельче."
+
+msgid "The picture of the videos moved."
+msgstr "Изображение видео сдвинуто."
+
+msgid "A wide video on a 4:3 TV: with bands, or the whole screen."
+msgstr "Широкое видео на телевизоре 4:3: с полосами или на весь экран."
+
+msgid "Big videos drawn in more pieces: sharper, a little slower."
+msgstr "Крупные видео рисуются по частям: четче, но немного медленнее."
+
+msgid "European videos without jerks, if the TV accepts it. Component only."
+msgstr "Европейские видео без рывков, если телевизор это поддерживает. Только component."
+
+msgid "240p: the picture of old consoles, for CRT TVs."
+msgstr "240p: изображение старых консолей, для CRT-телевизоров."
+
+msgid "Less flicker of thin lines on CRT TVs."
+msgstr "Меньше мерцания тонких линий на CRT-телевизорах."
+
+msgid "The picture as wide as the TV signal."
+msgstr "Изображение во всю ширину телесигнала."
+
+msgid "How the lines of the picture are sent to the TV."
+msgstr "Как строки изображения передаются на телевизор."
+
+msgid "Menus and videos darker, to watch in the evening. Turns Deflicker off."
+msgstr "Меню и видео темнее, для просмотра вечером. Отключает устранение мерцания."
+
+msgid "If a video is too heavy, some frames are skipped."
+msgstr "Если видео слишком тяжелое, часть кадров пропускается."
+
+msgid "Lighter videos, a little more blocky."
+msgstr "Видео легче, но чуть более блочные."
+
+msgid "Low voices louder, loud bangs softer."
+msgstr "Тихие голоса громче, громкие удары тише."
+
+msgid "With a sound system: the sound later or earlier than the picture."
+msgstr "Со звуковой системой: звук позже или раньше изображения."
+
+msgid "How far back the button goes."
+msgstr "Насколько назад переходит кнопка."
+
+msgid "How far forward the button goes."
+msgstr "Насколько вперед переходит кнопка."
+
+msgid "Longer: it starts later, but stops less if the network slows down."
+msgstr "Дольше: старт позже, но меньше остановок при замедлении сети."
+
+msgid "The volume music starts with."
+msgstr "Громкость, с которой начинается музыка."
+
+msgid "The name of the file, or the title written in the song."
+msgstr "Имя файла или название, записанное в песне."
+
+msgid "The cover big while the music plays."
+msgstr "Большая обложка во время музыки."
+
+msgid "ADX and BRSTM only: how many times the song starts again from its loop."
+msgstr "Только ADX и BRSTM: сколько раз песня начинается заново с цикла."
+
+msgid "With No, only the forced ones start (other languages, signs)."
+msgstr "При значении Нет запускаются только принудительные (другие языки, надписи)."
+
+msgid "Which subtitles to choose, when a video has more than one."
+msgstr "Какие субтитры выбирать, если в видео их несколько."
+
+msgid "The size of the letters."
+msgstr "Размер букв."
+
+msgid "The colour of the letters."
+msgstr "Цвет букв."
+
+msgid "Letters all as wide, as on American TV captions."
+msgstr "Все буквы одной ширины, как в американских телетитрах."
+
+msgid "If the subtitles come before or after the voice."
+msgstr "Субтитры раньше или позже голоса."
+
+msgid "If the letters come out wrong, the language of the text."
+msgstr "Если буквы отображаются неверно: язык текста."
+
+msgid "After how long without touching anything it starts."
+msgstr "Через сколько времени без нажатий она запускается."
+
+msgid "A still picture gets darker (CRT and plasma TVs)."
+msgstr "Неподвижная картинка темнеет (CRT и плазменные телевизоры)."
+
+msgid "The cover of the song playing."
+msgstr "Обложка текущей песни."
+
+msgid "The pictures of the Banner Folder, in the Videos section."
+msgstr "Изображения из папки баннеров в разделе Видео."
+
+msgid "Higher: a sharper picture, but heavier for the Wii."
+msgstr "Выше: четче изображение, но тяжелее для Wii."
+
+msgid "If a channel is too heavy, some frames are skipped."
+msgstr "Если канал слишком тяжелый, часть кадров пропускается."
+
+msgid "Lighter channels, a little more blocky."
+msgstr "Каналы легче, но чуть более блочные."
+
+msgid "A channel the Wii cannot play smoothly stops and says so."
+msgstr "Канал, который Wii не может плавно воспроизвести, останавливается с сообщением."
+
+msgid "Longer: fewer breaks when the network slows down."
+msgstr "Дольше: меньше обрывов при замедлении сети."
+
+msgid "Checks that the https sites are the real ones."
+msgstr "Проверяет, что сайты https настоящие."
+
+msgid "Each section starts from its folder, or from the last one opened."
+msgstr "Каждый раздел открывается в своей папке или в последней открытой."
+
+msgid "Where the Videos section opens."
+msgstr "Где открывается раздел Видео."
+
+msgid "Where the Music section opens."
+msgstr "Где открывается раздел Музыка."
+
+msgid "Where the covers are taken from."
+msgstr "Откуда берутся обложки."
+
+msgid "The pictures of the screensaver."
+msgstr "Изображения для заставки."
+
+msgid "Where your lists are saved."
+msgstr "Где сохраняются ваши списки."
+
+msgid "The file of the channels and radios."
+msgstr "Файл каналов и радио."
+
+msgid "The menu of the disc, or straight to the film."
+msgstr "Меню диска или сразу фильм."
+
+msgid "Video DVDs: only some Wii consoles can read them."
+msgstr "DVD с видео: читать их могут только некоторые Wii."
+
+msgid "Nothing"
+msgstr "Ничего"
+
+msgid "Not set"
+msgstr "Не задано"
+
+msgid "Connection"
+msgstr "Подключение"
+
+msgid "Your shares"
+msgstr "Ваши ресурсы"
+
+msgid "Pointer Stability"
+msgstr "Стабильность указателя"
+
+msgid "Free"
+msgstr "Свободный"
+
+msgid "Stable"
+msgstr "Стабильный"
+
+msgid "Very Stable"
+msgstr "Очень стабильный"
+
+msgid "Free: no help"
+msgstr "Свободный: без помощи"
+
+msgid "Normal: less shaking, the click does not slip"
+msgstr "Обычный: меньше дрожания, щелчок не соскальзывает"
+
+msgid "Very Stable: shaking filtered out more"
+msgstr "Очень стабильный: дрожание фильтруется сильнее"
+
+msgid "Less shaking and a click that does not slip."
+msgstr "Меньше дрожания и щелчок не соскальзывает."
+
+msgid "Heavy Video Smoothness"
+msgstr "Плавность тяжелых видео"
+
+msgid "Best Quality"
+msgstr "Лучшее качество"
+
+msgid "Smoothest"
+msgstr "Самый плавный"
+
+msgid "If a video jerks, less detail to keep it smooth."
+msgstr "Если видео идет рывками: меньше деталей ради плавности."
+
+msgid "Channel Smoothness"
+msgstr "Плавность каналов"
+
+msgid "Quality"
+msgstr "Качество"
+
+msgid "Smoothness"
+msgstr "Плавность"
+
+msgid "Quality: frames skipped only when needed"
+msgstr "Качество: кадры пропускаются только при необходимости"
+
+msgid "If a channel jerks, less detail to keep it smooth."
+msgstr "Если канал идет рывками: меньше деталей ради плавности."
+
+msgid "Short"
+msgstr "Короткий"
+
+msgid "Long"
+msgstr "Длинный"
+
+msgid "Very Long"
+msgstr "Очень длинный"
+
+msgid "Longest"
+msgstr "Самый длинный"
+
+msgid "Stable: also keeps the pointer on the row"
+msgstr "Стабильный: еще удерживает указатель на строке"
+
+msgid "Best Quality: every frame"
+msgstr "Лучшее качество: все кадры"
+
+msgid "Normal: frames skipped only when needed"
+msgstr "Обычный: кадры пропускаются только при необходимости"
+
+msgid "Smoothest: less detail, smoother"
+msgstr "Самый плавный: меньше деталей, плавнее"
+
+msgid "Smoothness: less detail, smoother"
+msgstr "Плавность: меньше деталей, плавнее"
+
+msgid "Automatic"
+msgstr "Автоматически"
+
+msgid "Western Europe"
+msgstr "Западная Европа"
+
+msgid "Central Europe"
+msgstr "Центральная Европа"
+
+msgid "Cyrillic"
+msgstr "Кириллица"
+
+msgid "Simplified Chinese"
+msgstr "Упрощенный китайский"
+
+msgid "Traditional Chinese"
+msgstr "Традиционный китайский"
+
+msgid "Language of the Subtitle Text"
+msgstr "Язык текста субтитров"
+
+msgid "European Videos at 576p"
+msgstr "Европейские видео в 576p"
+
+msgid "During Videos Only"
+msgstr "Только во время видео"
+
+msgid "Off: the Wii's usual picture"
+msgstr "Выкл.: обычное изображение Wii"
+
+msgid "During Videos Only: the Videos area and DVDs"
+msgstr "Только во время видео: раздел Видео и DVD"
+
+msgid "Always: the menu too"
+msgstr "Всегда: и в меню"
+
+msgid "Black screen with a new TV? With Always: hold B at the start-up screen."
+msgstr "Черный экран на новом телевизоре? При значении Всегда: удерживайте B на стартовом экране."
+
+msgid "Can you see this screen well?"
+msgstr "Хорошо ли виден этот экран?"
+
+msgid "Yes, keep it"
+msgstr "Да, оставить"
+
+msgid "No, go back"
+msgstr "Нет, вернуть"
+
+msgid "It goes back by itself in %d s."
+msgstr "Вернется само через %d с."
+
+msgid "Your TV does not accept 576p."
+msgstr "Ваш телевизор не поддерживает 576p."
+
+msgid "Black screen or trouble with the theme?"
+msgstr "Черный экран или проблемы с темой?"
+
+msgid "Hold B to put back the default theme and picture."
+msgstr "Удерживайте B, чтобы вернуть тему и изображение по умолчанию."
+
+msgid "Calibrate the TV"
+msgstr "Калибровка телевизора"
+
+msgid "The TV, the sound and the edges of the screen."
+msgstr "Телевизор, звук и края экрана."
+
+msgid "Not done"
+msgstr "Не выполнена"
+
+msgid "Redo: the Wii changed"
+msgstr "Повторить: Wii изменилась"
+
+msgid "Let's make WiiMC+ look right on your TV"
+msgstr "Настроим WiiMC+ под ваш телевизор"
+
+msgid "It takes a minute. What the Wii's settings already say:"
+msgstr "Это займет минуту. Что уже указано в настройках Wii:"
+
+msgid "Frequency"
+msgstr "Частота"
+
+msgid "480p output"
+msgstr "Выход 480p"
+
+msgid "Sound"
+msgstr "Звук"
+
+msgid "Mono"
+msgstr "Моно"
+
+msgid "Stereo"
+msgstr "Стерео"
+
+msgid "Surround"
+msgstr "Объемный"
+
+msgid "Later"
+msgstr "Позже"
+
+msgid "Begin"
+msgstr "Начать"
+
+msgid "Next step"
+msgstr "Далее"
+
+msgid "STEP %d OF %d"
+msgstr "ШАГ %d ИЗ %d"
+
+msgid "Which TV do you use?"
+msgstr "Какой у вас телевизор?"
+
+msgid "CRT TV"
+msgstr "CRT-телевизор"
+
+msgid "Thicker text and less flicker of thin lines"
+msgstr "Текст жирнее и меньше мерцания тонких линий"
+
+msgid "Flat TV or projector"
+msgstr "Плоский телевизор или проектор"
+
+msgid "LCD, plasma, OLED, projector: a sharper picture"
+msgstr "ЖК, плазма, OLED, проектор: четче изображение"
+
+msgid "Which videos do you watch most?"
+msgstr "Какие видео вы смотрите чаще?"
+
+msgid "Asked because of the component cable with 480p."
+msgstr "Спрашиваем из-за кабеля component с 480p."
+
+msgid "From the internet or American"
+msgstr "Из интернета или американские"
+
+msgid "30 or 60 frames: it stays at 60 Hz"
+msgstr "30 или 60 кадров: остается 60 Гц"
+
+msgid "European (TV, PAL DVDs)"
+msgstr "Европейские (ТВ, DVD PAL)"
+
+msgid "25 or 50 frames: 576p 50 Hz, without jerks. A test first."
+msgstr "25 или 50 кадров: 576p 50 Гц, без рывков. Сначала проверка."
+
+msgid "Where does the sound come from?"
+msgstr "Откуда идет звук?"
+
+msgid "From the TV"
+msgstr "От телевизора"
+
+msgid "No delay to set"
+msgstr "Без задержки"
+
+msgid "A sound system"
+msgstr "Звуковая система"
+
+msgid "Soundbar, amplifier... the sound may come late"
+msgstr "Саундбар, усилитель... звук может опаздывать"
+
+msgid "Sound later by"
+msgstr "Звук позже на"
+
+msgid "Can you see all four corners?"
+msgstr "Видны ли все четыре угла?"
+
+msgid "Menu edges: the corners must touch the edges of the TV. The other buttons: the picture of the videos, and pictures to set brightness and colours on the TV."
+msgstr "Края меню: углы должны касаться краев экрана. Остальные кнопки: изображение видео и картинки для настройки яркости и цветов телевизора."
+
+msgid "Menu edges"
+msgstr "Края меню"
+
+msgid "Video picture"
+msgstr "Изображение видео"
+
+msgid "Colour bars"
+msgstr "Цветные полосы"
+
+msgid "Test card"
+msgstr "Тестовая таблица"
+
+msgid "A or B: back"
+msgstr "A или B: назад"
+
+msgid "Done! What I set"
+msgstr "Готово! Вот что настроено"
+
+msgid "CRT TV: thin lines without flicker"
+msgstr "CRT-телевизор: тонкие линии без мерцания"
+
+msgid "Flat TV: the picture as wide as the signal"
+msgstr "Плоский телевизор: изображение во всю ширину сигнала"
+
+msgid "The picture as the Wii sends it"
+msgstr "Изображение в том виде, как его отправляет Wii"
+
+msgid "European videos at 576p 50 Hz"
+msgstr "Европейские видео в 576p 50 Гц"
+
+msgid "Your TV does not accept 576p: 60 Hz as before"
+msgstr "Ваш телевизор не поддерживает 576p: 60 Гц, как раньше"
+
+msgid "60 Hz, the videos from the internet"
+msgstr "60 Гц, для видео из интернета"
+
+msgid "Sound from the TV: no delay"
+msgstr "Звук от телевизора: без задержки"
+
+msgid "Sound system: the picture waits %d ms"
+msgstr "Звуковая система: изображение ждет %d мс"
+
+msgid "Menu edges as you set them"
+msgstr "Края меню, как вы их настроили"
+
+msgid "Redo"
+msgstr "Заново"
+
+msgid "Narrow Videos on 4:3 TV"
+msgstr "Узкие видео на телевизоре 4:3"
+
+msgid "Whole"
+msgstr "Целиком"
+
+msgid "Fill"
+msgstr "Заполнить"
+
+msgid "Bands at the sides: Fill makes every video as wide as the screen."
+msgstr "Полосы по бокам: при значении Заполнить каждое видео занимает всю ширину экрана."
+
+msgid "Where WiiMC+ opens."
+msgstr "Где открывается WiiMC+."
+
+msgid "Turn-off Timer"
+msgstr "Таймер выключения"
+
+msgid "Turns the Wii off after a while."
+msgstr "Выключает Wii через некоторое время."
+
+msgid "If you touch nothing."
+msgstr "Если ничего не нажимать."
+
+msgid "Action on Exit"
+msgstr "Действие при выходе"
+
+msgid "What Home > Exit does."
+msgstr "Что делает Home > Выход."
+
+msgid "The language of the menus and messages."
+msgstr "Язык меню и сообщений."
+
+msgid "Saves what happens, to send if something goes wrong."
+msgstr "Записывает происходящее, чтобы отправить, если что-то пойдет не так."
+
+msgid "Colours and pictures."
+msgstr "Цвета и изображения."
+
+msgid "Zoom of the Interface"
+msgstr "Масштаб интерфейса"
+
+msgid "Texts and buttons bigger or smaller."
+msgstr "Тексты и кнопки крупнее или мельче."
+
+msgid "Always with its track: you see how far it goes."
+msgstr "Всегда с дорожкой: видно, докуда она доходит."
+
+msgid "Film.mkv or just Film."
+msgstr "Фильм.mkv или просто Фильм."
+
+msgid "Less shaking and a click that does not slip"
+msgstr "Меньше дрожания, щелчок не соскальзывает"
+
+msgid "Click on the Scroll Bar"
+msgstr "Щелчок по полосе прокрутки"
+
+msgid "Where a click on the bar takes you."
+msgstr "Куда переходит список при щелчке по полосе."
+
+msgid "Up/Down Held"
+msgstr "Удержание Вверх/Вниз"
+
+msgid "How the list scrolls."
+msgstr "Как прокручивается список."
+
+msgid "Remote Rumble"
+msgstr "Вибрация пульта"
+
+msgid "When the pointer goes over the buttons."
+msgstr "Когда указатель проходит над кнопками."
+
+msgid "Power Button"
+msgstr "Кнопка Power"
+
+msgid "What the Power button of the remote does"
+msgstr "Что делает кнопка Power на пульте"
+
+msgid "TV, sound and edges of the screen."
+msgstr "Телевизор, звук и края экрана."
+
+msgid "Without jerks, if the TV accepts it. Component cable only."
+msgstr "Без рывков, если телевизор это поддерживает. Только кабель component."
+
+msgid "Menus and videos darker, to watch in the evening."
+msgstr "Меню и видео темнее, для просмотра вечером."
+
+msgid "Language of the Audio"
+msgstr "Язык звука"
+
+msgid "If the video has more than one."
+msgstr "Если в видео их несколько."
+
+msgid "Resume Where You Were"
+msgstr "Продолжать с места остановки"
+
+msgid "Remembers the spot of every video."
+msgstr "Запоминает место в каждом видео"
+
+msgid "Next Video"
+msgstr "Следующее видео"
+
+msgid "When a video ends."
+msgstr "Когда видео заканчивается."
+
+msgid "If a video jerks, it takes away detail."
+msgstr "Если видео идет рывками, убирает детали."
+
+msgid "Even Volume"
+msgstr "Ровная громкость"
+
+msgid "Raises low voices, lowers the bangs."
+msgstr "Усиливает тихие голоса, приглушает громкие удары."
+
+msgid "Jump Back"
+msgstr "Прыжок назад"
+
+msgid "How far back the button goes"
+msgstr "Насколько назад переходит кнопка"
+
+msgid "Jump Forward"
+msgstr "Прыжок вперед"
+
+msgid "How far forward the button goes"
+msgstr "Насколько вперед переходит кнопка"
+
+msgid "The queue in a random order."
+msgstr "Очередь в случайном порядке."
+
+msgid "The whole queue or one song."
+msgstr "Вся очередь или одна песня."
+
+msgid "Music Without a Break"
+msgstr "Музыка без перерыва"
+
+msgid "It goes on with more music."
+msgstr "Продолжается другой музыкой."
+
+msgid "Radio Without a Break"
+msgstr "Радио без перерыва"
+
+msgid "A radio starts."
+msgstr "Запускается радио."
+
+msgid "The one it starts with."
+msgstr "То, с которого начинается."
+
+msgid "File name or title of the song."
+msgstr "Имя файла или название песни."
+
+msgid "A big cover while it plays."
+msgstr "Большая обложка во время воспроизведения."
+
+msgid "ADX and BRSTM only: how many times it starts again."
+msgstr "Только ADX и BRSTM: сколько раз начинается заново"
+
+msgid "With No only the forced ones start (parts in another language, signs)."
+msgstr "При значении Нет запускаются только принудительные (части на другом языке, надписи)"
+
+msgid "Which track to choose."
+msgstr "Какую дорожку выбирать."
+
+msgid "Text Size"
+msgstr "Размер текста"
+
+msgid "Of the text."
+msgstr "Размер текста."
+
+msgid "Of the text"
+msgstr "Размер текста"
+
+msgid "If they come before or after the voice."
+msgstr "Если они идут раньше или позже голоса"
+
+msgid "If the letters come out wrong."
+msgstr "Если буквы отображаются неверно."
+
+msgid "If you touch nothing"
+msgstr "Если ничего не нажимать"
+
+msgid "Darkens the still picture (CRT and plasma TVs)."
+msgstr "Затемняет неподвижную картинку (CRT и плазменные телевизоры)."
+
+msgid "Pictures of the Banner Folder, in the Videos section."
+msgstr "Изображения из папки баннеров в разделе Видео."
+
+msgid "Higher = heavier."
+msgstr "Выше = тяжелее."
+
+msgid "If a channel jerks, it takes away detail."
+msgstr "Если канал идет рывками, убирает детали."
+
+msgid "Stop the Channels Too Heavy"
+msgstr "Останавливать слишком тяжелые каналы"
+
+msgid "Instead of letting them jerk."
+msgstr "Вместо того чтобы допускать рывки."
+
+msgid "Reserve of the Radio"
+msgstr "Запас радио"
+
+msgid "Longer: fewer breaks."
+msgstr "Дольше: меньше обрывов."
+
+msgid "Check the Certificates"
+msgstr "Проверять сертификаты"
+
+msgid "Safety of the https sites."
+msgstr "Безопасность сайтов https."
+
+msgid "Each section starts from its own or from the last."
+msgstr "Каждый раздел начинается в своей папке или в последней."
+
+msgid "Videos (folder)"
+msgstr "Видео"
+
+msgid "Music (folder)"
+msgstr "Музыка"
+
+msgid "Covers (folder)"
+msgstr "Обложки"
+
+msgid "Where it takes the covers from."
+msgstr "Откуда берутся обложки."
+
+msgid "Banners (folder)"
+msgstr "Баннеры"
+
+msgid "Lists (folder)"
+msgstr "Списки"
+
+msgid "Where it saves your lists."
+msgstr "Где сохраняются ваши списки."
+
+msgid "Online Media (folder)"
+msgstr "Онлайн-медиа"
+
+msgid "Wait Before Playing"
+msgstr "Ожидание перед запуском"
+
+msgid "Longer: it starts later, stops less."
+msgstr "Дольше: старт позже, меньше остановок."
+
+msgid "Switched Off"
+msgstr "Отключено"
+
+msgid "576p 50 Hz during the videos"
+msgstr "576p 50 Гц во время видео"
+
+msgid "576p TEST · 50 Hz"
+msgstr "ТЕСТ 576p · 50 Гц"
+
+msgid "A full picture at 50 Hz"
+msgstr "Полное изображение при 50 Гц"
+
+msgid "A full picture at 60 Hz"
+msgstr "Полное изображение при 60 Гц"
+
+msgid "A sharp picture"
+msgstr "Четкое изображение"
+
+msgid "All inside the screen"
+msgstr "Все внутри экрана"
+
+msgid "Black screen with a new TV? Press B. With Always, hold B at the start-up screen."
+msgstr "Черный экран на новом телевизоре? Нажмите B. При значении Всегда удерживайте B на стартовом экране."
+
+msgid "CRT TV: Deflicker on"
+msgstr "CRT: устранение мерцания вкл."
+
+msgid "Calibrated"
+msgstr "Откалибровано"
+
+msgid "Choose"
+msgstr "Выбрать"
+
+msgid "Edges: %d px at the sides, %d over, %d under"
+msgstr "Края: %d px по бокам, %d сверху, %d снизу"
+
+msgid "European videos without jerks"
+msgstr "Европейские видео без рывков"
+
+msgid "Everything as in the Wii's settings"
+msgstr "Все как в настройках Wii"
+
+msgid "Finish"
+msgstr "Завершить"
+
+msgid "Flat TV"
+msgstr "Плоский телевизор"
+
+msgid "For the videos of the TV and of PAL DVDs"
+msgstr "Для видео с ТВ и DVD PAL"
+
+msgid "From the Wii, no forced 576p"
+msgstr "Из Wii, без принудительного 576p"
+
+msgid "I ask because you have the component cable with 480p."
+msgstr "Спрашиваем, потому что у вас кабель component с 480p."
+
+msgid "I only ask you the rest: what TV it is, where the sound comes from and the edges of the screen."
+msgstr "Осталось спросить: какой у вас телевизор, откуда идет звук и какие края экрана."
+
+msgid "If you press nothing, it goes back as before."
+msgstr "Если ничего не нажать, все вернется как было."
+
+msgid "It stays at 60 Hz as before. European videos still play: only in slow movements, like pans, there may be a small jerk."
+msgstr "Остается 60 Гц, как раньше. Европейские видео все равно воспроизводятся: только при медленных движениях, например панорамах, возможен небольшой рывок."
+
+msgid "It takes a minute. These I already read from the Wii's settings:"
+msgstr "Это займет минуту. Вот что уже прочитано из настроек Wii:"
+
+msgid "Sound in sync"
+msgstr "Звук синхронизирован"
+
+msgid "Sound system: delay +%d ms"
+msgstr "Звуковая система: задержка +%d мс"
+
+msgid "Soundbar, amplifier..."
+msgstr "Саундбар, усилитель..."
+
+msgid "Sync test"
+msgstr "Тест синхронизации"
+
+msgid "TV"
+msgstr "ТВ"
+
+msgid "The TV goes dark a moment at the start and the end"
+msgstr "Телевизор ненадолго темнеет в начале и в конце"
+
+msgid "The Wii is now at %s and %s: did you change TV?"
+msgstr "Сейчас у Wii %s и %s: вы сменили телевизор?"
+
+msgid "The menus too, without going dark"
+msgstr "Меню тоже, без затемнения"
+
+msgid "The square flashes once a second: with - and + the picture waits until it is with the sound of a video you know."
+msgstr "Квадрат мигает раз в секунду: кнопками - и + сдвигайте изображение, пока оно не совпадет со звуком знакомого видео."
+
+msgid "Thin lines without flicker"
+msgstr "Тонкие линии без мерцания"
+
+msgid "To do: TV, sound and edges of the screen"
+msgstr "Нужно сделать: телевизор, звук и края экрана"
+
+msgid "Tools to set brightness and colours of the TV"
+msgstr "Инструменты для настройки яркости и цветов телевизора"
+
+msgid "With the cross widen or narrow, with A move them all together."
+msgstr "Крестовиной сужайте или расширяйте, кнопкой A сдвигайте все вместе."
+
+msgid "Stop when the corners touch the edge of the TV."
+msgstr "Остановитесь, когда углы коснутся края телевизора."
+
+msgid "Online and Radio"
+msgstr "Онлайн и радио"
+
+msgid "With the cross you move them all together, with A you widen or narrow them again."
+msgstr "Крестовиной сдвигайте все вместе, кнопкой A снова расширяйте или сужайте."
+
+msgid "Your TV does not accept 576p"
+msgstr "Ваш телевизор не поддерживает 576p"
+
+msgid "off"
+msgstr "выкл."
+
+msgid "on"
+msgstr "вкл."
+
+msgid "sound from the TV"
+msgstr "звук от телевизора"
+
+msgid "sound from the sound system"
+msgstr "звук от звуковой системы"
+
+msgid "Tube TV"
+msgstr "CRT-телевизор"
+
+msgid "With - and + until the voices of a video go with the lips."
+msgstr "Кнопками - и + добейтесь, чтобы голоса в видео совпадали с губами."
+
+msgid "Stop the music to hear the beep."
+msgstr "Остановите музыку, чтобы услышать сигнал."
+
+msgid "A beep every second: with - and + until the square flashes with it."
+msgstr "Сигнал каждую секунду: кнопками - и + добейтесь, чтобы квадрат мигал вместе с ним."
+
+msgid "With - and + make the square flash with the beep."
+msgstr "Кнопками - и + сделайте так, чтобы квадрат мигал вместе с сигналом."
+
+msgid "A list name cannot have / \\ : * ? \" < > |"
+msgstr "Название списка не может содержать / \\ : * ? \" < > |"
+
+msgid "New name in \"%s\" · was: %s"
+msgstr "Новое название в «%s» · было: %s"
+
+msgid "\"%s\" goes from My Lists, with its stations. It cannot be undone."
+msgstr "«%s» будет удален из Моих списков вместе со станциями. Это нельзя отменить."
+
+
+msgid "CRT TV in 480p: Deflicker off"
+msgstr "CRT в 480p: устранение мерцания выкл."
+
+
+msgid "Double Strike (240p)"
+msgstr "Double Strike (240p)"
+
+msgid "The picture of the old consoles: sharper on tube TVs."
+msgstr "Картинка старых консолей: четче на ЭЛТ-телевизорах."
+
+msgid "Picture"
+msgstr "Изображение"
+
+msgid "Less flicker of thin lines on tube TVs; a little softer."
+msgstr "Меньше мерцания тонких линий на CRT-телевизорах; чуть мягче."
+
+msgid "Picture Width"
+msgstr "Ширина изображения"
+
+msgid "720: as wide as the signal, no black edges on flat TVs."
+msgstr "720: такая же ширина, как у сигнала, без черных полос на плоских телевизорах."
+
+msgid "Move the edges so that the whole menu is on the screen."
+msgstr "Сдвиньте края, чтобы все меню помещалось на экране."
+
+msgid "Sharper HD Videos"
+msgstr "Более четкое HD-видео"
+
+msgid "Wide videos with more pixels. Automatic: only those."
+msgstr "Широкое видео с большим числом пикселей. Автоматически: только оно."
+
+msgid "Sound Delay"
+msgstr "Задержка звука"
+
+msgid "If the voices come before or after the lips."
+msgstr "Если голоса опережают или отстают от губ."
+
+msgid "Interlaced Videos"
+msgstr "Чересстрочное видео"
+
+msgid "DVDs in 480p: as they are, done by the TV, or softened."
+msgstr "DVD в 480p: как есть, обработка телевизором или смягчение."
+
+msgid "As They Are"
+msgstr "Как есть"
+
+msgid "Softened"
+msgstr "Смягчение"
+
+
+msgid "Rows"
+msgstr "Строки"
+
+msgid "Compact"
+msgstr "Компактные"
+
+msgid "Compact: more files and more of each name, as in WiiMC (lists of files)."
+msgstr "Компактные: больше файлов и длиннее имена, как в WiiMC (списки файлов)."
+
+msgid "Medium"
+msgstr "Средние"
+
+msgid "Normal: skips when needed; large videos less sharp"
+msgstr "Обычный: пропуск при необходимости; большие видео менее чёткие"
+
+msgid "Flipnotes"
+msgstr "Flipnote"
+
+msgid "Once"
+msgstr "Один раз"
+
+msgid "Animations from Flipnote Studio (DSi, 3DS)."
+msgstr "Анимации из Flipnote Studio (DSi, 3DS)."
+
+msgid "Online Video Smoothness"
+msgstr "Плавность онлайн-видео"
+
+msgid "YouTube and the other videos of Online Media."
+msgstr "YouTube и другие видео из онлайн-медиа."
+
+
+msgid "The server answered but sent nothing. It may be a live broadcast it cannot send, or a video that is not available: try again later or choose another one."
+msgstr "Сервер ответил, но ничего не отправил. Возможно, это прямая трансляция, которую он не может передать, или недоступное видео: попробуйте позже или выберите другое."
+
+msgid "Video Zoom"
+msgstr "Масштаб видео"
+
+msgid "B + A: back to 100%"
+msgstr "B + A: вернуть 100%"
