@@ -20,6 +20,7 @@
 #include "devices/dlna.h" // DLNA Folder Memory (fix322)
 #include "menu.h"
 #include "messages.h" // MessageShow, MessageAskRetry (docs/ERRORS.md)
+#include "menu_youtube.h"
 #include "menu_internal.h"
 #include "menu_videosaver.h" // VideoSaverPlayerPrepare (fix550)
 #include "menu_userlists.h"
@@ -896,6 +897,23 @@ void MenuBrowse(int menu)
 	}
 	else if(showSort)
 		mainWindow->Append(&sortBtn);
+
+	LookBox ytPlusBg(118, 30, look.accent, 8);
+	LookBox ytPlusOver(118, 30, look.sel, 8);
+	ytPlusOver.SetRing(look.ring, 2);
+	GuiText ytPlusLbl("Wii Tube+", LOOK_TEXT2, look.bg);
+	GuiButton ytPlusBtn(118, 30);
+	ytPlusBtn.SetSize(118, 30);
+	ytPlusBtn.SetAlignment(ALIGN_RIGHT, ALIGN_TOP);
+	ytPlusBtn.SetPosition(-36, LOOK_NAV_Y + 7);
+	ytPlusBtn.SetImage(&ytPlusBg);
+	ytPlusBtn.SetImageOver(&ytPlusOver);
+	ytPlusBtn.SetLabel(&ytPlusLbl);
+	ytPlusBtn.SetTrigger(trigA);
+	ytPlusBtn.SetEffectGrow();
+	if(menu == MENU_BROWSE_ONLINEMEDIA)
+		mainWindow->Append(&ytPlusBtn);
+
 	ResumeGui();
 
 	// the music strip is made ready in every area with a list: Music has it
@@ -987,6 +1005,7 @@ void MenuBrowse(int menu)
 						mainWindow->Append(&sortBtn);
 					else
 						mainWindow->Remove(&sortBtn);
+	mainWindow->Remove(&ytPlusBtn);
 					ResumeGui();
 				}
 			}
@@ -1044,7 +1063,20 @@ void MenuBrowse(int menu)
 		ForgetFinishedVideo();
 
 		if(menu == MENU_BROWSE_ONLINEMEDIA)
+		{
 			OnlineMediaVolumeKeys();
+			if(ytPlusBtn.GetState() == STATE_CLICKED)
+			{
+				ytPlusBtn.ResetState();
+				SuspendGui();
+				mainWindow->Remove(&ytPlusBtn);
+				ResumeGui();
+				MenuYouTube();
+				SuspendGui();
+				mainWindow->Append(&ytPlusBtn);
+				ResumeGui();
+			}
+		}
 
 		// the page pill: go to a letter
 		if(pageBtn.GetState() == STATE_CLICKED)
@@ -1812,6 +1844,7 @@ done:
 	// memory: Program exception in GuiButton::Draw (fix222, crash video
 	// 23:03: B on a channel reopened after it had been stopped)
 	mainWindow->Remove(&sortBtn);
+	mainWindow->Remove(&ytPlusBtn);
 	strips.End(); // the strips, resumeBar with its buttons (backBtn, Play, X: fix287)
 	PlayerRequestTake(PLAYER_REQ_CLOSE_VIDEO);
 
