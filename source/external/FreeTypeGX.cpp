@@ -22,6 +22,14 @@
 
 #include "FreeTypeGX.h"
 #include "menu/menu_draw.h" // DrawCheckThread
+#include <ogc/mutex.h>
+
+static mutex_t g_ft_lock = LWP_MUTEX_NULL;
+static void ft_lock_init(void)
+{
+	if(g_ft_lock == LWP_MUTEX_NULL)
+		LWP_MutexInit(&g_ft_lock, true);
+}
 
 //#define ft_malloc malloc
 //#define ft_free free
@@ -166,6 +174,7 @@ bool InitFreeType(uint8_t* fontBuffer, FT_Long bufferSize)
 {
 	emojiFace = NULL; // made again with this library (fix555)
 	emojiTried = false;
+	ft_lock_init();
 	FT_Init_FreeType(&ftLibrary);
 	if(FT_New_Memory_Face(ftLibrary, (FT_Byte *)fontBuffer, bufferSize, 0, &ftFace) != 0)
 		return false;
@@ -443,6 +452,8 @@ ftgxCharData *FreeTypeGX::cacheGlyphData(wchar_t charCode)
 			FT_Set_Pixel_Sizes(emojiFace, 0, this->ftPointSize);
 		}
 	}
+	ft_lock_init();
+	LWP_MutexLock(g_ft_lock);
 	if (!FT_Load_Glyph(face, gIndex, FT_LOAD_DEFAULT | FT_LOAD_RENDER ))
 	{
 		if(slot->format == FT_GLYPH_FORMAT_BITMAP)
@@ -467,10 +478,11 @@ ftgxCharData *FreeTypeGX::cacheGlyphData(wchar_t charCode)
 				NULL
 			};
 			this->loadGlyphData(glyphBitmap, &this->fontData[charCode]);
-
+			LWP_MutexUnlock(g_ft_lock);
 			return &this->fontData[charCode];
 		}
 	}
+	LWP_MutexUnlock(g_ft_lock);
 	return NULL;
 }
 
