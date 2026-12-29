@@ -131,12 +131,6 @@ static s32 tcp_socket(void)
 // set when leaving a menu / the app: makes a download in progress (cover art)
 // give up at once instead of keeping the exit waiting for a slow server
 volatile bool http_cancel = false;
-static char g_http_diag[128] = "";
-
-const char *http_last_diag(void)
-{
-	return g_http_diag;
-}
 
 static s32 tcp_connect(char *host, const u16 port)
 {
@@ -151,17 +145,11 @@ static s32 tcp_connect(char *host, const u16 port)
 	// address written as numbers tried at once and failed, and a cover or a
 	// logo asked right after the start never came (user 24/11)
 	if(NetHostIP() == 0 && !NetWaitIfStarting(10))
-	{
-		snprintf(g_http_diag, sizeof(g_http_diag), "No network IP");
 		return -1;
-	}
 
 	s = tcp_socket();
 	if (s < 0)
-	{
-		snprintf(g_http_diag, sizeof(g_http_diag), "socket err %d", (int)s);
 		return s;
-	}
 
 	memset(&sa, 0, sizeof(struct sockaddr_in));
 	sa.sin_family= PF_INET;
@@ -182,7 +170,6 @@ static s32 tcp_connect(char *host, const u16 port)
 			hp = net_gethostbyname (host);
 		if (!hp || !(hp->h_addrtype == PF_INET))
 		{
-			snprintf(g_http_diag, sizeof(g_http_diag), "DNS failed: %.48s", host);
 			NetNotice();
 			net_close(s); // the socket was leaked, and errno (>0) looked like a valid socket
 			return -1;
@@ -200,8 +187,7 @@ static s32 tcp_connect(char *host, const u16 port)
 	} while(res != -EISCONN);
 
 	if(res != -EISCONN)
-	{
-		snprintf(g_http_diag, sizeof(g_http_diag), "TCP connect %d", (int)res);
+	{		
 		net_close(s);
 		return -1;
 	}
@@ -221,10 +207,8 @@ static s32 web_connect(char *host, const u16 port, bool secure)
 	s32 s = tcp_connect(host, port);
 	if(s < 0 || !secure)
 		return s;
-	int tr = tls_connect(s, host, http_cancelled);
-	if(tr != TLS_OK)
+	if(tls_connect(s, host, http_cancelled) != TLS_OK)
 	{
-		snprintf(g_http_diag, sizeof(g_http_diag), "TLS err %d", tr);
 		net_close(s); // tls_connect leaves no trace of it on failure
 		return -1;
 	}
@@ -486,7 +470,6 @@ static u32 http_request(char *url, FILE *hfile, char *buffer, u32 maxsize, bool 
 
 	if (http_status != 200)
 	{
-		snprintf(g_http_diag, sizeof(g_http_diag), "HTTP %u", (unsigned)http_status);
 		free(line);
 		wii_sock_close(s);
 

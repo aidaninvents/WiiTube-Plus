@@ -7,6 +7,7 @@
 #include "utils/wiitube_plus.h"
 #include "utils/http.h"
 #include "main/wiimc.h"
+#include "network.h"
 
 static char g_wtp_proxy_url[256] = WTP_DEFAULT_PROXY_URL;
 static char g_wtp_last_err[160] = "";
@@ -159,6 +160,7 @@ bool WTP_ResolveStream(const char *ytUri, bool isLiveHint, int quality, WTPStrea
         snprintf(out->error, sizeof(out->error), "Out of memory.");
         return false;
     }
+    http_cancel = false;
     u32 got = http_request(apiUrl, NULL, buf, 16383, true);
     if (got == 0) {
         free(buf);
@@ -188,6 +190,12 @@ int WTP_SearchCards(const char *query, WTPVideoCard *out, int max_out)
         snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "Empty query.");
         return 0;
     }
+
+    if (NetHostIP() == 0 && !NetWaitIfStarting(5)) {
+        snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "Network not ready (no IP).");
+        return 0;
+    }
+
     char qenc[256];
     wtp_urlencode(query, qenc, sizeof(qenc));
 
@@ -210,11 +218,7 @@ int WTP_SearchCards(const char *query, WTPVideoCard *out, int max_out)
     }
     if (got == 0) {
         free(buf);
-        const char *diag = http_last_diag();
-        if (diag && diag[0])
-            snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "%s", diag);
-        else
-            snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "0 bytes from proxy");
+        snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "0 bytes from proxy.");
         return 0;
     }
     buf[got] = '\0';
