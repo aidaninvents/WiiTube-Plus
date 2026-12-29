@@ -218,7 +218,7 @@ int WTP_SearchCards(const char *query, WTPVideoCard *out, int max_out)
         return 0;
     }
 
-    if (NetHostIP() == 0 && !NetWaitIfStarting(5)) {
+    if (!NetEnsureUp(15)) {
         snprintf(g_wtp_last_err, sizeof(g_wtp_last_err), "Network not ready (no IP).");
         return 0;
     }
