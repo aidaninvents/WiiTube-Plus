@@ -9,9 +9,12 @@
 #include "look/look.h"
 #include "look/look_roles.h"
 #include "utils/wiitube_plus.h"
+#include "utils/http.h"
 #include "main/wiimc.h"
 #include "settings/settings.h"
 #include "input.h"
+
+extern int LoadNewFile();
 
 #define YT_CARDS_PER_PAGE 6
 #define YT_MAX_CARDS      18
@@ -53,6 +56,24 @@ static void ytp_load_feed(int railIdx, const char *searchQuery, WTPVideoCard *ca
     CancelAction();
 }
 
+static GuiImageData *ytp_fetch_thumb(const char *videoId)
+{
+    if (!videoId || strlen(videoId) != 11) return NULL;
+    char url[128];
+    snprintf(url, sizeof(url), "http://i.ytimg.com/vi/%s/mqdefault.jpg", videoId);
+    const u32 cap = 65536;
+    u8 *buf = (u8 *)malloc(cap);
+    if (!buf) return NULL;
+    http_cancel = false;
+    u32 got = http_request(url, NULL, (char *)buf, cap, true);
+    GuiImageData *imgData = NULL;
+    if (got > 512) {
+        imgData = new GuiImageData(buf, (int)got, GX_TF_RGBA8, 160);
+    }
+    free(buf);
+    return imgData;
+}
+
 static bool ytp_play_card(const WTPVideoCard *card)
 {
     if (!card || !card->videoId[0]) return false;
@@ -70,8 +91,8 @@ static bool ytp_play_card(const WTPVideoCard *card)
     strncpy(loadedFile, st.videoUrl, sizeof(loadedFile) - 1);
     loadedFile[sizeof(loadedFile) - 1] = '\0';
     strcpy(loadedDevice, "internet");
-    LoadMPlayerFile();
-    return true;
+    int res = LoadNewFile();
+    return (res == 1);
 }
 
 void MenuYouTube()
@@ -101,6 +122,21 @@ void MenuYouTube()
     bool needReload = false;
 
     while (!exitLoop && !ExitRequested && !ShutdownRequested) {
+        int totalPages = (cardCount > 0) ? ((cardCount + YT_CARDS_PER_PAGE - 1) / YT_CARDS_PER_PAGE) : 1;
+        if (page >= totalPages) page = totalPages - 1;
+        if (page < 0) page = 0;
+
+        /* Fetch 16:9 thumbnails for the visible page (plain HTTP, fast in Dolphin & Wii) */
+        int startIdx = page * YT_CARDS_PER_PAGE;
+        GuiImageData *thumbDatas[YT_CARDS_PER_PAGE] = {0};
+        for (int i = 0; i < YT_CARDS_PER_PAGE; i++) {
+            int ci = startIdx + i;
+            if (ci >= cardCount) break;
+            if (!cards[ci].isChannel && strlen(cards[ci].videoId) == 11) {
+                thumbDatas[i] = ytp_fetch_thumb(cards[ci].videoId);
+            }
+        }
+
         SuspendGui();
 
         GuiWindow win(screenwidth, screenheight);
@@ -129,10 +165,6 @@ void MenuYouTube()
         titleTxt.SetMaxWidth(360);
         win.Append(&titleTxt);
 
-        int totalPages = (cardCount > 0) ? ((cardCount + YT_CARDS_PER_PAGE - 1) / YT_CARDS_PER_PAGE) : 1;
-        if (page >= totalPages) page = totalPages - 1;
-        if (page < 0) page = 0;
-
         char pageStr[32];
         snprintf(pageStr, sizeof(pageStr), "Page %d / %d", page + 1, totalPages);
         GuiText pageTxt(pageStr, LOOK_TEXT2, look.text2);
@@ -140,7 +172,7 @@ void MenuYouTube()
         pageTxt.SetPosition(-24, 66);
         win.Append(&pageTxt);
 
-        /* Top bar brand + Search + Back */
+        /* Top bar brand + Proxy + Search + Back */
         GuiText brandTxt("Wii Tube+", LOOK_TITLE, look.accent);
         brandTxt.SetAlignment(ALIGN_LEFT, ALIGN_TOP);
         brandTxt.SetPosition(18, 16);
@@ -207,22 +239,23 @@ void MenuYouTube()
             }
         }
 
-        /* 3x2 video/channel card grid */
+        /* 3x2 video/channel card grid with 16:9 thumbnails */
         int gridX = inChannel ? 24 : 126;
-        int gridY = inChannel ? 136 : 96;
+        int gridY = inChannel ? 134 : 94;
         int cardW = inChannel ? 188 : 158;
-        int cardH = 128;
+        int cardH = 144;
+        int thumbH = 84;
         int gapX = 12;
-        int gapY = 14;
+        int gapY = 12;
 
         GuiButton *cardBtns[YT_CARDS_PER_PAGE] = {0};
         LookBox *cardBgs[YT_CARDS_PER_PAGE] = {0};
         LookBox *cardOvers[YT_CARDS_PER_PAGE] = {0};
+        GuiImage *thumbImgs[YT_CARDS_PER_PAGE] = {0};
         GuiText *cardTitles[YT_CARDS_PER_PAGE] = {0};
         GuiText *cardBadges[YT_CARDS_PER_PAGE] = {0};
         LookBox *badgeBoxes[YT_CARDS_PER_PAGE] = {0};
 
-        int startIdx = page * YT_CARDS_PER_PAGE;
         for (int i = 0; i < YT_CARDS_PER_PAGE; i++) {
             int ci = startIdx + i;
             if (ci >= cardCount) break;
@@ -233,10 +266,7 @@ void MenuYouTube()
 
             cardBgs[i] = new LookBox(cardW, cardH, look.row, 10);
             cardOvers[i] = new LookBox(cardW, cardH, look.sel, 10);
-            cardTitles[i] = new GuiText(cards[ci].title, LOOK_TEXT2, look.text);
-            cardTitles[i]->SetMaxWidth(cardW - 18);
-            cardTitles[i]->SetAlignment(ALIGN_LEFT, ALIGN_TOP);
-            cardTitles[i]->SetPosition(10, 42);
+            cardOvers[i]->SetRing(look.ring, LOOK_RING);
 
             cardBtns[i] = new GuiButton(cardW, cardH);
             cardBtns[i]->SetSize(cardW, cardH);
@@ -244,21 +274,34 @@ void MenuYouTube()
             cardBtns[i]->SetPosition(cx, cy);
             cardBtns[i]->SetImage(cardBgs[i]);
             cardBtns[i]->SetImageOver(cardOvers[i]);
-            cardOvers[i]->SetRing(look.ring, LOOK_RING);
-            cardBtns[i]->SetLabel(cardTitles[i]);
             cardBtns[i]->SetTrigger(trigA);
             cardBtns[i]->SetEffectGrow();
             win.Append(cardBtns[i]);
 
+            if (thumbDatas[i] && thumbDatas[i]->GetWidth() > 0 && thumbDatas[i]->GetHeight() > 0) {
+                thumbImgs[i] = new GuiImage(thumbDatas[i]);
+                thumbImgs[i]->SetAlignment(ALIGN_LEFT, ALIGN_TOP);
+                thumbImgs[i]->SetPosition(cx + 4, cy + 4);
+                thumbImgs[i]->SetScaleX((float)(cardW - 8) / (float)thumbDatas[i]->GetWidth());
+                thumbImgs[i]->SetScaleY((float)thumbH / (float)thumbDatas[i]->GetHeight());
+                win.Append(thumbImgs[i]);
+            }
+
             const char *badge = cards[ci].isChannel ? "CHANNEL" : (cards[ci].isLive ? "LIVE" : "VOD");
-            badgeBoxes[i] = new LookBox(68, 22, cards[ci].isLive ? look.accent : look.pill, 6);
-            badgeBoxes[i]->SetPosition(cx + 10, cy + 10);
+            badgeBoxes[i] = new LookBox(56, 18, cards[ci].isLive ? look.accent : look.bar, 5);
+            badgeBoxes[i]->SetPosition(cx + 8, cy + 8);
             win.Append(badgeBoxes[i]);
 
-            cardBadges[i] = new GuiText(badge, 14, cards[ci].isLive ? look.bg : look.text2);
+            cardBadges[i] = new GuiText(badge, 12, cards[ci].isLive ? look.bg : look.text);
             cardBadges[i]->SetAlignment(ALIGN_LEFT, ALIGN_TOP);
-            cardBadges[i]->SetPosition(cx + 18, cy + 13);
+            cardBadges[i]->SetPosition(cx + 14, cy + 10);
             win.Append(cardBadges[i]);
+
+            cardTitles[i] = new GuiText(cards[ci].title, 13, look.text);
+            cardTitles[i]->SetMaxWidth(cardW - 14);
+            cardTitles[i]->SetAlignment(ALIGN_LEFT, ALIGN_TOP);
+            cardTitles[i]->SetPosition(cx + 7, cy + thumbH + 10);
+            win.Append(cardTitles[i]);
         }
 
         char emptyBuf[192];
@@ -389,7 +432,9 @@ void MenuYouTube()
                             CancelAction();
                             rebuild = true;
                         } else {
-                            ytp_play_card(&cards[ci]);
+                            if (ytp_play_card(&cards[ci])) {
+                                exitLoop = true;
+                            }
                             rebuild = true;
                         }
                     }
@@ -407,6 +452,7 @@ void MenuYouTube()
         }
         for (int i = 0; i < YT_CARDS_PER_PAGE; i++) {
             delete cardBtns[i]; delete cardBgs[i]; delete cardOvers[i];
+            delete thumbImgs[i]; delete thumbDatas[i];
             delete cardTitles[i]; delete cardBadges[i]; delete badgeBoxes[i];
         }
         ResumeGui();
