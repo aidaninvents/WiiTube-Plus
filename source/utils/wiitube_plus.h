@@ -61,4 +61,17 @@ int WTP_GetChannelTabCards(const char *channelId, int tab, WTPVideoCard *out, in
 /* Last diagnostic error from WTP_SearchCards / WTP_ResolveStream. */
 const char *WTP_GetLastError(void);
 
+struct WTPVideoInfo {
+    char title[160];
+    char author[80];
+    char views[32];
+    char likes[32];
+    char description[1200];
+    bool isLive;
+    bool loaded;
+};
+
+/* Fetch title, creator, views, likes, and description via proxy /api/info. */
+bool WTP_FetchVideoInfo(const char *videoId, WTPVideoInfo *out);
+
 #endif

@@ -330,3 +330,41 @@ int WTP_GetChannelTabCards(const char *channelId, int tab, WTPVideoCard *out, in
     else snprintf(q, sizeof(q), "%s", channelId);
     return WTP_SearchCards(q, out, max_out);
 }
+
+bool WTP_FetchVideoInfo(const char *videoId, WTPVideoInfo *out)
+{
+    if (!videoId || strlen(videoId) != 11 || !out) return false;
+    memset(out, 0, sizeof(*out));
+    strncpy(out->views, "N/A", sizeof(out->views) - 1);
+    strncpy(out->likes, "N/A", sizeof(out->likes) - 1);
+
+    if (!NetEnsureUp(10)) return false;
+
+    char url[512];
+    snprintf(url, sizeof(url), "%s/api/info?id=%s", WTP_GetProxyUrl(), videoId);
+    char *buf = (char *)malloc(16384);
+    if (!buf) return false;
+
+    http_cancel = false;
+    u32 got = http_request(url, NULL, buf, 16383, true);
+    if (got == 0 && strncmp(url, "https://", 8) == 0) {
+        char httpUrl[512];
+        snprintf(httpUrl, sizeof(httpUrl), "http://%s", url + 8);
+        got = http_request(httpUrl, NULL, buf, 16383, true);
+    }
+    if (got == 0) {
+        free(buf);
+        return false;
+    }
+    buf[got] = '\0';
+
+    wtp_json_get_str(buf, "title", out->title, sizeof(out->title));
+    wtp_json_get_str(buf, "author", out->author, sizeof(out->author));
+    wtp_json_get_str(buf, "views", out->views, sizeof(out->views));
+    wtp_json_get_str(buf, "likes", out->likes, sizeof(out->likes));
+    wtp_json_get_str(buf, "description", out->description, sizeof(out->description));
+    out->isLive = (strstr(buf, "\"isLive\":true") != NULL || strstr(buf, "\"isLive\": true") != NULL);
+    out->loaded = (out->title[0] != 0 || out->description[0] != 0);
+    free(buf);
+    return out->loaded;
+}

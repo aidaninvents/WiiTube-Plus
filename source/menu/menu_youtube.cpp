@@ -35,25 +35,47 @@ static void ytp_build_btn(GuiButton *btn, LookBox *bg, LookBox *bgOver, GuiText 
     btn->SetEffectGrow();
 }
 
+/* Draws a theme-aware Loading overlay directly on top of the current screen
+ * without ever exposing the underlying WiiMC+ Online Media list. */
+static void ytp_show_loading(GuiWindow *win, LookBox *box, GuiText *txt, const char *msg)
+{
+    if (!win || !box || !txt) return;
+    SuspendGui();
+    txt->SetText(msg ? msg : "Loading...");
+    win->Append(box);
+    win->Append(txt);
+    ResumeGui();
+}
+
+static void ytp_hide_loading(GuiWindow *win, LookBox *box, GuiText *txt)
+{
+    if (!win || !box || !txt) return;
+    SuspendGui();
+    win->Remove(txt);
+    win->Remove(box);
+    ResumeGui();
+}
+
 static void ytp_load_feed(int railIdx, const char *searchQuery, WTPVideoCard *cards,
                           int *cardCount, char *heading, size_t headingCap)
 {
-    ShowAction("Loading Wii Tube+...");
     const char *q = "trending";
     if (railIdx == 0) { q = "recommended"; snprintf(heading, headingCap, "Recommended"); }
     else if (railIdx == 1) { q = "trending"; snprintf(heading, headingCap, "Trending"); }
     else if (railIdx == 2) { q = "shorts"; snprintf(heading, headingCap, "Shorts"); }
     else if (railIdx == 3) { q = "music"; snprintf(heading, headingCap, "Music"); }
     else if (railIdx == 4) { q = "gaming"; snprintf(heading, headingCap, "Gaming"); }
-    else if (railIdx == 5) { q = "live"; snprintf(heading, headingCap, "Live Now"); }
+    else if (railIdx == 5) { q = "live stream"; snprintf(heading, headingCap, "Live Now"); }
     else if (searchQuery && searchQuery[0]) {
         q = searchQuery;
         snprintf(heading, headingCap, "Search: %.40s", searchQuery);
     }
 
     int got = WTP_SearchCards(q, cards, YT_MAX_CARDS);
+    if (railIdx == 5) {
+        for (int i = 0; i < got; i++) cards[i].isLive = true;
+    }
     *cardCount = got;
-    CancelAction();
 }
 
 static GuiImageData *ytp_fetch_thumb(const char *videoId)
@@ -74,13 +96,97 @@ static GuiImageData *ytp_fetch_thumb(const char *videoId)
     return imgData;
 }
 
+static void ytp_show_video_info(const WTPVideoCard *card, GuiTrigger *trigB)
+{
+    if (!card || strlen(card->videoId) != 11) return;
+
+    WTPVideoInfo info;
+    bool ok = WTP_FetchVideoInfo(card->videoId, &info);
+
+    SuspendGui();
+    GuiWindow dlg(screenwidth, screenheight);
+
+    LookBox dim(screenwidth + 64, screenheight + 64, (GXColor){0, 0, 0, 200}, 0);
+    dim.SetPosition(-32, -32);
+    dlg.Append(&dim);
+
+    int pw = 500, ph = 340;
+    int px = (screenwidth - pw) / 2;
+    int py = (screenheight - ph) / 2;
+
+    LookBox panel(pw, ph, look.popup, 12);
+    panel.SetPosition(px, py);
+    panel.SetRing(look.popupLine, 2);
+    dlg.Append(&panel);
+
+    const char *showTitle = (ok && info.title[0]) ? info.title : card->title;
+    GuiText tTxt(showTitle, LOOK_TITLE, look.text);
+    tTxt.SetAlignment(ALIGN_LEFT, ALIGN_TOP);
+    tTxt.SetPosition(px + 20, py + 16);
+    tTxt.SetMaxWidth(pw - 40);
+    tTxt.SetScroll(SCROLL_HORIZONTAL);
+    dlg.Append(&tTxt);
+
+    char metaLine[200];
+    snprintf(metaLine, sizeof(metaLine), "Creator: %s   |   Views: %s   |   Likes: %s",
+             (ok && info.author[0]) ? info.author : "Unknown",
+             (ok && info.views[0]) ? info.views : "N/A",
+             (ok && info.likes[0]) ? info.likes : "N/A");
+    GuiText mTxt(metaLine, LOOK_TEXT2, look.accent);
+    mTxt.SetAlignment(ALIGN_LEFT, ALIGN_TOP);
+    mTxt.SetPosition(px + 20, py + 48);
+    mTxt.SetMaxWidth(pw - 40);
+    mTxt.SetScroll(SCROLL_HORIZONTAL);
+    dlg.Append(&mTxt);
+
+    LookBox divLine(pw - 40, 2, look.barLine, 0);
+    divLine.SetPosition(px + 20, py + 76);
+    dlg.Append(&divLine);
+
+    char descBuf[520];
+    if (ok && info.description[0]) {
+        snprintf(descBuf, sizeof(descBuf), "%.500s", info.description);
+    } else if (!ok) {
+        snprintf(descBuf, sizeof(descBuf), "Could not fetch details from proxy (%s/api/info).", WTP_GetProxyUrl());
+    } else {
+        snprintf(descBuf, sizeof(descBuf), "(No description)");
+    }
+    GuiText dTxt(descBuf, LOOK_TEXT2, look.text2);
+    dTxt.SetAlignment(ALIGN_LEFT, ALIGN_TOP);
+    dTxt.SetPosition(px + 20, py + 88);
+    dTxt.SetMaxWidth(pw - 40);
+    dTxt.SetWrap(true, pw - 40);
+    dlg.Append(&dTxt);
+
+    LookBox closeBg(132, 34, look.button, 8);
+    LookBox closeOver(132, 34, look.sel, 8);
+    GuiText closeLbl("Close (B)", LOOK_TEXT2, look.text);
+    GuiButton closeBtn(132, 34);
+    ytp_build_btn(&closeBtn, &closeBg, &closeOver, &closeLbl, px + (pw - 132) / 2, py + ph - 48, 132, 34, trigA);
+    closeBtn.SetTrigger(trigB);
+    dlg.Append(&closeBtn);
+
+    mainWindow->Append(&dlg);
+    ResumeGui();
+
+    while (!ExitRequested && !ShutdownRequested) {
+        usleep(THREAD_SLEEP);
+        if (closeBtn.GetState() == STATE_CLICKED) {
+            closeBtn.ResetState();
+            break;
+        }
+    }
+
+    SuspendGui();
+    mainWindow->Remove(&dlg);
+    ResumeGui();
+}
+
 static bool ytp_play_card(const WTPVideoCard *card)
 {
     if (!card || !card->videoId[0]) return false;
-    ShowAction(card->isLive ? "Connecting live stream..." : "Opening via RiiTube...");
     WTPStreamInfo st;
     bool ok = WTP_ResolveStream(card->videoId, card->isLive, 2, &st);
-    CancelAction();
     if (!ok) {
         ErrorPrompt(st.error[0] ? st.error : "Could not resolve YouTube stream.");
         return false;
@@ -103,6 +209,25 @@ void MenuYouTube()
         return;
     }
 
+    /* Persistent opaque backdrop keeps WiiMC+'s Online Media screen completely hidden
+     * during every transition, page change, and reload. */
+    GuiWindow backdrop(screenwidth, screenheight);
+    LookBox solidBg(screenwidth + 64, screenheight + 64, look.bg, 0);
+    solidBg.SetPosition(-32, -32);
+    backdrop.Append(&solidBg);
+
+    LookBox initLoadBox(280, 56, look.popup, 10);
+    initLoadBox.SetPosition((screenwidth - 280) / 2, (screenheight - 56) / 2);
+    initLoadBox.SetRing(look.popupLine, 2);
+    GuiText initLoadTxt("Loading Wii Tube+...", LOOK_TEXT, look.text);
+    initLoadTxt.SetAlignment(ALIGN_CENTRE, ALIGN_MIDDLE);
+    backdrop.Append(&initLoadBox);
+    backdrop.Append(&initLoadTxt);
+
+    SuspendGui();
+    mainWindow->Append(&backdrop);
+    ResumeGui();
+
     int cardCount = 0;
     int page = 0;
     int railIdx = 0;
@@ -120,6 +245,13 @@ void MenuYouTube()
 
     bool exitLoop = false;
     bool needReload = false;
+
+    /* Reusable inline loading banner */
+    LookBox loadBox(290, 52, look.popup, 10);
+    loadBox.SetPosition((screenwidth - 290) / 2, (screenheight - 52) / 2);
+    loadBox.SetRing(look.popupLine, 2);
+    GuiText loadTxt("Loading...", LOOK_TEXT, look.text);
+    loadTxt.SetAlignment(ALIGN_CENTRE, ALIGN_MIDDLE);
 
     while (!exitLoop && !ExitRequested && !ShutdownRequested) {
         int totalPages = (cardCount > 0) ? ((cardCount + YT_CARDS_PER_PAGE - 1) / YT_CARDS_PER_PAGE) : 1;
@@ -239,7 +371,7 @@ void MenuYouTube()
             }
         }
 
-        /* 3x2 video/channel card grid with 16:9 thumbnails */
+        /* 3x2 video/channel card grid with 16:9 thumbnails, sliding titles & ... menu */
         int gridX = inChannel ? 24 : 126;
         int gridY = inChannel ? 134 : 94;
         int cardW = inChannel ? 188 : 158;
@@ -255,6 +387,10 @@ void MenuYouTube()
         GuiText *cardTitles[YT_CARDS_PER_PAGE] = {0};
         GuiText *cardBadges[YT_CARDS_PER_PAGE] = {0};
         LookBox *badgeBoxes[YT_CARDS_PER_PAGE] = {0};
+        GuiButton *moreBtns[YT_CARDS_PER_PAGE] = {0};
+        LookBox *moreBgs[YT_CARDS_PER_PAGE] = {0};
+        LookBox *moreOvers[YT_CARDS_PER_PAGE] = {0};
+        GuiText *moreLbls[YT_CARDS_PER_PAGE] = {0};
 
         for (int i = 0; i < YT_CARDS_PER_PAGE; i++) {
             int ci = startIdx + i;
@@ -288,7 +424,7 @@ void MenuYouTube()
             }
 
             const char *badge = cards[ci].isChannel ? "CHANNEL" : (cards[ci].isLive ? "LIVE" : "VOD");
-            badgeBoxes[i] = new LookBox(56, 18, cards[ci].isLive ? look.accent : look.bar, 5);
+            badgeBoxes[i] = new LookBox(52, 18, cards[ci].isLive ? look.accent : look.bar, 5);
             badgeBoxes[i]->SetPosition(cx + 8, cy + 8);
             win.Append(badgeBoxes[i]);
 
@@ -297,8 +433,19 @@ void MenuYouTube()
             cardBadges[i]->SetPosition(cx + 14, cy + 10);
             win.Append(cardBadges[i]);
 
+            if (!cards[ci].isChannel && strlen(cards[ci].videoId) == 11) {
+                moreBgs[i] = new LookBox(26, 20, (GXColor){18, 18, 22, 220}, 5);
+                moreOvers[i] = new LookBox(26, 20, look.sel, 5);
+                moreLbls[i] = new GuiText("...", 12, look.text);
+                moreBtns[i] = new GuiButton(26, 20);
+                ytp_build_btn(moreBtns[i], moreBgs[i], moreOvers[i], moreLbls[i],
+                              cx + cardW - 32, cy + 7, 26, 20, trigA);
+                win.Append(moreBtns[i]);
+            }
+
             cardTitles[i] = new GuiText(cards[ci].title, 13, look.text);
             cardTitles[i]->SetMaxWidth(cardW - 14);
+            cardTitles[i]->SetScroll(SCROLL_HORIZONTAL);
             cardTitles[i]->SetAlignment(ALIGN_LEFT, ALIGN_TOP);
             cardTitles[i]->SetPosition(cx + 7, cy + thumbH + 10);
             win.Append(cardTitles[i]);
@@ -359,8 +506,10 @@ void MenuYouTube()
                 if (OnScreenKeyboard(pbuf, sizeof(pbuf), "Proxy URL (e.g. http://192.168.1.175:8787)")) {
                     WTP_SaveProxyConfig(pbuf);
                     page = 0;
+                    ytp_show_loading(&win, &loadBox, &loadTxt, "Reloading feed...");
                     ytp_load_feed(railIdx >= 0 ? railIdx : 0, railIdx < 0 ? searchBuf : NULL,
                                   cards, &cardCount, heading, sizeof(heading));
+                    ytp_hide_loading(&win, &loadBox, &loadTxt);
                     rebuild = true;
                 }
             }
@@ -375,18 +524,22 @@ void MenuYouTube()
                     inChannel = 0;
                     railIdx = -1;
                     page = 0;
+                    ytp_show_loading(&win, &loadBox, &loadTxt, "Searching...");
                     ytp_load_feed(-1, searchBuf, cards, &cardCount, heading, sizeof(heading));
+                    ytp_hide_loading(&win, &loadBox, &loadTxt);
                     rebuild = true;
                 }
             }
             else if (page > 0 && prevBtn.GetState() == STATE_CLICKED) {
                 prevBtn.ResetState();
                 page--;
+                ytp_show_loading(&win, &loadBox, &loadTxt, "Loading page...");
                 rebuild = true;
             }
             else if (page + 1 < totalPages && nextBtn.GetState() == STATE_CLICKED) {
                 nextBtn.ResetState();
                 page++;
+                ytp_show_loading(&win, &loadBox, &loadTxt, "Loading page...");
                 rebuild = true;
             }
 
@@ -396,7 +549,9 @@ void MenuYouTube()
                         railBtns[r]->ResetState();
                         railIdx = r;
                         page = 0;
+                        ytp_show_loading(&win, &loadBox, &loadTxt, r == 5 ? "Loading live streams..." : "Loading feed...");
                         ytp_load_feed(railIdx, NULL, cards, &cardCount, heading, sizeof(heading));
+                        ytp_hide_loading(&win, &loadBox, &loadTxt);
                         rebuild = true;
                         break;
                     }
@@ -407,9 +562,12 @@ void MenuYouTube()
                         tabBtns[t]->ResetState();
                         chTab = t;
                         page = 0;
-                        ShowAction("Loading channel tab...");
+                        ytp_show_loading(&win, &loadBox, &loadTxt, "Loading tab...");
                         cardCount = WTP_GetChannelTabCards(activeCh.channelId, chTab, cards, YT_MAX_CARDS);
-                        CancelAction();
+                        if (chTab == 3) {
+                            for (int j = 0; j < cardCount; j++) cards[j].isLive = true;
+                        }
+                        ytp_hide_loading(&win, &loadBox, &loadTxt);
                         rebuild = true;
                         break;
                     }
@@ -417,6 +575,16 @@ void MenuYouTube()
             }
 
             for (int i = 0; i < YT_CARDS_PER_PAGE && !rebuild; i++) {
+                if (moreBtns[i] && moreBtns[i]->GetState() == STATE_CLICKED) {
+                    moreBtns[i]->ResetState();
+                    int ci = startIdx + i;
+                    if (ci < cardCount && strlen(cards[ci].videoId) == 11) {
+                        ytp_show_loading(&win, &loadBox, &loadTxt, "Loading video info...");
+                        ytp_hide_loading(&win, &loadBox, &loadTxt);
+                        ytp_show_video_info(&cards[ci], &trigB);
+                    }
+                    continue;
+                }
                 if (cardBtns[i] && cardBtns[i]->GetState() == STATE_CLICKED) {
                     cardBtns[i]->ResetState();
                     int ci = startIdx + i;
@@ -427,14 +595,16 @@ void MenuYouTube()
                             inChannel = 1;
                             chTab = 0;
                             page = 0;
-                            ShowAction("Loading channel...");
+                            ytp_show_loading(&win, &loadBox, &loadTxt, "Loading channel...");
                             cardCount = WTP_GetChannelTabCards(activeCh.channelId, 0, cards, YT_MAX_CARDS);
-                            CancelAction();
+                            ytp_hide_loading(&win, &loadBox, &loadTxt);
                             rebuild = true;
                         } else {
-                            if (ytp_play_card(&cards[ci])) {
-                                exitLoop = true;
-                            }
+                            ytp_show_loading(&win, &loadBox, &loadTxt,
+                                             cards[ci].isLive ? "Connecting live stream..." : "Opening via RiiTube...");
+                            bool ok = ytp_play_card(&cards[ci]);
+                            ytp_hide_loading(&win, &loadBox, &loadTxt);
+                            if (ok) exitLoop = true;
                             rebuild = true;
                         }
                     }
@@ -454,6 +624,7 @@ void MenuYouTube()
             delete cardBtns[i]; delete cardBgs[i]; delete cardOvers[i];
             delete thumbImgs[i]; delete thumbDatas[i];
             delete cardTitles[i]; delete cardBadges[i]; delete badgeBoxes[i];
+            delete moreBtns[i]; delete moreBgs[i]; delete moreOvers[i]; delete moreLbls[i];
         }
         ResumeGui();
 
@@ -464,5 +635,8 @@ void MenuYouTube()
         }
     }
 
+    SuspendGui();
+    mainWindow->Remove(&backdrop);
+    ResumeGui();
     free(cards);
 }
