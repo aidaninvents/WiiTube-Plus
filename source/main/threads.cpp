@@ -82,16 +82,30 @@ static void *WatchThread(void *arg)
 	while(watchRun)
 	{
 		usleep(100 * 1000);
+		if(!watchRun || watchLock == LWP_MUTEX_NULL)
+			continue;
 		u64 now = gettime();
-		for(int i = 0; i < taskCount && watchRun; i++)
+		for(int i = 0; i < WATCH_TASKS && watchRun; i++)
 		{
-			if(!tasks[i].task || diff_msec(tasks[i].last, now) < (u32)tasks[i].period)
-				continue;
-			tasks[i].last = now;
-			if(!tasks[i].task())
+			WatchTask fn = NULL;
+			const char *nm = NULL;
+			LWP_MutexLock(watchLock);
+			if(i < taskCount && tasks[i].task && diff_msec(tasks[i].last, now) >= (u32)tasks[i].period)
 			{
-				printf("watch: \"%s\" done\n", tasks[i].name);
-				tasks[i].task = NULL;
+				tasks[i].last = now;
+				fn = tasks[i].task;
+				nm = tasks[i].name;
+			}
+			LWP_MutexUnlock(watchLock);
+			if(!fn)
+				continue;
+			if(!fn())
+			{
+				printf("watch: \"%s\" done\n", nm ? nm : "?");
+				LWP_MutexLock(watchLock);
+				if(i < taskCount && tasks[i].task == fn)
+					tasks[i].task = NULL;
+				LWP_MutexUnlock(watchLock);
 			}
 		}
 	}
