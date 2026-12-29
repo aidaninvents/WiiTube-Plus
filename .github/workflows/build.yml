@@ -20,10 +20,26 @@ jobs:
       with:
         fetch-depth: 0
 
+    - name: Cache compiled object files & static libs
+      uses: actions/cache@v4
+      with:
+        path: |
+          build
+          source/mplayer/*.a
+          source/mplayer/**/*.o
+          source/mbedtls/**/*.o
+          source/mbedtls/*.a
+          source/libsmb2/**/*.o
+          source/libsmb2/*.a
+        key: wii-build-${{ hashFiles('Makefile', 'source/mplayer/Makefile', 'source/mplayer/configure') }}-${{ github.sha }}
+        restore-keys: |
+          wii-build-${{ hashFiles('Makefile', 'source/mplayer/Makefile', 'source/mplayer/configure') }}-
+          wii-build-
+
     - name: Build Wii
       if: ${{ matrix.image == 'Wii' }}
       run: |
-        make -f Makefile -j1
+        make -f Makefile -j$(nproc)
 
     - name: Copy Wii artifacts
       if: ${{ matrix.image == 'Wii' }}
