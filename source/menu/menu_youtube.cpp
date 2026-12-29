@@ -146,6 +146,13 @@ void MenuYouTube()
         brandTxt.SetPosition(18, 16);
         win.Append(&brandTxt);
 
+        LookBox proxyBg(92, 32, look.pill, 8);
+        LookBox proxyOver(92, 32, look.pillOn, 8);
+        GuiText proxyLbl("Proxy", LOOK_TEXT2, look.text);
+        GuiButton proxyBtn(92, 32);
+        ytp_build_btn(&proxyBtn, &proxyBg, &proxyOver, &proxyLbl, 276, 11, 92, 32, trigA);
+        win.Append(&proxyBtn);
+
         LookBox searchBg(118, 32, look.pill, 8);
         LookBox searchOver(118, 32, look.pillOn, 8);
         GuiText searchLbl("Search", LOOK_TEXT2, look.text);
@@ -300,6 +307,19 @@ void MenuYouTube()
                     exitLoop = true;
                 }
                 rebuild = true;
+            }
+            else if (proxyBtn.GetState() == STATE_CLICKED) {
+                proxyBtn.ResetState();
+                char pbuf[256];
+                strncpy(pbuf, WTP_GetProxyUrl(), sizeof(pbuf) - 1);
+                pbuf[sizeof(pbuf) - 1] = '\0';
+                if (OnScreenKeyboard(pbuf, sizeof(pbuf), "Proxy URL (e.g. http://192.168.1.175:8787)")) {
+                    WTP_SaveProxyConfig(pbuf);
+                    page = 0;
+                    ytp_load_feed(railIdx >= 0 ? railIdx : 0, railIdx < 0 ? searchBuf : NULL,
+                                  cards, &cardCount, heading, sizeof(heading));
+                    rebuild = true;
+                }
             }
             else if (searchBtn.GetState() == STATE_CLICKED) {
                 searchBtn.ResetState();

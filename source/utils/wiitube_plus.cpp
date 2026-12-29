@@ -10,7 +10,33 @@
 #include "devices/netmanager.h"
 
 static char g_wtp_proxy_url[256] = WTP_DEFAULT_PROXY_URL;
+static bool g_wtp_proxy_loaded = false;
 static char g_wtp_last_err[160] = "";
+
+void WTP_LoadProxyConfig(void)
+{
+    g_wtp_proxy_loaded = true;
+    FILE *fp = fopen("sd:/apps/wiitubeplus/proxy.txt", "rb");
+    if (!fp) return;
+    char line[256] = {0};
+    if (fgets(line, sizeof(line), fp)) {
+        size_t len = strlen(line);
+        while (len > 0 && (line[len - 1] == '\r' || line[len - 1] == '\n' || line[len - 1] == ' '))
+            line[--len] = '\0';
+        if (line[0]) WTP_SetProxyUrl(line);
+    }
+    fclose(fp);
+}
+
+bool WTP_SaveProxyConfig(const char *url)
+{
+    WTP_SetProxyUrl(url);
+    FILE *fp = fopen("sd:/apps/wiitubeplus/proxy.txt", "wb");
+    if (!fp) return false;
+    fprintf(fp, "%s\n", WTP_GetProxyUrl());
+    fclose(fp);
+    return true;
+}
 
 const char *WTP_GetLastError(void)
 {
@@ -57,6 +83,7 @@ void WTP_SetProxyUrl(const char *url)
 
 const char *WTP_GetProxyUrl(void)
 {
+    if (!g_wtp_proxy_loaded) WTP_LoadProxyConfig();
     return g_wtp_proxy_url[0] ? g_wtp_proxy_url : WTP_DEFAULT_PROXY_URL;
 }
 

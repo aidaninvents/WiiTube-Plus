@@ -43,6 +43,8 @@ bool WTP_IsYouTubeUri(const char *uri);
 /* Configure/override the live-stream proxy base URL (empty = default Railway URL). */
 void WTP_SetProxyUrl(const char *url);
 const char *WTP_GetProxyUrl(void);
+void WTP_LoadProxyConfig(void);
+bool WTP_SaveProxyConfig(const char *url);
 
 /* Resolve a YouTube video ID or yt:// URI:
  * - Normal VODs -> RiiTube (plain HTTP, full-length WiiMC stream)
