@@ -7,7 +7,7 @@
 #include "utils/wiitube_plus.h"
 #include "utils/http.h"
 #include "main/wiimc.h"
-#include "network.h"
+#include "devices/netmanager.h"
 
 static char g_wtp_proxy_url[256] = WTP_DEFAULT_PROXY_URL;
 static char g_wtp_last_err[160] = "";
